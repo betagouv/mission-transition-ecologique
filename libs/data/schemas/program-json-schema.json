@@ -211,34 +211,6 @@
       "description": "Données d'éligibilite du programme. Sous format codifié pour traitements automatiques",
       "type": "object"
     },
-    "publicodes": {
-      "description": "Mécanismes publicodes (https://publi.codes/) associés au dispositif. Doit être en langage publicodes valide. Les données nécessaires à l'évaluation des règles (contrat d'interface) sont matérialisés par des clés sans valeurs.",
-      "type": "object",
-      "properties": {
-        "entreprise . est ciblée": {
-          "description": "Mécanisme pour évaluer si un dispositif doit être affiché à un utilisateur ou non. Est souvent plus restrictive que les mécanismes d'éligibilité",
-          "type": [
-            "object",
-            "string"
-          ]
-        },
-        "entreprise . a un objectif ciblé": {
-          "description": "Le nombre d'objectifs prioritaires auquel répond le dispositif.",
-          "type": "object",
-          "properties": {
-            "une de ces conditions": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              }
-            }
-          }
-        }
-      },
-      "required": [
-        "entreprise . est ciblée"
-      ]
-    },
     "champs conditionnels": {
       "description": "Certains programmes ont des caractéristiques différentes en fonction de différents paramètres tel que la région ou le domaine d'activité. Ces champs conditionnels permettent de gérer ces modifications par rapport au cas le plus commun.",
       "type": "array",
@@ -350,8 +322,7 @@
     "objectifs",
     "opérateur de contact",
     "nature de l'aide",
-    "conditions d'éligibilité",
-    "publicodes"
+    "conditions d'éligibilité"
   ],
   "additionalProperties": false,
   "$defs": {

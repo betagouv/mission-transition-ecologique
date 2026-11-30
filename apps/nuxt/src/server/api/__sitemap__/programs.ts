@@ -6,7 +6,6 @@ import { ProgramService } from '@tee/backend-ddd'
 import { UrlBuilder } from '~/server/utils/UrlBuilder'
 
 export default defineSitemapEventHandler(async () => {
-  ProgramService.init()
   const service = new ProgramService()
 
   const programsIds = service.getAll().map((program: ProgramType) => program.id)

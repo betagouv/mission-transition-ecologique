@@ -5,7 +5,7 @@ import { FileManager } from '../../common/fileManager'
 import { fileURLToPath } from 'url'
 
 export class TypeGenerator {
-  private readonly _defaultSchemaPath = '../../../schemas/program-with-publicodes-schema.json'
+  private readonly _defaultSchemaPath = '../../../schemas/program-json-schema.json'
   private readonly _generatedTypeDir = path.join('src', 'program', 'types')
 
   async generateProgramType(): Promise<void> {

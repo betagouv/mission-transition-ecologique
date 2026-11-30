@@ -59,6 +59,8 @@ conditions d'éligibilité:
     - Tous secteurs d’activité
   nombre d'années d'activité:
     - Éligible à toutes les entreprises
+  autres critères d'éligibilité:
+    - "Votre projet devra s'inscrire dans l'une des deux modalités d'action proposées :\_l'action individuelle ou l'action collective."
 publicodes:
   entreprise . est ciblée:
     toutes ces conditions:

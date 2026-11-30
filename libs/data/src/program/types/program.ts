@@ -229,27 +229,6 @@ export type Dispositif = {
     [k: string]: unknown;
   };
   /**
-   * Mécanismes publicodes (https://publi.codes/) associés au dispositif. Doit être en langage publicodes valide. Les données nécessaires à l'évaluation des règles (contrat d'interface) sont matérialisés par des clés sans valeurs.
-   */
-  publicodes: {
-    /**
-     * Mécanisme pour évaluer si un dispositif doit être affiché à un utilisateur ou non. Est souvent plus restrictive que les mécanismes d'éligibilité
-     */
-    "entreprise . est ciblée":
-      | {
-          [k: string]: unknown;
-        }
-      | string;
-    /**
-     * Le nombre d'objectifs prioritaires auquel répond le dispositif.
-     */
-    "entreprise . a un objectif ciblé"?: {
-      "une de ces conditions"?: string[];
-      [k: string]: unknown;
-    };
-    [k: string]: unknown;
-  };
-  /**
    * Certains programmes ont des caractéristiques différentes en fonction de différents paramètres tel que la région ou le domaine d'activité. Ces champs conditionnels permettent de gérer ces modifications par rapport au cas le plus commun.
    */
   "champs conditionnels"?: {

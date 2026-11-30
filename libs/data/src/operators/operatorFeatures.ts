@@ -14,7 +14,7 @@ export class OperatorFeatures {
   private readonly _outputDirPath: string = path.join(this._dirname, '../../../../apps/nuxt/src/public/json/operator/')
   private readonly _outputFileName: string = 'operators.json'
   private readonly _outputTypeFilePath: string = path.join(this._dirname, './types/generatedShared.ts')
-  private readonly _schemaFilePath = path.join(this._dirname, '../../schemas/program-with-publicodes-schema.json')
+  private readonly _schemaFilePath = path.join(this._dirname, '../../schemas/program-json-schema.json')
 
   constructor(
     private _imageDownloader: ImageBaserow,

@@ -3,7 +3,7 @@ import { ThemeId } from '@tee/common'
 
 /**
  * Fixture programs based on programs.json for testing ProgramFeatures
- * These fixtures cover various eligibility scenarios without including publicode rules
+ * These fixtures cover various eligibility scenarios
  */
 
 export const validProgram: ProgramType = {
@@ -21,9 +21,6 @@ export const validProgram: ProgramType = {
     'secteur géographique': ['France'],
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Éligible à toutes les entreprises']
-  },
-  publicodes: {
-    'entreprise . est ciblée': {}
   },
   eligibilityData: {
     company: {
@@ -47,9 +44,6 @@ export const programWithDateValidity: ProgramType = {
     'secteur géographique': ['France'],
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
-  },
-  publicodes: {
-    'entreprise . est ciblée': {}
   },
   eligibilityData: {
     company: {
@@ -78,9 +72,6 @@ export const programWithExpiredDates: ProgramType = {
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
   },
-  publicodes: {
-    'entreprise . est ciblée': {}
-  },
   eligibilityData: {
     company: {
       allowedNafSections: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U']
@@ -108,9 +99,6 @@ export const programWithMinEmployees: ProgramType = {
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Au moins 3 ans']
   },
-  publicodes: {
-    'entreprise . est ciblée': {}
-  },
   eligibilityData: {
     company: {
       allowedNafSections: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U'],
@@ -134,9 +122,6 @@ export const programWithMaxEmployees: ProgramType = {
     'secteur géographique': ['France'],
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
-  },
-  publicodes: {
-    'entreprise . est ciblée': {}
   },
   eligibilityData: {
     company: {
@@ -162,9 +147,6 @@ export const programExcludingMicroentrepreneur: ProgramType = {
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Au moins 2 ans']
   },
-  publicodes: {
-    'entreprise . est ciblée': {}
-  },
   eligibilityData: {
     company: {
       allowedNafSections: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U'],
@@ -189,9 +171,6 @@ export const programWithNafRestriction: ProgramType = {
     "secteur d'activité": ['Industrie extractive', 'Industrie manufacturière'],
     "nombre d'années d'activité": ['Aucune restriction']
   },
-  publicodes: {
-    'entreprise . est ciblée': {}
-  },
   eligibilityData: {
     company: {
       allowedNafSections: ['B', 'C', 'D']
@@ -214,9 +193,6 @@ export const programWithRegionRestriction: ProgramType = {
     'secteur géographique': ['Île-de-France'],
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
-  },
-  publicodes: {
-    'entreprise . est ciblée': {}
   },
   eligibilityData: {
     company: {
@@ -242,9 +218,6 @@ export const programWithEnergyObjective: ProgramType = {
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
   },
-  publicodes: {
-    'entreprise . est ciblée': {}
-  },
   eligibilityData: {
     company: {
       allowedNafSections: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U']
@@ -268,9 +241,6 @@ export const programWithEnvironmentalObjective: ProgramType = {
     'secteur géographique': ['France'],
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
-  },
-  publicodes: {
-    'entreprise . est ciblée': {}
   },
   eligibilityData: {
     company: {
@@ -296,9 +266,6 @@ export const programWithMultipleObjectives: ProgramType = {
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
   },
-  publicodes: {
-    'entreprise . est ciblée': {}
-  },
   eligibilityData: {
     company: {
       allowedNafSections: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U']
@@ -323,9 +290,6 @@ export const programOpenToPublicAdministration: ProgramType = {
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
   },
-  publicodes: {
-    'entreprise . est ciblée': {}
-  },
   eligibilityData: {
     company: {
       allowedNafSections: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U'],
@@ -349,9 +313,6 @@ export const programClosedToPublicAdministration: ProgramType = {
     'secteur géographique': ['France'],
     "secteur d'activité": ['Tous secteurs'],
     "nombre d'années d'activité": ['Aucune restriction']
-  },
-  publicodes: {
-    'entreprise . est ciblée': {}
   },
   eligibilityData: {
     company: {

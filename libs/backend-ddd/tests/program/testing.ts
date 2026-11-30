@@ -3,17 +3,13 @@ import { ProgramEligibilityEvaluator } from '../../src/program/domain/programEli
 import ProgramFeatures from '../../src/program/domain/programFeatures'
 import { ProgramRepository } from '../../src/program/domain/spi'
 
-export type Rules = { ['entreprise . est ciblée']: { [k: string]: unknown } | string; [k: string]: unknown }
-
-/** makes data for a mock program with given eligibility rules */
+/** makes data for a mock program */
 export const makeProgramHelper = ({
   id = '',
-  rules = { ['entreprise . est ciblée']: { valeur: 'oui' } },
   cost = '1000 €',
   nature = ProgramAidType.study
 }: {
   id?: string
-  rules?: Rules
   cost?: string
   nature?: ProgramAidType
 }): ProgramType => {
@@ -33,7 +29,6 @@ export const makeProgramHelper = ({
       "secteur d'activité": ['d'],
       "nombre d'années d'activité": ['e']
     },
-    publicodes: rules,
     eligibilityData: { company: { allowedNafSections: ['I'] } }
   }
 }

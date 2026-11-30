@@ -51,13 +51,8 @@ export type ProgramTypeWithEligibility = ProgramType & {
   eligibility: ProgramEligibilityStatus
 }
 
-export type ProgramTypeForFront = Exclude<ProgramTypeWithEligibility, 'publicodes'> & {
+export type ProgramTypeForFront = ProgramTypeWithEligibility & {
   filters?: ProgramFiltersType
-}
-
-export enum PublicodesCondition {
-  allOfThese = 'toutes ces conditions',
-  oneOfThese = 'une de ces conditions'
 }
 
 export type ProgramStaticBaseType = Omit<ProgramWithoutId, 'opérateur de contact' | 'autres opérateurs'> & {
@@ -66,6 +61,8 @@ export type ProgramStaticBaseType = Omit<ProgramWithoutId, 'opérateur de contac
   id: string
   eligibilityData: EligibilityData
   type: ProgramTypes
+  // Only exported to the YAML files, removed from programs.json
+  publicodes?: Record<string, unknown>
 }
 
 export enum ProgramTypes {
