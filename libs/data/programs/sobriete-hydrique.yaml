@@ -54,7 +54,7 @@ objectifs:
     liens:
       - lien: https://aides.eaurmc.fr/Tsa/#/mon-compte/creation
         texte: Créer mon compte
-  - description: "Déposez votre dossier de demande d’aide[ ](https://)via le portail de téléservice des aides, dès que votre avant-projet sommaire ou votre cahier des charges est prêt.\_À ce stade votre projet ne doit pas avoir commencé !"
+  - description: "Déposez votre dossier de demande d’aide via le portail de téléservice des aides, dès que votre avant-projet sommaire ou votre cahier des charges est prêt.\_À ce stade votre projet ne doit pas avoir commencé !"
     liens:
       - lien: https://aides.eaurmc.fr/Tsa/
         texte: Déposer mon dossier

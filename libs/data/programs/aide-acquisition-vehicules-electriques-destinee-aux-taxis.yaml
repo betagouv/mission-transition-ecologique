@@ -36,6 +36,10 @@ conditions d'éligibilité:
     - L'aide est réservée aux taxis (personnes physiques et personnes morales).
   nombre d'années d'activité:
     - Éligible à toutes les entreprises
+  autres critères d'éligibilité:
+    - >-
+      Pour les commandes réalisées entre le 1er septembre et le 31 décembre
+      2026.
 publicodes:
   entreprise . est ciblée:
     toutes ces conditions:

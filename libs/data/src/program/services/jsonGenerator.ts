@@ -3,31 +3,17 @@ import * as fs from 'fs'
 import { fileURLToPath } from 'url'
 import { FileManager } from '../../common/fileManager'
 import { ProgramStaticBaseType } from '../types/shared'
-import * as yaml from 'js-yaml'
 
 const OUTPUT_FOLDER_PATH = '../../../static'
 const OUTPUT_FILENAME = 'programs.json'
-const INTERFACE_PATH = '../futureLegacy/interface.yaml'
 
 export class JsonGenerator {
   private readonly _dirname = path.dirname(fileURLToPath(import.meta.url))
   private readonly _outputDir = path.join(this._dirname, OUTPUT_FOLDER_PATH)
 
   async export(programs: ProgramStaticBaseType[]): Promise<void> {
-    const enrichedPrograms = await this.prependPublicodesInterface(programs)
-    await this.writeFile(enrichedPrograms)
+    await this.writeFile(this._removePublicodes(programs))
     console.log('🖊️  Program Json successfully written')
-  }
-
-  async prependPublicodesInterface(programs: ProgramStaticBaseType[]): Promise<unknown> {
-    const interfacePath = path.join(this._dirname, INTERFACE_PATH)
-    const file = fs.readFileSync(interfacePath, 'utf8')
-    const constants = yaml.load(file) as Record<string, unknown>
-    return programs.map((program) => {
-      const publicodes = { ...constants, ...(program['publicodes'] || {}) }
-
-      return { ...program, publicodes }
-    })
   }
 
   async writeFile(programs: unknown) {
@@ -35,5 +21,11 @@ export class JsonGenerator {
     FileManager.createFolderIfNotExists(this._outputDir)
     const dataOutPath = path.join(this._outputDir, OUTPUT_FILENAME)
     fs.writeFileSync(dataOutPath, dataAsJson, 'utf8')
+  }
+
+  // Publicodes are only kept in the YAML files: the application evaluates eligibility from eligibilityData
+  private _removePublicodes(programs: ProgramStaticBaseType[]): Omit<ProgramStaticBaseType, 'publicodes'>[] {
+    // eslint-disable-next-line unused-imports/no-unused-vars
+    return programs.map(({ publicodes, ...program }) => program)
   }
 }

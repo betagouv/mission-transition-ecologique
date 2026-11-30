@@ -52,6 +52,10 @@ conditions d'éligibilité:
     - Tous secteurs d'activité
   nombre d'années d'activité:
     - Éligible à toutes les entreprises
+  autres critères d'éligibilité:
+    - >-
+      Les entreprises répondant à la définition européenne de la PME, quel que
+      soit leur âge et immatriculées au registre du commerce, sont éligibles.
 publicodes:
   entreprise . est ciblée:
     toutes ces conditions:

@@ -1,20 +1,4 @@
-import { PublicodesKeys, PublicodeObjective } from '@tee/common'
-import { Operators, PublicodesCondition } from '@tee/data'
-export interface PublicodesInputData {
-  [PublicodesKeys.CodeNAF]?: string
-  [PublicodesKeys.CodeNAF1]?: string
-  [PublicodesKeys.ValidityStart]?: string
-  [PublicodesKeys.ValidityEnd]?: string
-  [PublicodesKeys.CurrentDate]: string
-  [PublicodesKeys.Workforce]?: number
-  région?: string
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  [key: string]: any
-}
-
-export type ObjectivePublicodeData = {
-  [key in PublicodesCondition]: PublicodeObjective[]
-}
+import { Operators } from '@tee/data'
 
 export type ConditionalYaml = {
   'une de ces conditions'?: string[]
