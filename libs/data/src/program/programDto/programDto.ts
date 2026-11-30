@@ -3,7 +3,7 @@ import * as yaml from 'js-yaml'
 import { Logger } from '../../common/logger/logger'
 import { LogLevel } from '../../common/logger/types'
 import { SlugValidator } from '../../common/validators/slugValidator'
-import { DataProgram, DataProgramType, Status, YamlImage } from '../types/domain'
+import { DataProgram, DataProgramType, YamlImage } from '../types/domain'
 import { EligibilityData, ProgramAidType, ProgramTypes } from '../types/shared'
 import { validateExternalUrlLink, validateProgramLink } from './linksValidator'
 import { setOperators } from './operatorsDto'
@@ -15,6 +15,7 @@ import { LinkValidator } from '../../common/validators/linkValidator'
 import { z } from 'zod'
 import { EligibilityDto } from './eligibilityDto'
 import { PublicodesGenerator } from './publicodesGenerator'
+import { setStatusMarkers } from './statusDto'
 
 export class ProgramDto {
   valid = true
@@ -52,9 +53,7 @@ export class ProgramDto {
     )
     this._addValidatedDateField('début de validité', this.rawProgram.DISPOSITIF_DATE_DEBUT)
     this._addValidatedDateField('fin de validité', this.rawProgram.DISPOSITIF_DATE_FIN)
-    if (this.rawProgram.Statuts.includes(Status.InProdNotAvailable)) {
-      this._addSimpleField('aide temporairement indisponible', 'oui')
-    }
+    setStatusMarkers(this)
     this._addSimpleField('illustration', this._setIllustration())
     setOperators(this)
     await this._setContactQuestion()
