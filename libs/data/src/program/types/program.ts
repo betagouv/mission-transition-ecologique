@@ -46,6 +46,10 @@ export type Dispositif = {
    */
   "aide temporairement indisponible"?: string;
   /**
+   * champ présent si le programme est archivé dans Baserow (fiche déjà passée en prod)
+   */
+  "aide archivée"?: string;
+  /**
    * TODO
    */
   url?: string;

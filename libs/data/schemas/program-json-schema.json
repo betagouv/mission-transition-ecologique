@@ -42,6 +42,10 @@
       "description": "champ présent si le programme est temporairement désactivé",
       "type": "string"
     },
+    "aide archivée": {
+      "description": "champ présent si le programme est archivé dans Baserow (fiche déjà passée en prod)",
+      "type": "string"
+    },
     "url": {
       "description": "TODO",
       "type": "string"
