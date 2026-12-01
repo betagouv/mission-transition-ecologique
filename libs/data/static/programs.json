@@ -592,6 +592,7 @@
     "description longue": "Baisse les Watts vous aide à réduire votre consommation en :\n\n- Électricité,\n- Gaz,\n- Fioul,\n- GPL,\n- RCU (Réseau de chaleur urbain) – hors carburants.",
     "début de validité": "01/01/2023",
     "fin de validité": "01/03/2026",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "ADEME",
     "autres opérateurs": [
@@ -684,6 +685,7 @@
     "promesse": "Économisez sur l'achat d'un véhicule propre",
     "description": "Bénéficiez d'une aide pour **louer ou acheter un véhicule peu polluant, neuf ou d'occasion** : vélo, voiture, camionnette, 2 ou 3 roues motorisé, quadricycle (électrique, hydrogène ou combinaison des deux).",
     "fin de validité": "14/02/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_energie_verte.webp",
     "opérateur de contact": "Agence de Services et de Paiement",
     "contact question": "https://www.primealaconversion.gouv.fr/dboneco/#/contact",
@@ -1825,6 +1827,7 @@
     "promesse": "Intégrez la transition écologique dans le fonctionnement quotidien de votre entreprise",
     "description": "Réalisez un diagnostic de transition écologique avec votre conseiller CCI pour analyser et piloter les enjeux environnementaux de votre activité. Ce diagnostic aborde plusieurs aspects clés de votre entreprise : **la gestion de vos locaux, vos consommations d'énergie, la gestion des déchets, vos achats responsables et vos pratiques de mobilité.** Structuré en trois étapes, il vous aide à mettre en place des actions concrètes pour progresser :\n\n- **État des lieux à 360°** pour évaluer la maturité écologique de votre entreprise\n\n- Identification des **enjeux prioritaires et des leviers d'amélioration**\n\n- Élaboration d'un **plan d'action personnalisé** pour transformer durablement votre entreprise et optimiser vos coûts\n\nCe diagnostic vous permet de mieux comprendre vos impacts environnementaux et de structurer une démarche de transition écologique.",
     "fin de validité": "31/12/2024",
+    "aide archivée": "oui",
     "illustration": "images/TEE_ampoule.webp",
     "opérateur de contact": "Chambre de Commerce et de l'Industrie",
     "contact question": "formulaire",
@@ -8440,6 +8443,7 @@
     "description longue": "Accueil Vélo© est une marque nationale qui garantit un accueil,\ndes services et des équipements spécifiques adaptés aux besoins des touristes à vélo le long des itinéraires cyclables en France.\n\nLe volet 1 du programme \"Développer le vélotourisme\" de l'ADEME a pour objectif de faciliter l'obtention de la Marque 'Accueil Vélo©' pour les hébergements touristiques classés et restaurateurs.\n\nL'ADEME vous finance les équipements et services attendus au sein du référentiel de la marque Accueil Vélo :\n- des emplacements de stationnement vélo (à minima 5 pour être Accueil Vélo)\n- des bornes de recharge VAE\n- des bornes de gonflage\n- des bornes de réparation\n- des bornes multifonction\n- des consignes à bagages sécurisées\n\nLe projet devra présenter une demande d’aide totale minimum de 400€ pour être recevable.",
     "début de validité": "01/09/2024",
     "fin de validité": "31/10/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_ampoule.webp",
     "opérateur de contact": "ADEME",
     "contact question": "https://agirpourlatransition.ademe.fr/form/contact?id_dsp=DSP000686",
@@ -8724,6 +8728,7 @@
     "description longue": "Cet appel à projets s'adresse à vous si :\n\n- Vous êtes préparateur en charge du surtri et de la préparation des déchets, étapes en aval de leur collecte et de leur premier tri, en vue de leur transformation en Matière Première de Recyclage (MPR). Vous souhaitez améliorer la performance de vos process ou développer de nouvelles capacités.\n- Vous êtes régénérateur ou recycleur et vous produisez de la Matière Première de Recyclage en vue de son utilisation industrielle. Vous souhaitez améliorer la performance de vos process ou développer de nouvelles capacités.\n- Vous êtes transformateur et souhaitez incorporer de la Matière Première de Recyclage dans vos produits (ou en incorporer davantage).\n- Vous êtes un transformateur qui reconditionne ou remanufacture des batteries ou leurs composants déjà utilisés, au lieu de s’approvisionner en matières vierges et composants neufs pour produire des batteries neuves.\n- Vous êtes un donneur d'ordre qui s’appuie sur les procédés de\\\n  fabrication de transformateurs sous-traitants.\n\n6 familles de matériaux sont concernées : plastiques, textiles, métaux et batteries, bois, papier – carton, verre et matériaux minéraux.",
     "début de validité": "17/01/2024",
     "fin de validité": "06/10/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "ADEME",
     "contact question": "https://agirpourlatransition.ademe.fr/form/contact?id_dsp=DSP000798",
@@ -9254,6 +9259,7 @@
     "metaDescription": "Bénéficiez d'une aide financière grâce au Volontariat Territorial en Entreprise Vert pour recruter un jeune talent sur des missions de transition énergétique et écologique.",
     "description longue": "L’Aide VTE Vert est destinée à contribuer au financement de frais internes (rémunération) et/ou de frais externes (frais de scolarité, achat de matériel ou logiciel, etc.) directement liés à la mission du jeune en VTE Vert.\n\nLe programme VTE Vert entend par jeune talent :\n\n- un jeune diplômé depuis moins de 2 ans\n- un étudiant ou diplômé à partir du niveau bac+3\n\nLa mission d’un VTE doit durer au moins un an, soit en alternance longue (contrat d’apprentissage ou de professionnalisation), soit sur la base d’un CDD d’au moins un an, ou d’un CDI.\n\nLe VTE prend la forme d’un contrat d’apprentissage ou de travail classique. Il est rémunéré sur la base d’un accord entre l’entreprise et le Volontaire, aux conditions du marché.",
     "fin de validité": "31/12/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_ampoule.webp",
     "opérateur de contact": "Banque Publique d'Investissement France",
     "autres opérateurs": [
@@ -9441,6 +9447,7 @@
     "promesse": "Définissez la feuille de route pour la transition énergétique et écologique de votre entreprise",
     "description": "Bénéficiez de **13 jours d’accompagnement** par un expert environnement référencé par Bpifrance pour intégrer la **transition écologique et énergétique** dans la stratégie de votre entreprise. Cette mission vous permet de prendre du recul, structurer votre démarche et construire une **feuille de route adaptée** à votre activité.\n\nVous pourrez :\n\n- **Sensibiliser vos équipes** aux enjeux environnementaux,\n\n- **Évaluer les impacts** de votre activité,\n\n- **Identifier risques et opportunités** liés à la transition,\n\n- **Formaliser votre raison d’être**,\n\n- et construire une **trajectoire jusqu’en 2030** pour guider vos actions selon vos objectifs.",
     "fin de validité": "31/12/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "Banque Publique d'Investissement France",
     "autres opérateurs": [
@@ -9627,6 +9634,7 @@
     "description": "Bénéficiez d'une aide pour **louer ou acheter un véhicule peu polluant, neuf ou d'occasion** en échange de la mise au rebut de votre ancien véhicule : vélo, voiture, camionnette, 2 ou 3 roues motorisé, quadricycle (électrique, hydrogène ou combinaison des deux).",
     "description longue": "Les véhicules peu polluants éligibles sont des véhicules zéro émissions de CO2 (électriques, hydrogène ou combinaison des deux). Certains véhicules Crit’Air 1 sont également éligibles à la prime à la conversion. \n\nLa prime peut être majorée si votre entreprise est située au sein d’une zone à faibles émissions (ZFE).\n",
     "fin de validité": "14/02/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_ampoule.webp",
     "opérateur de contact": "Agence de Services et de Paiement",
     "contact question": "https://www.primealaconversion.gouv.fr/dboneco/#/contact",
@@ -11132,6 +11140,7 @@
     "promesse": "Financez vos équipements pour améliorer votre efficacité énergétique",
     "description": "Le Prêt Économies d’Énergie permet de financer le matériel éligible aux certificats d'économies d'énergie (CEE), et les dépenses liées au projet d’efficience énergétique. ",
     "fin de validité": "31/12/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "Banque Publique d'Investissement France",
     "contact question": "formulaire",
@@ -12071,6 +12080,7 @@
     "description": "Vous êtes une entreprise agricole et vous faites l'objet d'une certification en agriculture biologique pour le passage au bio, ou pour son maintien? Bénéficiez d'un crédit d'impôt sur vos dépenses de certification.",
     "description longue": "Le crédit d'impôt s'applique aux entreprises agricoles qui font l'objet d'une certification en agriculture biologique et qui réalisent au moins 40% de leurs recettes des activités listées ci-dessous :\n- revenus tirés de l'exploitation de biens ruraux,\n- production forestière,\n- exploitation de champignonnières en galeries souterraines,\n- exploitations apicoles,\n- exploitations avicoles,\n- exploitations piscicoles,\n- exploitations ostréicoles,\n- exploitations mytilicoles,\n- obtention de nouvelles variétés végétales,\n- préparation et entraînement des chevaux domestiques, en vue de leur exploitation dans les activités autres que celles du spectacle.\n\nLe crédit d'impôt pour dépenses de certification en agriculture biologique concerne également les entreprises bénéficiant :\n- d'une aide à la conversion à l'agriculture biologique,\n-  d'une aide au maintien de l'agriculture biologique.",
     "fin de validité": "31/12/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_energie_verte.webp",
     "opérateur de contact": "DDFIP",
     "contact question": "https://www.agencebio.org/decouvrir-le-bio/ses-acteurs/les-organismes-certificateurs-en-france/",
@@ -12235,6 +12245,7 @@
     "description": "Vous utilisez des navires et bateaux de transport de marchandises ou de passagers, et vous avez des projets d'investissement liées à l'utilisation d'énergies propres ?\nVous pouvez bénéficier d'un crédit d'impôt.",
     "description longue": "Exemples d'investissements éligibles pour équiper vos navires et bateaux de transport de marchandises  ou de passagers, affectés à votre activité : \n\n- installation d'équipements permettant l'utilisation d'hydrogène et de toute autre propulsion décarbonée comme énergie propulsive principale de vos navires.\n\n- installation d'équipements permettant l'utilisation du gaz naturel liquéfié comme énergie propulsive principale de vos navires.\n\n- installation d'équipements permettant l'utilisation du gaz de pétrole liquéfié, du gaz naturel comprimé, de l'ammoniac, du méthanol, de l'éthanol ou du diméthyl éther comme énergie propulsive principale  de vos navires.\n\n- l'installation des biens destinés au traitement des oxydes de soufre, oxydes d'azote et particules fines contenus dans les gaz d'échappement en vue de les installer sur un navire pour améliorer le niveau d'exigence environnementale. \n\n- l'acquisition de biens destinés à l'alimentation électrique durant l'escale par le réseau terrestre ou au moyen de moteurs auxiliaires utilisant le gaz naturel liquéfié ou une énergie décarbonée, ou de biens destinés à compléter la propulsion principale du navire ou du bateau par une propulsion décarbonée.",
     "fin de validité": "31/12/2024",
+    "aide archivée": "oui",
     "illustration": "images/TEE_ampoule.webp",
     "opérateur de contact": "DDFIP",
     "contact question": "https://www.impots.gouv.fr/contacts",
@@ -13193,6 +13204,7 @@
     "description": "Vous avez un véhicule de société ou de fonction à motorisation essence ? Vous pouvez bénéficiez d'une prime pour le convertir en véhicule modulable essence et bioéthanol (E85). Cette prime concerne la fourniture et la pose d'un dispositif de conversion homologué par un installateur habilité. Cette mesure vise à réduire les émissions de CO2 et de particules fines générées par les véhicules à motorisation essence, contribuant ainsi à la lutte contre le réchauffement climatique.",
     "description longue": "Cette aide est valable pour :\n- les entreprises et les indépendants propriétaires d’une voiture particulière (VP) de société ou de fonction et dont le siège social ou l’établissement de rattachement du véhicule est situé sur le territoire régional.\n- la conversion d'un véhicule à motorisation essence en motorisation modulable essence et superéthanol E85 (85% de bioéthanol dans le carburant contre 5 à 10 % pour l'essence SP98-E5 et le SP95-E10).\n- la fourniture et la pose, par un installateur habilité, d'un dispositif de conversion homologué au sens de l'arrêté du 30 novembre 2017. Les prestations de type décalaminage, bougies, filtres, pré-visite, frais de dossiers ou d’immatriculation, révisions, carburant... ne sont pas prises en charge.\n- la conversion de 10 véhicules maximum.",
     "fin de validité": "24/03/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "Région Sud (PACA)",
     "contact question": "mailto:relationentrepriseusager@maregionsud.fr",
@@ -13771,6 +13783,7 @@
     "description": "Réalisez un audit, financé par la Région Sud, pour vous aider à obtenir le Label Clef verte, le premier ecolabel de tourisme durable destiné aux hébergements touristiques et restaurants. Ce label certifie l'engagement de votre établissement en faveur d'un tourisme plus durable.",
     "description longue": "Cette aide de la Région Sud soutient financièrement : \n- Les frais de l'audit Clef Verte de l'année de candidature (à 100%), sous réserve d'engager les démarches de labélisation après l'audit.\n- Les frais des audits de l'année qui suit la labelisation (à 50%)\n\n\nCette aide ne couvre pas : \n- Les frais de participation au label Clef Verte.\n\nLe label Clef Verte atteste que la démarche environnementale de l'hébergement touristique ou du restaurant répond à plus d'une centaine de critères dans tous les domaines de la gestion touristique durable. Ces critères permettent aux établissements de réduire leur impact environnemental et de s’engager en faveur de la réalisation des Objectifs de Développement Durable de l’ONU. Les critères du label Clef Verte / Green Key sont établis au niveau international par la Foundation for Environmental Education et revus tous les 4 ans pour tenir compte des progrès technologiques et des enjeux environnementaux. \n\nLes thématiques des critères Clef Verte sont les suivantes :\n• Gestion environnementale générale, formation des employés, responsabilité sociale\n• Information aux hôtes, activités nature, affichage d'éco-gestes\n• Gestion de la ressource eau et assainissement, capacités des robinetteries, arrosage\n• Tri des déchets, réduction des volumes, \n• Gestion des ressources en énergie , chaleur et rafraichissement, équipement domestique, éclairage\n• Achats responsables : alimentaire, entretien, papeterie, mobilier, autres achats\n• Environnement intérieur, environnement extérieur",
     "fin de validité": "01/12/2024",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "Région Sud (PACA)",
     "contact question": "formulaire",
@@ -13845,6 +13858,7 @@
     "description longue": "Ce Prêt finance :\n\n- des investissements immatériels\n- des investissements corporels à faible valeur de gage\n- l'augmentation du Besoin en Fonds de Roulement\n- des opérations de transmission (y compris croissance externe) par achat de titres ou de fonds de commerce permettant d’être au moins majoritaire à l’issue de l’opération",
     "début de validité": "01/01/2020",
     "fin de validité": "07/11/2024",
+    "aide archivée": "oui",
     "illustration": "images/TEE_energie_verte.webp",
     "opérateur de contact": "Banque Publique d'Investissement France",
     "contact question": "formulaire",
@@ -15598,6 +15612,7 @@
     "promesse": "Réaliser un Bilan Carbone® avec un pro reconnu par l'Association pour la transition Bas Carbone",
     "description": "Le Bilan Carbone® est une méthodologie de comptabilisation des émissions de gaz à effet de serre (GES) aujourd’hui la plus utilisée en France. L’Association pour la transition Bas Carbone (ABC) a été créée en 2011 sous l’impulsion de l’Agence de l’Environnement et de la Maîtrise de l’Énergie (ADEME) et de l’Association des Professionnels en Conseil Climat (APCC) afin d'initier et réussir sa stratégie de décarbonation.",
     "fin de validité": "01/07/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "Association pour la transition Bas Carbone",
     "autres opérateurs": [
@@ -17902,7 +17917,7 @@
         "description": "Consultez le site Mobili’Pro pour mieux connaître le dispositif.",
         "liens": [
           {
-            "lien": "https://www.mobilipro.fr/ressources%3E",
+            "lien": "https://www.mobilipro.fr/ressources",
             "texte": "Mobili'Pro"
           }
         ]
@@ -19046,7 +19061,7 @@
         "description": "Inscrivez-vous sur la plateforme ADEME Formations. Vous pouvez ajouter plusieurs participants.",
         "liens": [
           {
-            "lien": "https://formations.ademe.fr/solutions/beforeregister.php?sessionid=9628",
+            "lien": "https://academie.ademe.fr/formulaire-d-inscription-ademe-academie?sessionid=9628",
             "texte": "formations.ademe.fr"
           }
         ]
@@ -19842,6 +19857,7 @@
     "promesse": "Bénéficiez d'un accompagnement à la transition écologique",
     "description": "Ce diagnostic permet de dresser un **état des lieux de vos pratiques** et de mettre en lumière les axes de progression pour engager votre entreprise sur la voie de la transition écologique. \\\nUne fois le diagnostic établi, un **accompagnement sur mesure** vous aide à déployer les solutions concrètes qui ont été mises en avant lors du diagnostic.",
     "fin de validité": "30/11/2025",
+    "aide archivée": "oui",
     "illustration": "images/TEE_energie_verte.webp",
     "opérateur de contact": "Constructys",
     "contact question": "formulaire",
@@ -22005,9 +22021,10 @@
     "description longue": "Le Programme Marguerite s'inscrit dans le cadre des certificats d’économies d’énergie (CEE).",
     "début de validité": "01/01/2024",
     "fin de validité": "31/12/2026",
+    "aide archivée": "oui",
     "illustration": "images/TEE_eolienne.webp",
     "opérateur de contact": "CCI ou CMA",
-    "contact question": "https://www.programme-marguerite.fr/contact",
+    "contact question": "mailto:contact@programme-marguerite.io",
     "url": "https://www.programme-marguerite.fr/",
     "nature de l'aide": "financement",
     "montant du financement": "Jusqu'à 1000 €",
