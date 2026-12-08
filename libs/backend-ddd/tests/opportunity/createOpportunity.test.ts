@@ -27,6 +27,7 @@ import { OpportunityHubTransmissionStatus, OpportunityWithOperatorContactAndCont
 import { OpportunityAssociatedData } from '../../src/opportunity/domain/opportunityAssociatedData'
 import { convertDomainToBrevoDeal } from '../../src/opportunity/infrastructure/api/brevo/brevoDeal'
 import Monitor from '../../src/common/domain/monitoring/monitor'
+import OpportunityObjectNotFoundError from '../../src/opportunity/domain/opportunityObjectNotFoundError'
 
 let addContactCalled: boolean
 let addOpportunityCalled: boolean
@@ -246,6 +247,7 @@ EXPECT createOpportunity to return an error without creating a contact nor an op
     const result = await makeCreateOpportunityWithUnknownObject()({ ...fakeOpportunity(), id: 'unknown-program' }, true, 'agir')
 
     expectToBeErr(result)
+    expect(result.error).toBeInstanceOf(OpportunityObjectNotFoundError)
     expect(result.error.message).toBe('Program with id unknown-program not found')
     expect(addContactCalled).toBe(false)
     expect(addOpportunityCalled).toBe(false)
@@ -260,6 +262,7 @@ EXPECT createOpportunity to return an error without creating a contact nor an op
     const result = await makeCreateOpportunityWithUnknownObject()({ ...fakeOpportunity(), type: OpportunityType.Project, id: '42' }, true)
 
     expectToBeErr(result)
+    expect(result.error).toBeInstanceOf(OpportunityObjectNotFoundError)
     expect(result.error.message).toBe('Project with id 42 not found')
     expect(addContactCalled).toBe(false)
     expect(addOpportunityCalled).toBe(false)

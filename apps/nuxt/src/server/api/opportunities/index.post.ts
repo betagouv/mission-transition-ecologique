@@ -1,6 +1,13 @@
 import { opportunityBodySchema } from '@tee/common'
 import { defineEventHandler, getRequestHeader, readRawBody, setResponseHeader } from 'h3'
-import { Monitor, OpportunityService, OptInRequiredError, PartnerMonitorTags, ServiceNotFoundError } from '@tee/backend-ddd'
+import {
+  Monitor,
+  OpportunityObjectNotFoundError,
+  OpportunityService,
+  OptInRequiredError,
+  PartnerMonitorTags,
+  ServiceNotFoundError
+} from '@tee/backend-ddd'
 import { JsonContentType } from '~/server/utils/jsonContentType'
 import { OpportunityApiKey, OpportunityApiKeyStatus } from '~/server/utils/opportunityApiKey'
 import { OpportunityLinkHosts } from '~/server/utils/opportunityLinkHosts'
@@ -137,7 +144,7 @@ defineRouteMeta({
         content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } }
       },
       404: {
-        description: 'Demande non créée : aucun service ne peut la prendre en charge.',
+        description: 'Demande non créée : dispositif ou projet inconnu (`id`), ou aucun service ne peut la prendre en charge.',
         content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } }
       },
       413: {
@@ -243,7 +250,7 @@ export default defineEventHandler(async (event) => {
       })
     }
 
-    if (opportunityResult.error instanceof ServiceNotFoundError) {
+    if (opportunityResult.error instanceof OpportunityObjectNotFoundError || opportunityResult.error instanceof ServiceNotFoundError) {
       throw createError({
         statusCode: 404,
         statusMessage: `Opportunity not created: ${opportunityResult.error.message}`
