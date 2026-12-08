@@ -221,6 +221,53 @@ EXPECT createOpportunity to return an error (wrapped in Result) and emailReceipt
 
 describe(`
   WHEN creating a new opportunity
+   AND the requested program or project does not exist
+EXPECT createOpportunity to return an error without creating a contact nor an opportunity`, () => {
+  const unknownProgramRepository: ProgramRepository = { ...dummyProgramRepository, getById: () => undefined }
+  const unknownProjectRepository: ProjectRepository = { ...dummyProjectRepository, getOneById: () => undefined }
+  const makeCreateOpportunityWithUnknownObject = () =>
+    new OpportunityFeatures(
+      dummyContactRepository,
+      dummyOpportunityRepository,
+      dummyMailRepository,
+      opportunityHubFeaturesMock,
+      new ProgramFeatures(unknownProgramRepository),
+      new ProjectFeatures(unknownProjectRepository, dummyProjectEligibility, dummyProjectSorter),
+      establishmentFeaturesMock
+    ).createOpportunity
+
+  afterEach(() => {
+    vi.restoreAllMocks()
+  })
+
+  test('an unknown program creates no contact in Brevo', async () => {
+    const monitorError = vi.spyOn(Monitor, 'error').mockReturnValue(Monitor)
+
+    const result = await makeCreateOpportunityWithUnknownObject()({ ...fakeOpportunity(), id: 'unknown-program' }, true, 'agir')
+
+    expectToBeErr(result)
+    expect(result.error.message).toBe('Program with id unknown-program not found')
+    expect(addContactCalled).toBe(false)
+    expect(addOpportunityCalled).toBe(false)
+    expect(monitorError).toHaveBeenCalledWith('Error during the creation of the Opportunity Associated Object', expect.anything(), {
+      partner: 'agir'
+    })
+  })
+
+  test('an unknown project creates no contact in Brevo', async () => {
+    vi.spyOn(Monitor, 'error').mockReturnValue(Monitor)
+
+    const result = await makeCreateOpportunityWithUnknownObject()({ ...fakeOpportunity(), type: OpportunityType.Project, id: '42' }, true)
+
+    expectToBeErr(result)
+    expect(result.error.message).toBe('Project with id 42 not found')
+    expect(addContactCalled).toBe(false)
+    expect(addOpportunityCalled).toBe(false)
+  })
+})
+
+describe(`
+  WHEN creating a new opportunity
    AND the transmission to the opportunity hub fails
 EXPECT the failure to be reported to monitoring with the Brevo deal id and the opportunity as a backup`, () => {
   class PlaceDesEntreprisesMockWithError extends PlaceDesEntreprisesMock {

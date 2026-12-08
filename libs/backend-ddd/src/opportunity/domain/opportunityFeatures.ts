@@ -31,31 +31,34 @@ export default class OpportunityFeatures {
   ) {}
 
   createOpportunity = async (opportunity: Opportunity, optIn: true, partner?: string): Promise<Result<OpportunityId, Error>> => {
+    // Checked first: an unknown program or project must neither call external APIs nor create a contact in Brevo
+    const opportunityAssociatedData = this._createOpportunityAssociatedData(opportunity, partner)
+    if (opportunityAssociatedData.isErr) {
+      Monitor.error(
+        'Error during the creation of the Opportunity Associated Object',
+        { error: opportunityAssociatedData.error },
+        PartnerMonitorTags.of(partner)
+      )
+      return Result.err(opportunityAssociatedData.error)
+    }
+
     const maybeFullOpportunity = await this._verifyAndAddEstablishmentData(opportunity)
     if (maybeFullOpportunity.isErr) {
       return Result.err(maybeFullOpportunity.error)
     }
     opportunity = maybeFullOpportunity.value
-    // Tags of the steps before the associated data exists, which then carries them (monitorTags())
-    const monitorTags = PartnerMonitorTags.of(partner)
-    const contactIdResult = await this._contactRepository.createOrUpdate(opportunity as ContactDetails, optIn, monitorTags)
+    const contactIdResult = await this._contactRepository.createOrUpdate(
+      opportunity as ContactDetails,
+      optIn,
+      opportunityAssociatedData.value.monitorTags()
+    )
     if (contactIdResult.isErr) {
-      Monitor.error('Error during contact creation', { error: contactIdResult.error }, monitorTags)
+      Monitor.error('Error during contact creation', { error: contactIdResult.error }, opportunityAssociatedData.value.monitorTags())
       return Result.err(contactIdResult.error)
     }
 
     const opportunityWithContactId = this._addContactIdToOpportunity(opportunity, contactIdResult.value.id)
     const opportunityWithOperatorAndContact = this._addContactOperatorToOpportunity(opportunityWithContactId)
-
-    const opportunityAssociatedData = this._createOpportunityAssociatedData(opportunityWithOperatorAndContact, partner)
-    if (opportunityAssociatedData.isErr) {
-      Monitor.error(
-        'Error during the creation of the Opportunity Associated Object',
-        { error: opportunityAssociatedData.error },
-        monitorTags
-      )
-      return Result.err(opportunityAssociatedData.error)
-    }
 
     const opportunityResult = await this._opportunityRepository.create(opportunityWithOperatorAndContact, opportunityAssociatedData.value)
     if (opportunityResult.isErr) {
@@ -85,7 +88,7 @@ export default class OpportunityFeatures {
   }
 
   private _createOpportunityAssociatedData(
-    opportunity: OpportunityWithOperatorContactAndContactId,
+    opportunity: Opportunity,
     partner: string | undefined
   ): Result<OpportunityAssociatedData, Error> {
     // Single construction: the partner is carried whatever the opportunity type
@@ -94,19 +97,19 @@ export default class OpportunityFeatures {
     )
   }
 
-  private _getOpportunityObjectDetails(opportunity: OpportunityWithOperatorContactAndContactId): Result<OpportunityObjectDetails, Error> {
+  private _getOpportunityObjectDetails(opportunity: Opportunity): Result<OpportunityObjectDetails, Error> {
     switch (opportunity.type) {
       case OpportunityType.Program: {
         const associatedProgram = this._getProgramById(opportunity.id)
         if (!associatedProgram) {
-          return Result.err(new Error('Program with id ' + opportunity.id + 'not found'))
+          return Result.err(new Error('Program with id ' + opportunity.id + ' not found'))
         }
         return Result.ok(associatedProgram)
       }
       case OpportunityType.Project: {
         const associatedProject = this._projectFeatures.getById(+opportunity.id)
         if (!associatedProject) {
-          return Result.err(new Error('Project with id ' + opportunity.id + 'not found'))
+          return Result.err(new Error('Project with id ' + opportunity.id + ' not found'))
         }
         return Result.ok(associatedProject)
       }
