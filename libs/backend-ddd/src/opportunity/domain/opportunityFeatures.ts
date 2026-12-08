@@ -18,6 +18,7 @@ import { Operators, ProgramType } from '@tee/data'
 import { ContactDetails, Opportunity, OpportunityType, SiretValidator } from '@tee/common'
 import Monitor from '../../common/domain/monitoring/monitor'
 import { ensureError } from '../../common/domain/error/errors'
+import OpportunityObjectNotFoundError from './opportunityObjectNotFoundError'
 
 export default class OpportunityFeatures {
   constructor(
@@ -102,14 +103,14 @@ export default class OpportunityFeatures {
       case OpportunityType.Program: {
         const associatedProgram = this._getProgramById(opportunity.id)
         if (!associatedProgram) {
-          return Result.err(new Error('Program with id ' + opportunity.id + ' not found'))
+          return Result.err(new OpportunityObjectNotFoundError('Program with id ' + opportunity.id + ' not found'))
         }
         return Result.ok(associatedProgram)
       }
       case OpportunityType.Project: {
         const associatedProject = this._projectFeatures.getById(+opportunity.id)
         if (!associatedProject) {
-          return Result.err(new Error('Project with id ' + opportunity.id + ' not found'))
+          return Result.err(new OpportunityObjectNotFoundError('Project with id ' + opportunity.id + ' not found'))
         }
         return Result.ok(associatedProject)
       }

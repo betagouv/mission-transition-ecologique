@@ -4,11 +4,15 @@ import { AddressInfo } from 'node:net'
 import * as h3 from 'h3'
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 
-const { createOpportunity } = vi.hoisted(() => ({ createOpportunity: vi.fn() }))
+const { createOpportunity, OpportunityObjectNotFoundError } = vi.hoisted(() => ({
+  createOpportunity: vi.fn(),
+  OpportunityObjectNotFoundError: class extends Error {}
+}))
 
 // The route only needs the service and the monitoring of the backend
 vi.mock('@tee/backend-ddd', () => ({
   Monitor: { warning: vi.fn(), error: vi.fn() },
+  OpportunityObjectNotFoundError,
   OpportunityService: class {
     createOpportunity = createOpportunity
   },
@@ -94,5 +98,18 @@ describe('POST /api/opportunities partner', () => {
 
     expect(response.status).toBe(200)
     expect(createOpportunity.mock.calls[0]?.[2]).toBeUndefined()
+  })
+})
+
+describe('POST /api/opportunities unknown program or project', () => {
+  it('answers 404, not 500, when the requested program or project does not exist', async () => {
+    createOpportunity.mockResolvedValue({ isErr: true, error: new OpportunityObjectNotFoundError('Program with id unknown not found') })
+
+    const response = await post({ Authorization: 'Bearer agir-key' }, { opportunity: { ...opportunity, id: 'unknown' }, optIn: true })
+
+    expect(response.status).toBe(404)
+    expect(((await response.json()) as { statusMessage: string }).statusMessage).toBe(
+      'Opportunity not created: Program with id unknown not found'
+    )
   })
 })
