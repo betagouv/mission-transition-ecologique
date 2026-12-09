@@ -2440,7 +2440,7 @@
   },
   {
     "titre": "Étude \"Chaufferie biomasse\"",
-    "promesse": "Étudiez votre projet de chaufferie alimenté par la \"biomasse\"",
+    "promesse": "Réalisez une étude de votre projet de chaleur à partir de biomasse/bois",
     "description": "Vous souhaitez produire de la chaleur à partir de biomasse (bois) en remplacement d’énergies fossiles ? L’ADEME peut financer une **étude de faisabilité**, indispensable avant tout investissement.\n\nCette étude permet de :\\\n– **vérifier la faisabilité technique et économique du projet**,\\\n– **identifier les solutions techniques adaptées à votre site et structurer le montage du projet** (financier, administratif, juridique).\n\nElle vous aide à sécuriser votre projet et à faire des choix rentables, durables et adaptés à vos besoins.",
     "description longue": "La biomasse solide aussi appelé «bois énergie», représente l’ensemble des combustibles d’origine végétale permettant la production de chaleur ou d’électricité. Première source d’énergie renouvelable utilisée en France, le bois doit fortement contribuer aux objectifs climatiques et énergétiques du pays.\n\n\\\nTypes de prestations concernés par le fonds chaleur :\n\n- Etude de faisabilité d’une chaufferie biomasse/Ingénierie des installations de production utilisant la biomasse en combustion.\n- Assistance à la maîtrise d’ouvrage pour la mise en place d’une chaufferie biomasse",
     "début de validité": "01/01/2023",
@@ -2536,7 +2536,7 @@
   },
   {
     "titre": "Étude \"Diagnostic serres\"",
-    "promesse": "Réalisez le diagnostic énergétique de vos serres",
+    "promesse": "Évaluez la performance énergétique de votre installation de serres",
     "description": "L’ADEME finance des **diagnostics énergétiques pour les serres agricoles** afin de :\\\n– **identifier des solutions pour réduire vos consommations d’énergie**,\\\n– **évaluer la pertinence d’investir dans des équipements de production d’énergie renouvelable**.\n\nCe diagnostic analyse l’ensemble de vos installations (éclairage, ventilation, gestion thermique) et propose des solutions adaptées.\n\nVous pourrez ainsi optimiser vos dépenses énergétiques et réduire vos émissions de CO₂. Cette démarche peut permettre de r**éaliser jusqu’à 50 % d’économies d’énergie sur votre site**, tout en vous orientant vers des choix d’investissement plus rentables et écologiques.",
     "début de validité": "01/01/2023",
     "fin de validité": "31/12/2026",
@@ -3276,8 +3276,8 @@
     "type": "tee"
   },
   {
-    "titre": "Étude \"Installation hydroélectrique\"",
-    "promesse": "Étudiez votre projet de mise en place d'une installation hydroélectrique",
+    "titre": "Études pour une installation hydroélectrique",
+    "promesse": "Réalisez une étude de création, d'optimisation ou de réhabilitation de votre installation hydroélectrique",
     "description": "Votre entreprise porte un projet de production d’énergie hydroélectrique ?\\\nL’ADEME peut financer une **étude de potentiel, de faisabilité ou d’avant-projet** pour sécuriser votre investissement.\n\nCette étude permet de :\\\n– **évaluer les conditions techniques, économiques et réglementaires** de votre future installation,\\\n– **analyser les contraintes spécifiques** : débit disponible, impacts environnementaux, raccordement au réseau, autorisations.\n\nElle s’adresse aux projets de création, de réhabilitation ou d’optimisation d’une centrale sur seuil ou barrage existant, et vous aide à dimensionner votre projet au plus juste.",
     "description longue": "Les aménagements concernés par cette étude sont les suivants :\n\n- Réalisation d’un aménagement neuf de production d'énergie sur un seuil existant qui n’a jamais été équipé auparavant ;\n- Remise en service d’un équipement n’étant plus en activité, mais bénéficiant ou pas d’un droit d’eau (fondé en titre, autorisation, etc.) et pouvant prouver l’existence de la chute et des organes qui utilisent ou ont utilisés la force hydraulique ;\n- optimisation d’un équipement complémentaire sur un site actuellement exploité ;\n- le turbinage d’eau déjà captée (eau potable ou eaux usées).\n\nTrois types d'études peuvent être financées :\n\n- l’étude de potentiel devra déterminer le potentiel administratif, énergétique, environnemental et économique des seuils/sites potentiels sur un territoire/cours d’eau défini ;\n- l’étude de faisabilité devra démontrer la faisabilité administrative, technique, environnementale et économique d’une centrale hydroélectrique afin de fournir au maître d’ouvrage des éléments clairs, fiables et chiffrés lui permettant d’apprécier l’intérêt de réaliser ce projet ;\n- l’étude d’avant-projet devra préciser les conditions techniques et économique de réalisation de l’installation au regard de l’implantation sur le site avec des études de sol, des relevés topographiques précis.",
     "début de validité": "01/01/2023",
@@ -4585,7 +4585,7 @@
     "contact question": "https://fondschaleur.ademe.fr/contact/",
     "url": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etude-de-faisabilite-dinstallation-solaire-thermique",
     "nature de l'aide": "étude",
-    "montant du financement": "Jusqu'à 70% du coût de l'étude, dans un maximum de 100 000 €",
+    "montant du financement": "Aide calculée en fonction du projet",
     "ouvert aux administrations publiques": "oui",
     "objectifs": [
       {
@@ -6336,7 +6336,7 @@
     "type": "tee"
   },
   {
-    "titre": "Investissement \"Chaleur bois\"",
+    "titre": "Investissements Production chaleur biomasse/bois",
     "promesse": "Financez votre installation de production de chaleur à partir de biomasse/bois",
     "description": "Vous disposez d’une **étude de faisabilité pour votre projet d'installation de production de chaleur biomasse/bois** et vous souhaitez investir pour le mettre en œuvre ? Cette aide est destinée à subventionner votre installation.",
     "description longue": "Opérations éligibles :\n- les installations pour le secteur Collectif / Tertiaire ayant une production minimum de 1 200 MWh/an d'énergie biomasse sortie chaudière ;\n- les installations en secteur Industrie (et agricole) ayant une production de 1 200 à 12 000 MWh/an biomasse sortie chaudière.",
@@ -7214,7 +7214,7 @@
     "contact question": "https://agirpourlatransition.ademe.fr/form/contact?id_dsp=DSP000893",
     "url": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/gestion-des-biodechets-des-acteurs-economiques",
     "nature de l'aide": "financement",
-    "montant du financement": "Jusqu'à 60 % maximum",
+    "montant du financement": "Aide calculée en fonction du projet",
     "ouvert aux administrations publiques": "oui",
     "objectifs": [
       {
