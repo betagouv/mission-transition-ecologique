@@ -17,18 +17,77 @@ export interface schemaProgram {
   date_ouverture?: string
   date_cloture?: string
   date_mise_a_jour: string
+  // Extension "professionnels" (schéma dispositif-aide-professionnels v0.2.0)
+  base_juridique?: string
+  eligibilite_effectif_minimal?: number
+  eligibilite_effectif_maximal?: number
+  eligibilite_categorie_taille_entreprise?: string[]
+  eligibilite_annees_existence_minimal?: number
+  eligibilite_forme_juridique?: string[]
+  eligibilite_forme_juridique_exclusions?: string[]
+  ciblage_secteur_activite: string[]
+  ciblage_naf?: string[]
+  ciblage_naf_exclusions?: string[]
+  chainage_paiement?: string
 }
 
-export type SchemaProgramCsv = Omit<
-  schemaProgram,
-  'types_aides' | 'porteurs' | 'cibles' | 'eligibilite_geographique' | 'eligibilite_geographique_exclusions'
-> & {
-  types_aides: string
-  porteurs: string
-  cibles: string
-  eligibilite_geographique: string
-  eligibilite_geographique_exclusions: string
-}
+type ListFields =
+  | 'types_aides'
+  | 'porteurs'
+  | 'cibles'
+  | 'eligibilite_geographique'
+  | 'eligibilite_geographique_exclusions'
+  | 'eligibilite_categorie_taille_entreprise'
+  | 'eligibilite_forme_juridique'
+  | 'eligibilite_forme_juridique_exclusions'
+  | 'ciblage_secteur_activite'
+  | 'ciblage_naf'
+  | 'ciblage_naf_exclusions'
+
+type NumberFields = 'eligibilite_effectif_minimal' | 'eligibilite_effectif_maximal' | 'eligibilite_annees_existence_minimal'
+
+export type SchemaProgramCsv = Record<Exclude<keyof schemaProgram, ListFields | NumberFields>, string> &
+  Record<ListFields | NumberFields, string>
+
+// Ordre des colonnes du schéma dispositif-aide-professionnels v0.2.0
+// https://github.com/etalab/schema-dispositif-aide/blob/v0.2.0/build/dispositif-aide-professionnels/schema.json
+export const SCHEMA_FIELD_ORDER: (keyof SchemaProgramCsv)[] = [
+  'id',
+  'titre',
+  'promesse',
+  'description',
+  'eligibilite',
+  'types_aides',
+  'porteurs',
+  'programmes_parents',
+  'url_source',
+  'cibles',
+  'eligibilite_geographique',
+  'eligibilite_geographique_exclusions',
+  'date_ouverture',
+  'date_cloture',
+  'date_mise_a_jour',
+  'base_juridique',
+  'eligibilite_effectif_minimal',
+  'eligibilite_effectif_maximal',
+  'eligibilite_categorie_taille_entreprise',
+  'eligibilite_annees_existence_minimal',
+  'eligibilite_forme_juridique',
+  'eligibilite_forme_juridique_exclusions',
+  'ciblage_secteur_activite',
+  'ciblage_naf',
+  'ciblage_naf_exclusions',
+  'chainage_paiement'
+]
+
+export const DESCRIPTION_MAX_LENGTH = 5000
+export const ALL_SECTORS_LABEL = "tous secteurs d'activité"
+export const MICRO_ENTREPRENEUR_LEGAL_FORM = 'Microentrepreneur'
+// Baserow utilise 31/12/2050 pour signifier "pas de date de fin"
+export const NO_END_DATE_MIN_YEAR = 2050
+// Sections NAF qui peuvent manquer sans exclure "tous secteurs d'activité" :
+// O administration publique (portée par "cibles"), T ménages employeurs, U organisations extraterritoriales
+export const OPTIONAL_SECTIONS_FOR_ALL_SECTORS: string[] = ['O', 'T', 'U']
 
 export enum SchemaAideType {
   Assistance = 'assistance',
@@ -43,7 +102,7 @@ export enum SchemaAideType {
 
 export interface Porteur {
   nom: string
-  siren: string
+  siren?: string
   roles: PorteurRole[]
 }
 
@@ -108,7 +167,9 @@ export const COG_MAPPING: Record<string, string> = {
   Landes: 'DEP-40',
   'Seine-et-Marne': 'DEP-77',
   Jura: 'DEP-39',
-  'Saint-Martin': 'DEP-978',
+  'Saint-Martin': 'COM-978',
+  'Terres australes et antarctiques françaises': 'COM-984',
+  'Wallis et Futuna': 'COM-986',
   'Nouvelle-Calédonie': 'COM-988',
   'Polynésie française': 'COM-987',
   'Saint-Barthélemy': 'COM-977',

@@ -1,6 +1,6 @@
 import { ProgramExport } from '../programExport/programExport'
 
-console.log('▶ Starting the conversion from Baserow to the "dispositif aide" format and CSV export\n')
+console.log('▶ Starting the conversion from Baserow to the "dispositif-aide-professionnels" (v0.2.0) format and CSV export\n')
 
 new ProgramExport()
   .exportAsCsv()
