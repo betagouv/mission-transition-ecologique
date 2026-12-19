@@ -2440,7 +2440,7 @@
   },
   {
     "titre": "Étude \"Chaufferie biomasse\"",
-    "promesse": "Étudiez votre projet de chaufferie alimenté par la \"biomasse\"",
+    "promesse": "Réalisez une étude de votre projet de chaleur à partir de biomasse/bois",
     "description": "Vous souhaitez produire de la chaleur à partir de biomasse (bois) en remplacement d’énergies fossiles ? L’ADEME peut financer une **étude de faisabilité**, indispensable avant tout investissement.\n\nCette étude permet de :\\\n– **vérifier la faisabilité technique et économique du projet**,\\\n– **identifier les solutions techniques adaptées à votre site et structurer le montage du projet** (financier, administratif, juridique).\n\nElle vous aide à sécuriser votre projet et à faire des choix rentables, durables et adaptés à vos besoins.",
     "description longue": "La biomasse solide aussi appelé «bois énergie», représente l’ensemble des combustibles d’origine végétale permettant la production de chaleur ou d’électricité. Première source d’énergie renouvelable utilisée en France, le bois doit fortement contribuer aux objectifs climatiques et énergétiques du pays.\n\n\\\nTypes de prestations concernés par le fonds chaleur :\n\n- Etude de faisabilité d’une chaufferie biomasse/Ingénierie des installations de production utilisant la biomasse en combustion.\n- Assistance à la maîtrise d’ouvrage pour la mise en place d’une chaufferie biomasse",
     "début de validité": "01/01/2023",
@@ -2536,7 +2536,7 @@
   },
   {
     "titre": "Étude \"Diagnostic serres\"",
-    "promesse": "Réalisez le diagnostic énergétique de vos serres",
+    "promesse": "Évaluez la performance énergétique de votre installation de serres",
     "description": "L’ADEME finance des **diagnostics énergétiques pour les serres agricoles** afin de :\\\n– **identifier des solutions pour réduire vos consommations d’énergie**,\\\n– **évaluer la pertinence d’investir dans des équipements de production d’énergie renouvelable**.\n\nCe diagnostic analyse l’ensemble de vos installations (éclairage, ventilation, gestion thermique) et propose des solutions adaptées.\n\nVous pourrez ainsi optimiser vos dépenses énergétiques et réduire vos émissions de CO₂. Cette démarche peut permettre de r**éaliser jusqu’à 50 % d’économies d’énergie sur votre site**, tout en vous orientant vers des choix d’investissement plus rentables et écologiques.",
     "début de validité": "01/01/2023",
     "fin de validité": "31/12/2026",
@@ -3276,8 +3276,8 @@
     "type": "tee"
   },
   {
-    "titre": "Étude \"Installation hydroélectrique\"",
-    "promesse": "Étudiez votre projet de mise en place d'une installation hydroélectrique",
+    "titre": "Études pour une installation hydroélectrique",
+    "promesse": "Réalisez une étude de création, d'optimisation ou de réhabilitation de votre installation hydroélectrique",
     "description": "Votre entreprise porte un projet de production d’énergie hydroélectrique ?\\\nL’ADEME peut financer une **étude de potentiel, de faisabilité ou d’avant-projet** pour sécuriser votre investissement.\n\nCette étude permet de :\\\n– **évaluer les conditions techniques, économiques et réglementaires** de votre future installation,\\\n– **analyser les contraintes spécifiques** : débit disponible, impacts environnementaux, raccordement au réseau, autorisations.\n\nElle s’adresse aux projets de création, de réhabilitation ou d’optimisation d’une centrale sur seuil ou barrage existant, et vous aide à dimensionner votre projet au plus juste.",
     "description longue": "Les aménagements concernés par cette étude sont les suivants :\n\n- Réalisation d’un aménagement neuf de production d'énergie sur un seuil existant qui n’a jamais été équipé auparavant ;\n- Remise en service d’un équipement n’étant plus en activité, mais bénéficiant ou pas d’un droit d’eau (fondé en titre, autorisation, etc.) et pouvant prouver l’existence de la chute et des organes qui utilisent ou ont utilisés la force hydraulique ;\n- optimisation d’un équipement complémentaire sur un site actuellement exploité ;\n- le turbinage d’eau déjà captée (eau potable ou eaux usées).\n\nTrois types d'études peuvent être financées :\n\n- l’étude de potentiel devra déterminer le potentiel administratif, énergétique, environnemental et économique des seuils/sites potentiels sur un territoire/cours d’eau défini ;\n- l’étude de faisabilité devra démontrer la faisabilité administrative, technique, environnementale et économique d’une centrale hydroélectrique afin de fournir au maître d’ouvrage des éléments clairs, fiables et chiffrés lui permettant d’apprécier l’intérêt de réaliser ce projet ;\n- l’étude d’avant-projet devra préciser les conditions techniques et économique de réalisation de l’installation au regard de l’implantation sur le site avec des études de sol, des relevés topographiques précis.",
     "début de validité": "01/01/2023",
@@ -4585,7 +4585,7 @@
     "contact question": "https://fondschaleur.ademe.fr/contact/",
     "url": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etude-de-faisabilite-dinstallation-solaire-thermique",
     "nature de l'aide": "étude",
-    "montant du financement": "Jusqu'à 70% du coût de l'étude, dans un maximum de 100 000 €",
+    "montant du financement": "Aide calculée en fonction du projet",
     "ouvert aux administrations publiques": "oui",
     "objectifs": [
       {
@@ -6336,7 +6336,7 @@
     "type": "tee"
   },
   {
-    "titre": "Investissement \"Chaleur bois\"",
+    "titre": "Investissements Production chaleur biomasse/bois",
     "promesse": "Financez votre installation de production de chaleur à partir de biomasse/bois",
     "description": "Vous disposez d’une **étude de faisabilité pour votre projet d'installation de production de chaleur biomasse/bois** et vous souhaitez investir pour le mettre en œuvre ? Cette aide est destinée à subventionner votre installation.",
     "description longue": "Opérations éligibles :\n- les installations pour le secteur Collectif / Tertiaire ayant une production minimum de 1 200 MWh/an d'énergie biomasse sortie chaudière ;\n- les installations en secteur Industrie (et agricole) ayant une production de 1 200 à 12 000 MWh/an biomasse sortie chaudière.",
@@ -7214,7 +7214,7 @@
     "contact question": "https://agirpourlatransition.ademe.fr/form/contact?id_dsp=DSP000893",
     "url": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/gestion-des-biodechets-des-acteurs-economiques",
     "nature de l'aide": "financement",
-    "montant du financement": "Jusqu'à 60 % maximum",
+    "montant du financement": "Aide calculée en fonction du projet",
     "ouvert aux administrations publiques": "oui",
     "objectifs": [
       {
@@ -27329,6 +27329,7 @@
     "promesse": "Financez vos investissements, conseils ou recrutement en faveur de la transition écologique",
     "description": "La Région Île de France accompagne financièrement les TPE et les PME dans leur transition écologique et énergétique, ainsi que dans les projets créateurs d'emplois, à travers deux dispositifs : TP'up et PM'up.",
     "description longue": "Sont éligibles les projets de filières et d'activités stratégiques régionales et de l'économie sociale et solidaire, avec des enjeux de souveraineté, d'industrialisation et de décarbonation.\n\n\n\nLes dépenses éligibles sont : \n\n- Les investissements matériels /immatériels.\n- Les prestations de conseil.\n- Le développement international.\n- Un recrutement sur une fonction « Transition écologique et énergétique ».",
+    "début de validité": "01/01/2020",
     "fin de validité": "31/12/2050",
     "illustration": "images/TEE_ampoule.webp",
     "opérateur de contact": "Région Île-de-France",
@@ -27423,6 +27424,7 @@
         ]
       },
       "validity": {
+        "start": "01/01/2020",
         "end": "31/12/2050"
       },
       "priorityObjectives": [
@@ -27438,6 +27440,315 @@
       ]
     },
     "id": "tp-up-pm-up-idf",
+    "type": "tee"
+  },
+  {
+    "titre": "Aide aux observatoires territoriaux",
+    "promesse": "Financez la création ou le fonctionnement de votre observatoire régional",
+    "description": "Vous animez un observatoire régional ou vous souhaitez en créer un sur la thématique Climat-Air-Énergie ou Économie circulaire-Déchets-Ressources ? L'ADEME vous accompagne financièrement.",
+    "description longue": "- L’aide à la création est une aide forfaitaire apportée en une seule fois par observatoire et par mission (Climat Air Énergie, ou Économie circulaire, Déchets et Ressources) : un observatoire portant deux missions pourra bénéficier de deux aides à la création. L’aide à la création est cumulable avec l’aide au fonctionnement sur une même période. L’ADEME apporte aussi une aide pour les études de préfiguration d’un observatoire.\n- L’aide au fonctionnement est une aide annuelle qui peut être cumulée par mission (Climat Air Énergie, ou Économie circulaire, Déchets et Ressources) : un observatoire portant deux missions pourra bénéficier de deux aides au fonctionnement.",
+    "début de validité": "01/01/2027",
+    "fin de validité": "31/01/2027",
+    "illustration": "images/TEE_eolienne.webp",
+    "opérateur de contact": "ADEME",
+    "contact question": "https://agirpourlatransition.ademe.fr/form/contact?id_dsp=DSP000865",
+    "url": "https://agirpourlatransition.ademe.fr/collectivites/aides-financieres/catalogue/2026/aide-la-creation-et-au-fonctionnement-des-observatoires-territoriaux",
+    "nature de l'aide": "financement",
+    "montant du financement": "Aide calculée en fonction du projet",
+    "objectifs": [
+      {
+        "description": "Consultez la documentation de l’ADEME ou contactez un conseiller pour vérifier l’éligibilité de votre projet.",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/sites/default/files/Aides%20observatoires%20territoriaux%20-%20Conditions%20d%27%C3%A9ligibilit%C3%A9%20et%20de%20financement%20-%202026.pdf",
+            "texte": "Conditions d'éligibilité et de financement"
+          }
+        ]
+      },
+      {
+        "description": "Créez un compte ADEME pour pouvoir déposer votre dossier.",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/inscription",
+            "texte": "Créer mon compte ADEME"
+          }
+        ]
+      },
+      {
+        "description": "Déposez votre demande d'aide : informations administratives, description du projet, détails techniques et financiers, étude de faisabilité, etc. À ce stade, votre investissement ne doit pas avoir été réalisé !",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/collectivites/aides-financieres/catalogue/2026/aide-la-creation-et-au-fonctionnement-des-observatoires-territoriaux",
+            "texte": "Déposer mon dossier"
+          }
+        ]
+      },
+      {
+        "description": "L'ADEME étudie votre demande d'aide. Si votre demande est acceptée, recevez un contrat de financement précisant le montant d’aide maximum, les conditions et les modalités de versement."
+      },
+      {
+        "description": "Réalisez vos investissements."
+      }
+    ],
+    "conditions d'éligibilité": {
+      "taille de l'entreprise": [
+        "Toutes tailles",
+        "Éligible aux micro-entreprises"
+      ],
+      "secteur géographique": [
+        "France et territoires d'outre-mer"
+      ],
+      "secteur d'activité": [
+        "Structures animant un ou plusieurs observatoires territoriaux"
+      ],
+      "nombre d'années d'activité": [
+        "Éligible à toutes les entreprises"
+      ]
+    },
+    "eligibilityData": {
+      "company": {
+        "allowedNafSections": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ]
+      },
+      "validity": {
+        "start": "01/01/2027",
+        "end": "31/01/2027"
+      },
+      "priorityObjectives": [
+        "waste",
+        "energy",
+        "environmental",
+        "eco-design",
+        "biodiversite"
+      ]
+    },
+    "id": "aide-observatoires-territoriaux",
+    "type": "tee"
+  },
+  {
+    "titre": "Aide aux collectivités pour la qualité de l'air",
+    "promesse": "Financez vos études pour l'amélioration de la qualité de l'air",
+    "description": "Vous êtes une collectivité locale et vous souhaitez mener une étude afin de définir et d'accompagner les actions pertinentes à l'amélioration de la qualité de l'air, hors obligations légales et règlementaires ? L'ADEME vous accompagne financièrement.",
+    "description longue": "Les aides seront accordées en priorité :\n\n- **pour la qualité de l’air extérieur**, aux territoires dépassant ou risquant de dépasser les valeurs limites et les valeurs guides de polluants dans l’air.\n- **pour la qualité de l’air intérieur**, aux projets dans les crèches et les établissements scolaires.",
+    "début de validité": "01/01/2027",
+    "fin de validité": "31/12/2027",
+    "illustration": "images/TEE_ampoule.webp",
+    "opérateur de contact": "ADEME",
+    "contact question": "https://agirpourlatransition.ademe.fr/form/contact?id_dsp=DSP000868",
+    "url": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/aact-air-aide-laction-des-collectivites-territoriales-en-faveur-de-la-qualite-de-lair",
+    "nature de l'aide": "étude",
+    "montant du financement": "Aide calculée en fonction du projet",
+    "objectifs": [
+      {
+        "description": "Consultez la documentation de l’ADEME ou contactez un conseiller pour vérifier l’éligibilité de votre projet.",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/sites/default/files/AACT-AIR%20-%20Conditions%20d%27%C3%A9ligibilit%C3%A9%20et%20de%20financement%20-%202026.pdf",
+            "texte": "Conditions d'éligibilité et de financement"
+          }
+        ]
+      },
+      {
+        "description": "Créez un compte ADEME pour pouvoir déposer votre dossier.",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/inscription",
+            "texte": "Créer mon compte ADEME"
+          }
+        ]
+      },
+      {
+        "description": "Déposez votre demande d'aide : informations administratives, description du projet, détails techniques et financiers, étude de faisabilité, etc. À ce stade, votre investissement ne doit pas avoir été réalisé !",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/aact-air-aide-laction-des-collectivites-territoriales-en-faveur-de-la-qualite-de-lair",
+            "texte": "Déposer mon dossier"
+          }
+        ]
+      },
+      {
+        "description": "L'ADEME étudie votre demande d'aide. Si votre demande est acceptée, recevez un contrat de financement précisant le montant d’aide maximum, les conditions et les modalités de versement."
+      },
+      {
+        "description": "Réalisez votre étude."
+      }
+    ],
+    "conditions d'éligibilité": {
+      "taille de l'entreprise": [
+        "Toutes tailles",
+        "Éligible aux micro-entreprises"
+      ],
+      "secteur géographique": [
+        "France et territoires d'outre-mer"
+      ],
+      "secteur d'activité": [
+        "Collectivités territoriales"
+      ],
+      "nombre d'années d'activité": [
+        "Éligible à toutes les entreprises"
+      ]
+    },
+    "ademeThemes": [
+      "01",
+      "01_11",
+      "01_12"
+    ],
+    "eligibilityData": {
+      "company": {
+        "allowedNafSections": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ]
+      },
+      "validity": {
+        "start": "01/01/2027",
+        "end": "31/12/2027"
+      },
+      "priorityObjectives": [
+        "environmental"
+      ]
+    },
+    "id": "aact-air",
+    "type": "tee"
+  },
+  {
+    "titre": "Résorption des décharges littorales",
+    "promesse": "Financez la réhabilitation d'une décharge littorale historique qui présente un risque de pollution maritime",
+    "description": "Vous avez pour projet de résorber et de réhabiliter une décharge littorale historique qui présente le risque de larguer les déchets en mer ? L’ADEME peut vous soutenir financièrement dans le cadre du plan national de résorption en 10 ans de ces sites.",
+    "début de validité": "04/01/2027",
+    "fin de validité": "31/12/2027",
+    "illustration": "images/TEE_eolienne.webp",
+    "opérateur de contact": "ADEME",
+    "contact question": "https://agirpourlatransition.ademe.fr/form/contact?id_dsp=DSP000870",
+    "url": "https://agirpourlatransition.ademe.fr/collectivites/aides-financieres/catalogue/2026/resorption-des-decharges-littorales-historiques-risque-de-relargage-des-dechets-en-mer",
+    "nature de l'aide": "financement",
+    "montant du financement": "Aide calculée en fonction du projet",
+    "objectifs": [
+      {
+        "description": "Consultez la documentation de l’ADEME ou contactez un conseiller pour vérifier l’éligibilité de votre projet.",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/sites/default/files/D%C3%A9charges%20littorales%20-%20Conditions%20d%27%C3%A9ligibilit%C3%A9%20et%20de%20financement%20-%202026.pdf",
+            "texte": "Conditions d'éligibilité et de financement"
+          }
+        ]
+      },
+      {
+        "description": "Créez un compte ADEME pour pouvoir déposer votre dossier.",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/inscription",
+            "texte": "Créer mon compte ADEME"
+          }
+        ]
+      },
+      {
+        "description": "Déposez votre demande d'aide : informations administratives, description du projet, détails techniques et financiers, étude de faisabilité, etc. À ce stade, votre investissement ne doit pas avoir été réalisé !",
+        "liens": [
+          {
+            "lien": "https://agirpourlatransition.ademe.fr/collectivites/aides-financieres/catalogue/2026/resorption-des-decharges-littorales-historiques-risque-de-relargage-des-dechets-en-mer",
+            "texte": "Déposer mon dossier"
+          }
+        ]
+      },
+      {
+        "description": "L'ADEME étudie votre demande d'aide. Si votre demande est acceptée, recevez un contrat de financement précisant le montant d’aide maximum, les conditions et les modalités de versement."
+      },
+      {
+        "description": "Réalisez vos investissements."
+      }
+    ],
+    "conditions d'éligibilité": {
+      "taille de l'entreprise": [
+        "Toutes tailles",
+        "Éligible aux micro-entreprises"
+      ],
+      "secteur géographique": [
+        "France et territoires d'outre-mer"
+      ],
+      "secteur d'activité": [
+        "Tous secteurs d'activité"
+      ],
+      "nombre d'années d'activité": [
+        "Éligible à toutes les entreprises"
+      ]
+    },
+    "eligibilityData": {
+      "company": {
+        "allowedNafSections": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ]
+      },
+      "validity": {
+        "start": "04/01/2027",
+        "end": "31/12/2027"
+      },
+      "priorityObjectives": [
+        "waste",
+        "environmental",
+        "biodiversite"
+      ]
+    },
+    "id": "resorption-decharges-littorales-historiques",
     "type": "tee"
   }
 ]
