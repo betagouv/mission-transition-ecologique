@@ -21,9 +21,15 @@ export interface ProjectType {
   descriptionLinkedProjects?: string
   linkedProjects: ProjectId[]
   titleFaq?: string
+  /** Keys are NAF rév. 2 codes, like the SIRENE ones */
   priority: ProjectPriority
+  /** `priority` converted to NAF 2025, for external consumers of projects.json */
+  priorityNaf2025: ProjectPriority
   highlightPriority: number | null
+  /** NAF rév. 2 sections, compared to the SIRENE ones for the eligibility */
   sectors: string[]
+  /** `sectors` converted to NAF 2025, for external consumers of projects.json */
+  sectorsNaf2025: string[]
   metaTitle?: string
   metaDescription?: string
   faqs: FaqQuestionItem[]

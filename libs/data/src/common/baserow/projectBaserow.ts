@@ -8,6 +8,7 @@ import { ImageBaserow } from './imageBaserow'
 import { Logger } from '../logger/logger'
 import { LogLevel } from '../logger/types'
 import { ProjectPriority } from '../../project/types/shared'
+import { NafRev2ToNaf2025Converter } from '../naf/nafRev2ToNaf2025Converter'
 
 export class ProjectBaserow extends AbstractBaserow {
   private readonly _imagePath = '/images/projet/'
@@ -85,6 +86,8 @@ export class ProjectBaserow extends AbstractBaserow {
     }
 
     const redirect = this._generateRedirect(baserowProject)
+    const priority = this._generatePriority(baserowProject.Prio, baserowProject['Prios spécifiques'], baserowProject)
+    const sectors = this._generateSectors(baserowProject as BaserowSectors)
 
     return {
       id: baserowProject.id,
@@ -105,9 +108,11 @@ export class ProjectBaserow extends AbstractBaserow {
         : undefined,
       descriptionLinkedProjects: baserowProject['Description - Projets complémentaires'] ?? undefined,
       linkedProjects: ReplacerBaserow.linkObjectsByIds(baserowProject['Projets complémentaires']),
-      priority: this._generatePriority(baserowProject.Prio, baserowProject['Prios spécifiques'], baserowProject),
+      priority,
+      priorityNaf2025: this._generatePriorityNaf2025(priority, baserowProject),
       highlightPriority: baserowProject['Mise En Avant'],
-      sectors: this._generateSectors(baserowProject as BaserowSectors),
+      sectors,
+      sectorsNaf2025: NafRev2ToNaf2025Converter.convertSectors(sectors),
       titleFaq: baserowProject['Titre - FAQ'] ? baserowProject['Titre - FAQ'] : undefined,
       status: this._convertStatus(baserowProject?.Statut),
       ...(redirect !== undefined && { redirectTo: redirect }),
@@ -220,5 +225,19 @@ export class ProjectBaserow extends AbstractBaserow {
       })
 
     return result
+  }
+
+  private _generatePriorityNaf2025(priority: ProjectPriority, project: BaserowProject): ProjectPriority {
+    const { priority: priorityNaf2025, unconverted } = NafRev2ToNaf2025Converter.convertPriority(priority)
+    if (unconverted.length) {
+      this._logger.log(
+        LogLevel.Major,
+        'Prio spécifique sans équivalent NAF 2025 connu, absente de priorityNaf2025',
+        project.Titre,
+        project.id,
+        unconverted
+      )
+    }
+    return priorityNaf2025
   }
 }
