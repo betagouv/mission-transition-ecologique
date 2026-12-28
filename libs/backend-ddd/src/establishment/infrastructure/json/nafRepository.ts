@@ -1,4 +1,4 @@
-import { nafMapping } from '@tee/data/static'
+import { naf2025ToRev2, nafMapping } from '@tee/data/static'
 import { Maybe } from 'true-myth'
 import { NafRepository as NafRepositoryType } from '../../domain/spi'
 import { CompanyActivityType, NAF1, normalizeString } from '@tee/common'
@@ -59,7 +59,9 @@ export class NafRepository implements NafRepositoryType {
   private _findNafData(nafCode: string): NafData | undefined {
     if (this._lastNafCode !== nafCode) {
       this._lastNafCode = nafCode
-      this._lastNafData = nafMapping.find((data: data) => data.NIV5 === nafCode)
+      // From 5 January 2027 Insee returns NAF 2025 codes, while our data stays in NAF rév. 2
+      const nafRev2Code = (naf2025ToRev2 as Record<string, string>)[nafCode] ?? nafCode
+      this._lastNafData = nafMapping.find((data: data) => data.NIV5 === nafRev2Code)
     }
     return this._lastNafData
   }

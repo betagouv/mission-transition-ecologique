@@ -35,6 +35,8 @@ export { redirects }
 // #####> OTHERS DATA ######
 export { default as communes } from './communes.json'
 export { default as nafMapping } from './nafMapping.json'
+// NAF 2025 -> NAF rév. 2: Insee correspondence table, and when several old codes fit, the one most companies come from
+export { default as naf2025ToRev2 } from './naf2025ToRev2.json'
 
 // Raw "recherche-entreprises" API results keyed by SIRET, served instead of the real API with test data
 export { default as establishmentsTests } from './establishments_tests.json'
