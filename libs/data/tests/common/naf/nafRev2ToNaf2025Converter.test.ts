@@ -53,14 +53,22 @@ describe('NafRev2ToNaf2025Converter', () => {
       expect(NafRev2ToNaf2025Converter.convertPriority({ default: 10, K: 4, J: 3 }).priority).toEqual({ default: 10, J: 3, K: 3, L: 4 })
     })
 
-    test.each(['55', '55.3', '56', '86.1'])('keeps the code %s, unchanged in NAF 2025', (code) => {
+    // 55, 55.3, 56 and 86.1 are the codes used in projects.json
+    test.each(['55', '55.3', '56', '86.1', '55.30'])('keeps the code %s, whose activities all stay under it in NAF 2025', (code) => {
       expect(NafRev2ToNaf2025Converter.convertPriority({ default: 10, [code]: 2 })).toEqual({
         priority: { default: 10, [code]: 2 },
         unconverted: []
       })
     })
 
-    test.each(['45', '01.11Z', 'W', 'toString'])('leaves out and reports %s, without a known equivalent', (code) => {
+    test.each(['45', '01.11Z', '55.30Z'])('leaves out and reports the code %s, whose activities change code in NAF 2025', (code) => {
+      expect(NafRev2ToNaf2025Converter.convertPriority({ default: 10, [code]: 2 })).toEqual({
+        priority: { default: 10 },
+        unconverted: [code]
+      })
+    })
+
+    test.each(['W', '6', '04', '55.', '553', '55.3Z', '55.30z', 'toString'])('leaves out and reports %s, not a NAF rév. 2 code', (code) => {
       expect(NafRev2ToNaf2025Converter.convertPriority({ default: 10, [code]: 2 })).toEqual({
         priority: { default: 10 },
         unconverted: [code]

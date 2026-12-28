@@ -232,7 +232,7 @@ export class ProjectBaserow extends AbstractBaserow {
     if (unconverted.length) {
       this._logger.log(
         LogLevel.Major,
-        'Prio spécifique sans équivalent NAF 2025 connu, absente de priorityNaf2025',
+        'Prio spécifique sans équivalent NAF 2025, absente de priorityNaf2025',
         project.Titre,
         project.id,
         unconverted
