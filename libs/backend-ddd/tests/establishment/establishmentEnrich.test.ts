@@ -10,6 +10,7 @@ import {
   trueAdministrationClassifier
 } from './testing'
 import { CityToRegionMapping } from '../../src/establishment/infrastructure/json/cityToRegionMapping'
+import { NafRepository as JsonNafRepository } from '../../src/establishment/infrastructure/json/nafRepository'
 import { EstablishmentDetails } from '../../src/establishment/domain/types'
 
 const DUMMY_SIRET = '00000000000000'
@@ -42,6 +43,43 @@ EXPECT the result to have Naf label information derived from the provided NafRep
 
     expect(establishment.nafSectionCode === DUMMY_SECTION_CODE)
     expect(establishment.nafLabel === DUMMY_NAF_LABEL)
+  })
+})
+
+describe(`
+GIVEN  an establishment with a NAF 2025 code
+WHEN   fetching or searching establishment data
+EXPECT the label to be set, but not the section, since sections are compared to NAF rév. 2 data
+`, () => {
+  const createFeatures = async () => {
+    const dummyEstablishment = await dummyEstablishmentRepository.get(DUMMY_SIRET)
+    expectToBeOk(dummyEstablishment)
+    const establishment: EstablishmentDetails = { ...dummyEstablishment.value, nafCode: '62.10Y' }
+
+    return new EstablishmentFeatures(
+      {
+        get: () => Promise.resolve(Result.ok(establishment)),
+        search: () => Promise.resolve(Result.ok({ resultCount: 1, establishments: [establishment] }))
+      },
+      nothingRegionMapping,
+      new JsonNafRepository(),
+      falseAdministrationClassifier
+    )
+  }
+
+  test('getBySiret gives nafLabel without nafSectionCode', async () => {
+    const establishmentResult = await (await createFeatures()).getBySiret(DUMMY_SIRET)
+
+    expectToBeOk(establishmentResult)
+    expect(establishmentResult.value.nafLabel).toBe('Activités de programmation informatique')
+    expect(establishmentResult.value).not.toHaveProperty('nafSectionCode')
+  })
+
+  test('search gives secteur with an empty codeNAF1', async () => {
+    const searchResult = await (await createFeatures()).search('multi', 1)
+
+    expectToBeOk(searchResult)
+    expect(searchResult.value.establishments[0]).toMatchObject({ secteur: 'Activités de programmation informatique', codeNAF1: '' })
   })
 })
 
