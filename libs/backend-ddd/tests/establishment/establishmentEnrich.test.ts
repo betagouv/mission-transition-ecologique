@@ -41,8 +41,8 @@ EXPECT the result to have Naf label information derived from the provided NafRep
     expectToBeOk(establishmentResult)
     const establishment = establishmentResult.value
 
-    expect(establishment.nafSectionCode === DUMMY_SECTION_CODE)
-    expect(establishment.nafLabel === DUMMY_NAF_LABEL)
+    expect(establishment.nafSectionCode).toBe(DUMMY_SECTION_CODE)
+    expect(establishment.nafLabel).toBe(DUMMY_NAF_LABEL)
   })
 })
 
@@ -106,7 +106,7 @@ EXPECT the result to have region data provided by the RegionMapping
     expectToBeOk(establishmentResult)
     const establishment = establishmentResult.value
 
-    expect(establishment.region === DUMMY_REGION)
+    expect(establishment.region).toBe(DUMMY_REGION)
   })
 })
 
