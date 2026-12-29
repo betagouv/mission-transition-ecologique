@@ -1,0 +1,7472 @@
+[
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.11Y",
+    "NIV4": "01.11",
+    "NIV3": "01.1",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de céréales, à l’exception du riz, de légumineuses et de graines oléagineuses"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.12Y",
+    "NIV4": "01.12",
+    "NIV3": "01.1",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture du riz"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.13Y",
+    "NIV4": "01.13",
+    "NIV3": "01.1",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de légumes, de melons, de racines et de tubercules"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.14Y",
+    "NIV4": "01.14",
+    "NIV3": "01.1",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de la canne à sucre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.15Y",
+    "NIV4": "01.15",
+    "NIV3": "01.1",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture du tabac"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.16Y",
+    "NIV4": "01.16",
+    "NIV3": "01.1",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de plantes à fibres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.19Y",
+    "NIV4": "01.19",
+    "NIV3": "01.1",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Autres cultures non permanentes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.21Y",
+    "NIV4": "01.21",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de la vigne"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.22Y",
+    "NIV4": "01.22",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de fruits tropicaux et subtropicaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.23Y",
+    "NIV4": "01.23",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture d’agrumes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.24Y",
+    "NIV4": "01.24",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de fruits à pépins et à noyau"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.25Y",
+    "NIV4": "01.25",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture d’autres fruits d’arbres ou d’arbustes et de fruits à coque"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.26Y",
+    "NIV4": "01.26",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de fruits oléagineux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.27Y",
+    "NIV4": "01.27",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de plantes à boissons"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.28Y",
+    "NIV4": "01.28",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.29Y",
+    "NIV4": "01.29",
+    "NIV3": "01.2",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Autres cultures permanentes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.30Y",
+    "NIV4": "01.30",
+    "NIV3": "01.3",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Reproduction de plantes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.41Y",
+    "NIV4": "01.41",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage de vaches laitières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.42Y",
+    "NIV4": "01.42",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage d’autres bovins et de buffles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.43Y",
+    "NIV4": "01.43",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage de chevaux et d’autres équidés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.44Y",
+    "NIV4": "01.44",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage de chameaux et d’autres camélidés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.45Y",
+    "NIV4": "01.45",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage d’ovins et de caprins"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.46Y",
+    "NIV4": "01.46",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage de porcins"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.47Y",
+    "NIV4": "01.47",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage de volailles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.48G",
+    "NIV4": "01.48",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Apiculture"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.48H",
+    "NIV4": "01.48",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage d'autres animaux destinés à la consommation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.48J",
+    "NIV4": "01.48",
+    "NIV3": "01.4",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Élevage d'animaux de compagnie et d'autres animaux n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.50Y",
+    "NIV4": "01.50",
+    "NIV3": "01.5",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Culture et élevage associés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.61Y",
+    "NIV4": "01.61",
+    "NIV3": "01.6",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Activités de soutien aux cultures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.62Y",
+    "NIV4": "01.62",
+    "NIV3": "01.6",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Activités de soutien à la production animale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.63Y",
+    "NIV4": "01.63",
+    "NIV3": "01.6",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Traitement primaire des récoltes et traitement des semences"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "01.70Y",
+    "NIV4": "01.70",
+    "NIV3": "01.7",
+    "NIV2": "01",
+    "NIV1": "A",
+    "label_vf": "Chasse, piégeage et activités de service connexes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "02.10Y",
+    "NIV4": "02.10",
+    "NIV3": "02.1",
+    "NIV2": "02",
+    "NIV1": "A",
+    "label_vf": "Sylviculture et autres activités forestières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "02.20Y",
+    "NIV4": "02.20",
+    "NIV3": "02.2",
+    "NIV2": "02",
+    "NIV1": "A",
+    "label_vf": "Exploitation forestière"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "02.30Y",
+    "NIV4": "02.30",
+    "NIV3": "02.3",
+    "NIV2": "02",
+    "NIV1": "A",
+    "label_vf": "Récolte de produits forestiers non ligneux poussant à l’état sauvage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "02.40Y",
+    "NIV4": "02.40",
+    "NIV3": "02.4",
+    "NIV2": "02",
+    "NIV1": "A",
+    "label_vf": "Activités de soutien à l’exploitation forestière"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "03.11Y",
+    "NIV4": "03.11",
+    "NIV3": "03.1",
+    "NIV2": "03",
+    "NIV1": "A",
+    "label_vf": "Pêche en mer"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "03.12Y",
+    "NIV4": "03.12",
+    "NIV3": "03.1",
+    "NIV2": "03",
+    "NIV1": "A",
+    "label_vf": "Pêche en eau douce"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "03.21Y",
+    "NIV4": "03.21",
+    "NIV3": "03.2",
+    "NIV2": "03",
+    "NIV1": "A",
+    "label_vf": "Aquaculture en mer"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "03.22Y",
+    "NIV4": "03.22",
+    "NIV3": "03.2",
+    "NIV2": "03",
+    "NIV1": "A",
+    "label_vf": "Aquaculture en eau douce"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "03.30Y",
+    "NIV4": "03.30",
+    "NIV3": "03.3",
+    "NIV2": "03",
+    "NIV1": "A",
+    "label_vf": "Activités de soutien à la pêche et l’aquaculture"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "05.10Y",
+    "NIV4": "05.10",
+    "NIV3": "05.1",
+    "NIV2": "05",
+    "NIV1": "B",
+    "label_vf": "Extraction de houille"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "05.20Y",
+    "NIV4": "05.20",
+    "NIV3": "05.2",
+    "NIV2": "05",
+    "NIV1": "B",
+    "label_vf": "Extraction de lignite"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "06.10Y",
+    "NIV4": "06.10",
+    "NIV3": "06.1",
+    "NIV2": "06",
+    "NIV1": "B",
+    "label_vf": "Extraction de pétrole brut"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "06.20Y",
+    "NIV4": "06.20",
+    "NIV3": "06.2",
+    "NIV2": "06",
+    "NIV1": "B",
+    "label_vf": "Extraction de gaz naturel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "07.10Y",
+    "NIV4": "07.10",
+    "NIV3": "07.1",
+    "NIV2": "07",
+    "NIV1": "B",
+    "label_vf": "Extraction de minerais de fer"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "07.21Y",
+    "NIV4": "07.21",
+    "NIV3": "07.2",
+    "NIV2": "07",
+    "NIV1": "B",
+    "label_vf": "Extraction de minerais d’uranium et de thorium"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "07.29Y",
+    "NIV4": "07.29",
+    "NIV3": "07.2",
+    "NIV2": "07",
+    "NIV1": "B",
+    "label_vf": "Extraction d’autres minerais de métaux non ferreux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "08.11Y",
+    "NIV4": "08.11",
+    "NIV3": "08.1",
+    "NIV2": "08",
+    "NIV1": "B",
+    "label_vf": "Extraction de pierres ornementales, de calcaire industriel, de gypse, d’ardoise et d’autres pierres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "08.12Y",
+    "NIV4": "08.12",
+    "NIV3": "08.1",
+    "NIV2": "08",
+    "NIV1": "B",
+    "label_vf": "Exploitation de gravières et sablières, extraction d’argiles et de kaolin"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "08.91Y",
+    "NIV4": "08.91",
+    "NIV3": "08.9",
+    "NIV2": "08",
+    "NIV1": "B",
+    "label_vf": "Extraction de minéraux chimiques et d’engrais minéraux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "08.92Y",
+    "NIV4": "08.92",
+    "NIV3": "08.9",
+    "NIV2": "08",
+    "NIV1": "B",
+    "label_vf": "Extraction de tourbe"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "08.93Y",
+    "NIV4": "08.93",
+    "NIV3": "08.9",
+    "NIV2": "08",
+    "NIV1": "B",
+    "label_vf": "Production de sel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "08.99Y",
+    "NIV4": "08.99",
+    "NIV3": "08.9",
+    "NIV2": "08",
+    "NIV1": "B",
+    "label_vf": "Autres activités extractives n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "09.10Y",
+    "NIV4": "09.10",
+    "NIV3": "09.1",
+    "NIV2": "09",
+    "NIV1": "B",
+    "label_vf": "Activités de soutien à l’extraction d’hydrocarbures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "09.90Y",
+    "NIV4": "09.90",
+    "NIV3": "09.9",
+    "NIV2": "09",
+    "NIV1": "B",
+    "label_vf": "Activités de soutien aux autres industries extractives"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.11Y",
+    "NIV4": "10.11",
+    "NIV3": "10.1",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Transformation et conservation de la viande, à l’exception de la viande de volaille"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.12Y",
+    "NIV4": "10.12",
+    "NIV3": "10.1",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Transformation et conservation de la viande de volaille"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.13G",
+    "NIV4": "10.13",
+    "NIV3": "10.1",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Préparation industrielle de produits à base de viande"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.13H",
+    "NIV4": "10.13",
+    "NIV3": "10.1",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Préparation de produits à base de viande associée à leur vente au détail"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.20Y",
+    "NIV4": "10.20",
+    "NIV3": "10.2",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Transformation et conservation de poisson, de crustacés et de mollusques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.31Y",
+    "NIV4": "10.31",
+    "NIV3": "10.3",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Transformation et conservation de pommes de terre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.32Y",
+    "NIV4": "10.32",
+    "NIV3": "10.3",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Préparation de jus de fruits et légumes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.39G",
+    "NIV4": "10.39",
+    "NIV3": "10.3",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Autre transformation et conservation de légumes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.39H",
+    "NIV4": "10.39",
+    "NIV3": "10.3",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Autre transformation et conservation de fruits"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.41Y",
+    "NIV4": "10.41",
+    "NIV3": "10.4",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’huiles et graisses"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.42Y",
+    "NIV4": "10.42",
+    "NIV3": "10.4",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de margarine et graisses comestibles similaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.51G",
+    "NIV4": "10.51",
+    "NIV3": "10.5",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de lait liquide, crèmes de lait et laits fermentés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.51H",
+    "NIV4": "10.51",
+    "NIV3": "10.5",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de fromage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.51J",
+    "NIV4": "10.51",
+    "NIV3": "10.5",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de beurre et d'autres produits laitiers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.52Y",
+    "NIV4": "10.52",
+    "NIV3": "10.5",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de crèmes glacées et autres glaces alimentaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.61G",
+    "NIV4": "10.61",
+    "NIV3": "10.6",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Meunerie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.61H",
+    "NIV4": "10.61",
+    "NIV3": "10.6",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Autres activités du travail des grains"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.62Y",
+    "NIV4": "10.62",
+    "NIV3": "10.6",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de produits amylacés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.71G",
+    "NIV4": "10.71",
+    "NIV3": "10.7",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication industrielle de pain et de pâtisserie fraîche"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.71H",
+    "NIV4": "10.71",
+    "NIV3": "10.7",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de pain et d'autres produits de boulangerie-pâtisserie associée à leur vente au détail"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.71J",
+    "NIV4": "10.71",
+    "NIV3": "10.7",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de pâtisserie fraîche associée à sa vente au détail"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.72Y",
+    "NIV4": "10.72",
+    "NIV3": "10.7",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de biscuits, biscottes et pâtisseries de conservation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.73Y",
+    "NIV4": "10.73",
+    "NIV3": "10.7",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de pâtes alimentaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.81Y",
+    "NIV4": "10.81",
+    "NIV3": "10.8",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de sucre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.82Y",
+    "NIV4": "10.82",
+    "NIV3": "10.8",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de cacao, de chocolat et de produits de confiserie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.83Y",
+    "NIV4": "10.83",
+    "NIV3": "10.8",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Transformation du thé et du café"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.84Y",
+    "NIV4": "10.84",
+    "NIV3": "10.8",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de condiments et assaisonnements"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.85Y",
+    "NIV4": "10.85",
+    "NIV3": "10.8",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication de plats préparés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.86Y",
+    "NIV4": "10.86",
+    "NIV3": "10.8",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’aliments homogénéisés et diététiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.89Y",
+    "NIV4": "10.89",
+    "NIV3": "10.8",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits alimentaires n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.91Y",
+    "NIV4": "10.91",
+    "NIV3": "10.9",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’aliments pour animaux de ferme"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "10.92Y",
+    "NIV4": "10.92",
+    "NIV3": "10.9",
+    "NIV2": "10",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’aliments pour animaux de compagnie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.01Y",
+    "NIV4": "11.01",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Production de boissons alcoolisées distillées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.02G",
+    "NIV4": "11.02",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Fabrication de vins effervescents"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.02H",
+    "NIV4": "11.02",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Fabrication de vins non effervescents"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.03Y",
+    "NIV4": "11.03",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Fabrication de cidre et autres boissons fermentées à base de fruits"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.04Y",
+    "NIV4": "11.04",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Production d’autres boissons fermentées non distillées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.05Y",
+    "NIV4": "11.05",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Fabrication de bière"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.06Y",
+    "NIV4": "11.06",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Fabrication de malt"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.07G",
+    "NIV4": "11.07",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Industrie des eaux de table"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "11.07H",
+    "NIV4": "11.07",
+    "NIV3": "11.0",
+    "NIV2": "11",
+    "NIV1": "C",
+    "label_vf": "Production d'autres boissons non alcoolisées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "12.00Y",
+    "NIV4": "12.00",
+    "NIV3": "12.0",
+    "NIV2": "12",
+    "NIV1": "C",
+    "label_vf": "Fabrication de produits à base de tabac"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.10Y",
+    "NIV4": "13.10",
+    "NIV3": "13.1",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Préparation de fibres textiles et filature"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.20Y",
+    "NIV4": "13.20",
+    "NIV3": "13.2",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Tissage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.30Y",
+    "NIV4": "13.30",
+    "NIV3": "13.3",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Ennoblissement textile"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.91Y",
+    "NIV4": "13.91",
+    "NIV3": "13.9",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’étoffes à mailles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.92Y",
+    "NIV4": "13.92",
+    "NIV3": "13.9",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Fabrication de textiles ménagers et d’articles d’ameublement confectionnés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.93Y",
+    "NIV4": "13.93",
+    "NIV3": "13.9",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Fabrication de tapis et moquettes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.94Y",
+    "NIV4": "13.94",
+    "NIV3": "13.9",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Fabrication de ficelles, cordes et filets"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.95Y",
+    "NIV4": "13.95",
+    "NIV3": "13.9",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Fabrication de textiles non-tissés et articles non-tissés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.96Y",
+    "NIV4": "13.96",
+    "NIV3": "13.9",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres textiles techniques et industriels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "13.99Y",
+    "NIV4": "13.99",
+    "NIV3": "13.9",
+    "NIV2": "13",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres textiles n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "14.10Y",
+    "NIV4": "14.10",
+    "NIV3": "14.1",
+    "NIV2": "14",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles à mailles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "14.21Y",
+    "NIV4": "14.21",
+    "NIV3": "14.2",
+    "NIV2": "14",
+    "NIV1": "C",
+    "label_vf": "Fabrication de vêtements de dessus"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "14.22Y",
+    "NIV4": "14.22",
+    "NIV3": "14.2",
+    "NIV2": "14",
+    "NIV1": "C",
+    "label_vf": "Fabrication de vêtements de dessous"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "14.23Y",
+    "NIV4": "14.23",
+    "NIV3": "14.2",
+    "NIV2": "14",
+    "NIV1": "C",
+    "label_vf": "Fabrication de vêtements de travail"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "14.24Y",
+    "NIV4": "14.24",
+    "NIV3": "14.2",
+    "NIV2": "14",
+    "NIV1": "C",
+    "label_vf": "Fabrication de vêtements en cuir et en fourrure"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "14.29Y",
+    "NIV4": "14.29",
+    "NIV3": "14.2",
+    "NIV2": "14",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres articles d’habillement et accessoires n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "15.11Y",
+    "NIV4": "15.11",
+    "NIV3": "15.1",
+    "NIV2": "15",
+    "NIV1": "C",
+    "label_vf": "Tannage, apprêt et teinture des cuirs et des fourrures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "15.12Y",
+    "NIV4": "15.12",
+    "NIV3": "15.1",
+    "NIV2": "15",
+    "NIV1": "C",
+    "label_vf": "Fabrication de bagages, de maroquinerie, sellerie et bourrellerie, en toutes matières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "15.20Y",
+    "NIV4": "15.20",
+    "NIV3": "15.2",
+    "NIV2": "15",
+    "NIV1": "C",
+    "label_vf": "Fabrication de chaussures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.11Y",
+    "NIV4": "16.11",
+    "NIV3": "16.1",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Sciage et rabotage du bois"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.12Y",
+    "NIV4": "16.12",
+    "NIV3": "16.1",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Façonnage et finition du bois"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.21Y",
+    "NIV4": "16.21",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Fabrication de placage et de panneaux de bois"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.22Y",
+    "NIV4": "16.22",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Fabrication de parquets assemblés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.23Y",
+    "NIV4": "16.23",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Fabrication de charpentes et d’autres menuiseries"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.24Y",
+    "NIV4": "16.24",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’emballages en bois"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.25Y",
+    "NIV4": "16.25",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Fabrication de portes et fenêtres en bois"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.26Y",
+    "NIV4": "16.26",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Fabrication de combustibles solides à partir de biomasse végétale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.27Y",
+    "NIV4": "16.27",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Finition de produits en bois"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "16.28Y",
+    "NIV4": "16.28",
+    "NIV3": "16.2",
+    "NIV2": "16",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’objets divers en bois, d’objets en liège, vannerie et sparterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "17.11Y",
+    "NIV4": "17.11",
+    "NIV3": "17.1",
+    "NIV2": "17",
+    "NIV1": "C",
+    "label_vf": "Fabrication de pâte à papier"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "17.12Y",
+    "NIV4": "17.12",
+    "NIV3": "17.1",
+    "NIV2": "17",
+    "NIV1": "C",
+    "label_vf": "Fabrication de papier et de carton"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "17.21Y",
+    "NIV4": "17.21",
+    "NIV3": "17.2",
+    "NIV2": "17",
+    "NIV1": "C",
+    "label_vf": "Fabrication de papier et carton ondulés et d’emballages en papier ou en carton"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "17.22Y",
+    "NIV4": "17.22",
+    "NIV3": "17.2",
+    "NIV2": "17",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles en papier à usage sanitaire ou domestique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "17.23Y",
+    "NIV4": "17.23",
+    "NIV3": "17.2",
+    "NIV2": "17",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles de papeterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "17.24Y",
+    "NIV4": "17.24",
+    "NIV3": "17.2",
+    "NIV2": "17",
+    "NIV1": "C",
+    "label_vf": "Fabrication de papiers peints"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "17.25Y",
+    "NIV4": "17.25",
+    "NIV3": "17.2",
+    "NIV2": "17",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres articles en papier ou en carton"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "18.11Y",
+    "NIV4": "18.11",
+    "NIV3": "18.1",
+    "NIV2": "18",
+    "NIV1": "C",
+    "label_vf": "Imprimerie de journaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "18.12Y",
+    "NIV4": "18.12",
+    "NIV3": "18.1",
+    "NIV2": "18",
+    "NIV1": "C",
+    "label_vf": "Autres activités d’imprimerie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "18.13Y",
+    "NIV4": "18.13",
+    "NIV3": "18.1",
+    "NIV2": "18",
+    "NIV1": "C",
+    "label_vf": "Activités de pré-presse"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "18.14Y",
+    "NIV4": "18.14",
+    "NIV3": "18.1",
+    "NIV2": "18",
+    "NIV1": "C",
+    "label_vf": "Reliure et activités connexes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "18.20Y",
+    "NIV4": "18.20",
+    "NIV3": "18.2",
+    "NIV2": "18",
+    "NIV1": "C",
+    "label_vf": "Reproduction d’enregistrements"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "19.10Y",
+    "NIV4": "19.10",
+    "NIV3": "19.1",
+    "NIV2": "19",
+    "NIV1": "C",
+    "label_vf": "Cokéfaction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "19.20Y",
+    "NIV4": "19.20",
+    "NIV3": "19.2",
+    "NIV2": "19",
+    "NIV1": "C",
+    "label_vf": "Raffinage du pétrole et fabrication de produits à base de combustibles fossiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.11Y",
+    "NIV4": "20.11",
+    "NIV3": "20.1",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de gaz industriels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.12Y",
+    "NIV4": "20.12",
+    "NIV3": "20.1",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de colorants et de pigments"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.13Y",
+    "NIV4": "20.13",
+    "NIV3": "20.1",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits chimiques inorganiques de base"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.14Y",
+    "NIV4": "20.14",
+    "NIV3": "20.1",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits chimiques organiques de base"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.15Y",
+    "NIV4": "20.15",
+    "NIV3": "20.1",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de produits azotés et d’engrais"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.16Y",
+    "NIV4": "20.16",
+    "NIV3": "20.1",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de matières plastiques de base"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.17Y",
+    "NIV4": "20.17",
+    "NIV3": "20.1",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de caoutchouc synthétique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.20Y",
+    "NIV4": "20.20",
+    "NIV3": "20.2",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de pesticides, de désinfectants et d’autres produits agrochimiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.30Y",
+    "NIV4": "20.30",
+    "NIV3": "20.3",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de peintures, vernis, encres et mastics"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.41Y",
+    "NIV4": "20.41",
+    "NIV3": "20.4",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de savons, détergents et produits d’entretien"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.42Y",
+    "NIV4": "20.42",
+    "NIV3": "20.4",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de parfums et de produits pour la toilette"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.51Y",
+    "NIV4": "20.51",
+    "NIV3": "20.5",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de biocarburants liquides"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.59Y",
+    "NIV4": "20.59",
+    "NIV3": "20.5",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits chimiques n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "20.60Y",
+    "NIV4": "20.60",
+    "NIV3": "20.6",
+    "NIV2": "20",
+    "NIV1": "C",
+    "label_vf": "Fabrication de fibres artificielles ou synthétiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "21.10Y",
+    "NIV4": "21.10",
+    "NIV3": "21.1",
+    "NIV2": "21",
+    "NIV1": "C",
+    "label_vf": "Fabrication de produits pharmaceutiques de base"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "21.20Y",
+    "NIV4": "21.20",
+    "NIV3": "21.2",
+    "NIV2": "21",
+    "NIV1": "C",
+    "label_vf": "Fabrication de préparations pharmaceutiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.11Y",
+    "NIV4": "22.11",
+    "NIV3": "22.1",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Fabrication et rechapage de pneus en caoutchouc et fabrication de chambres à air"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.12Y",
+    "NIV4": "22.12",
+    "NIV3": "22.1",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres articles en caoutchouc"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.21Y",
+    "NIV4": "22.21",
+    "NIV3": "22.2",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Fabrication de plaques, feuilles, tubes et profilés en matières plastiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.22Y",
+    "NIV4": "22.22",
+    "NIV3": "22.2",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’emballages en matières plastiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.23Y",
+    "NIV4": "22.23",
+    "NIV3": "22.2",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Fabrication de portes et fenêtres en matières plastiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.24Y",
+    "NIV4": "22.24",
+    "NIV3": "22.2",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’éléments en matières plastiques pour la construction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.25Y",
+    "NIV4": "22.25",
+    "NIV3": "22.2",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Façonnage et finition de produits en matières plastiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "22.26Y",
+    "NIV4": "22.26",
+    "NIV3": "22.2",
+    "NIV2": "22",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres articles en matières plastiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.11Y",
+    "NIV4": "23.11",
+    "NIV3": "23.1",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de verre plat"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.12Y",
+    "NIV4": "23.12",
+    "NIV3": "23.1",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Façonnage et transformation du verre plat"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.13Y",
+    "NIV4": "23.13",
+    "NIV3": "23.1",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de verre creux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.14Y",
+    "NIV4": "23.14",
+    "NIV3": "23.1",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de fibres de verre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.15Y",
+    "NIV4": "23.15",
+    "NIV3": "23.1",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication et façonnage d’autres articles en verre, y compris verre technique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.20Y",
+    "NIV4": "23.20",
+    "NIV3": "23.2",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de produits réfractaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.31Y",
+    "NIV4": "23.31",
+    "NIV3": "23.3",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de carreaux en céramique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.32Y",
+    "NIV4": "23.32",
+    "NIV3": "23.3",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de briques, tuiles et produits de construction, en terre cuite"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.41Y",
+    "NIV4": "23.41",
+    "NIV3": "23.4",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles céramiques à usage domestique ou ornemental"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.42Y",
+    "NIV4": "23.42",
+    "NIV3": "23.4",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’appareils sanitaires en céramique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.43Y",
+    "NIV4": "23.43",
+    "NIV3": "23.4",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’isolateurs et pièces isolantes en céramique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.44Y",
+    "NIV4": "23.44",
+    "NIV3": "23.4",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits céramiques à usage technique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.45Y",
+    "NIV4": "23.45",
+    "NIV3": "23.4",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits céramiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.51Y",
+    "NIV4": "23.51",
+    "NIV3": "23.5",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de ciment"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.52Y",
+    "NIV4": "23.52",
+    "NIV3": "23.5",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de chaux et plâtre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.61Y",
+    "NIV4": "23.61",
+    "NIV3": "23.6",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’éléments en béton pour la construction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.62Y",
+    "NIV4": "23.62",
+    "NIV3": "23.6",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’éléments en plâtre pour la construction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.63Y",
+    "NIV4": "23.63",
+    "NIV3": "23.6",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de béton prêt à l’emploi"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.64Y",
+    "NIV4": "23.64",
+    "NIV3": "23.6",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de mortiers et de bétons secs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.65Y",
+    "NIV4": "23.65",
+    "NIV3": "23.6",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’ouvrages en fibre-ciment"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.66Y",
+    "NIV4": "23.66",
+    "NIV3": "23.6",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres ouvrages en béton, en ciment ou en plâtre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.70Y",
+    "NIV4": "23.70",
+    "NIV3": "23.7",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Taille, façonnage et finissage de pierres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.91Y",
+    "NIV4": "23.91",
+    "NIV3": "23.9",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication de produits abrasifs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "23.99Y",
+    "NIV4": "23.99",
+    "NIV3": "23.9",
+    "NIV2": "23",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits minéraux non métalliques n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.10Y",
+    "NIV4": "24.10",
+    "NIV3": "24.1",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Sidérurgie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.20Y",
+    "NIV4": "24.20",
+    "NIV3": "24.2",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.31Y",
+    "NIV4": "24.31",
+    "NIV3": "24.3",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Étirage à froid de barres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.32Y",
+    "NIV4": "24.32",
+    "NIV3": "24.3",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Laminage à froid de feuillards"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.33Y",
+    "NIV4": "24.33",
+    "NIV3": "24.3",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Profilage à froid par formage ou pliage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.34Y",
+    "NIV4": "24.34",
+    "NIV3": "24.3",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Tréfilage à froid"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.41Y",
+    "NIV4": "24.41",
+    "NIV3": "24.4",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Production de métaux précieux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.42Y",
+    "NIV4": "24.42",
+    "NIV3": "24.4",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Métallurgie de l’aluminium"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.43Y",
+    "NIV4": "24.43",
+    "NIV3": "24.4",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Métallurgie du plomb, du zinc ou de l’étain"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.44Y",
+    "NIV4": "24.44",
+    "NIV3": "24.4",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Métallurgie du cuivre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.45Y",
+    "NIV4": "24.45",
+    "NIV3": "24.4",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Métallurgie des autres métaux non ferreux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.46Y",
+    "NIV4": "24.46",
+    "NIV3": "24.4",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Élaboration et transformation de matières nucléaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.51Y",
+    "NIV4": "24.51",
+    "NIV3": "24.5",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Fonderie de fonte"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.52Y",
+    "NIV4": "24.52",
+    "NIV3": "24.5",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Fonderie d’acier"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.53Y",
+    "NIV4": "24.53",
+    "NIV3": "24.5",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Fonderie de métaux légers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "24.54Y",
+    "NIV4": "24.54",
+    "NIV3": "24.5",
+    "NIV2": "24",
+    "NIV1": "C",
+    "label_vf": "Fonderie d’autres métaux non ferreux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.11Y",
+    "NIV4": "25.11",
+    "NIV3": "25.1",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication de structures métalliques et de parties de structures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.12Y",
+    "NIV4": "25.12",
+    "NIV3": "25.1",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication de portes et fenêtres en métal"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.21Y",
+    "NIV4": "25.21",
+    "NIV3": "25.2",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication de radiateurs et de chaudières pour le chauffage central"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.22Y",
+    "NIV4": "25.22",
+    "NIV3": "25.2",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres réservoirs, citernes et conteneurs métalliques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.30Y",
+    "NIV4": "25.30",
+    "NIV3": "25.3",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’armes et de munitions"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.40Y",
+    "NIV4": "25.40",
+    "NIV3": "25.4",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Forgeage et façonnage de métal ; métallurgie des poudres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.51Y",
+    "NIV4": "25.51",
+    "NIV3": "25.5",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Revêtement des métaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.52Y",
+    "NIV4": "25.52",
+    "NIV3": "25.5",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Traitement thermique des métaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.53Y",
+    "NIV4": "25.53",
+    "NIV3": "25.5",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Usinage des métaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.61Y",
+    "NIV4": "25.61",
+    "NIV3": "25.6",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication de coutellerie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.62Y",
+    "NIV4": "25.62",
+    "NIV3": "25.6",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication de serrures et de ferrures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.63Y",
+    "NIV4": "25.63",
+    "NIV3": "25.6",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’outillage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.91Y",
+    "NIV4": "25.91",
+    "NIV3": "25.9",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication de fûts et emballages métalliques similaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.92Y",
+    "NIV4": "25.92",
+    "NIV3": "25.9",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’emballages métalliques légers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.93Y",
+    "NIV4": "25.93",
+    "NIV3": "25.9",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles en fils métalliques, de chaînes et de ressorts"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.94Y",
+    "NIV4": "25.94",
+    "NIV3": "25.9",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication de vis et de boulons"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "25.99Y",
+    "NIV4": "25.99",
+    "NIV3": "25.9",
+    "NIV2": "25",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres produits métalliques n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.11Y",
+    "NIV4": "26.11",
+    "NIV3": "26.1",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication de composants électroniques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.12Y",
+    "NIV4": "26.12",
+    "NIV3": "26.1",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication de cartes électroniques assemblées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.20Y",
+    "NIV4": "26.20",
+    "NIV3": "26.2",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’ordinateurs et d’équipements périphériques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.30Y",
+    "NIV4": "26.30",
+    "NIV3": "26.3",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’équipements de communication"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.40Y",
+    "NIV4": "26.40",
+    "NIV3": "26.4",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication de produits électroniques grand public"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.51Y",
+    "NIV4": "26.51",
+    "NIV3": "26.5",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’instruments et d’appareils de mesure, d’essai et de navigation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.52Y",
+    "NIV4": "26.52",
+    "NIV3": "26.5",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Horlogerie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.60Y",
+    "NIV4": "26.60",
+    "NIV3": "26.6",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’équipements d’irradiation médicale, d’équipements électromédicaux et électrothérapeutiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "26.70Y",
+    "NIV4": "26.70",
+    "NIV3": "26.7",
+    "NIV2": "26",
+    "NIV1": "C",
+    "label_vf": "Fabrication de matériels optique et photographique et de supports magnétiques et optiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.11Y",
+    "NIV4": "27.11",
+    "NIV3": "27.1",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication de moteurs, génératrices et transformateurs électriques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.12Y",
+    "NIV4": "27.12",
+    "NIV3": "27.1",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication de matériel de distribution et de commande électrique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.20Y",
+    "NIV4": "27.20",
+    "NIV3": "27.2",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication de piles et d’accumulateurs électriques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.31Y",
+    "NIV4": "27.31",
+    "NIV3": "27.3",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication de câbles de fibres optiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.32Y",
+    "NIV4": "27.32",
+    "NIV3": "27.3",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres fils et câbles électroniques ou électriques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.33Y",
+    "NIV4": "27.33",
+    "NIV3": "27.3",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication de matériel d’installation électrique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.40Y",
+    "NIV4": "27.40",
+    "NIV3": "27.4",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’appareils d’éclairage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.51Y",
+    "NIV4": "27.51",
+    "NIV3": "27.5",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’appareils électroménagers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.52Y",
+    "NIV4": "27.52",
+    "NIV3": "27.5",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’appareils ménagers non électriques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "27.90Y",
+    "NIV4": "27.90",
+    "NIV3": "27.9",
+    "NIV2": "27",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres matériels électriques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.11Y",
+    "NIV4": "28.11",
+    "NIV3": "28.1",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de moteurs et turbines, à l’exception des moteurs d’avions et de véhicules"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.12Y",
+    "NIV4": "28.12",
+    "NIV3": "28.1",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’équipements de transmission de puissance hydrauliques et pneumatiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.13G",
+    "NIV4": "28.13",
+    "NIV3": "28.1",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d'autres pompes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.13H",
+    "NIV4": "28.13",
+    "NIV3": "28.1",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d'autres compresseurs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.14Y",
+    "NIV4": "28.14",
+    "NIV3": "28.1",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres articles de robinetterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.15Y",
+    "NIV4": "28.15",
+    "NIV3": "28.1",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de roulements et de transmissions mécaniques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.21Y",
+    "NIV4": "28.21",
+    "NIV3": "28.2",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de fours et brûleurs et d’équipements fixes de chauffage domestique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.22Y",
+    "NIV4": "28.22",
+    "NIV3": "28.2",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de matériel de levage et de manutention"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.23Y",
+    "NIV4": "28.23",
+    "NIV3": "28.2",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines et d’équipements de bureau (à l’exception des ordinateurs et équipements périphériques)"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.24Y",
+    "NIV4": "28.24",
+    "NIV3": "28.2",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’outillage portatif à moteur incorporé"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.25Y",
+    "NIV4": "28.25",
+    "NIV3": "28.2",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’équipements aérauliques et frigorifiques industriels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.29Y",
+    "NIV4": "28.29",
+    "NIV3": "28.2",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines diverses d’usage général"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.30Y",
+    "NIV4": "28.30",
+    "NIV3": "28.3",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines agricoles et forestières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.41Y",
+    "NIV4": "28.41",
+    "NIV3": "28.4",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines-outils pour le formage et le travail des métaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.42Y",
+    "NIV4": "28.42",
+    "NIV3": "28.4",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres machines-outils"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.91Y",
+    "NIV4": "28.91",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines pour la métallurgie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.92Y",
+    "NIV4": "28.92",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines pour l’extraction ou la construction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.93Y",
+    "NIV4": "28.93",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines pour l’industrie agro-alimentaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.94Y",
+    "NIV4": "28.94",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines pour les industries textiles et du cuir"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.95Y",
+    "NIV4": "28.95",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines pour les industries du papier et du carton"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.96Y",
+    "NIV4": "28.96",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines pour le travail du caoutchouc ou des plastiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.97Y",
+    "NIV4": "28.97",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication de machines de fabrication additive"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "28.99Y",
+    "NIV4": "28.99",
+    "NIV3": "28.9",
+    "NIV2": "28",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres machines d’usage spécifique n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "29.10Y",
+    "NIV4": "29.10",
+    "NIV3": "29.1",
+    "NIV2": "29",
+    "NIV1": "C",
+    "label_vf": "Construction de véhicules automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "29.20Y",
+    "NIV4": "29.20",
+    "NIV3": "29.2",
+    "NIV2": "29",
+    "NIV1": "C",
+    "label_vf": "Fabrication de carrosseries de véhicules automobiles ; fabrication de remorques et de semi-remorques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "29.31Y",
+    "NIV4": "29.31",
+    "NIV3": "29.3",
+    "NIV2": "29",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’équipements électriques et électroniques automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "29.32Y",
+    "NIV4": "29.32",
+    "NIV3": "29.3",
+    "NIV2": "29",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres équipements automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.11Y",
+    "NIV4": "30.11",
+    "NIV3": "30.1",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Construction de navires et de structures flottantes civiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.12Y",
+    "NIV4": "30.12",
+    "NIV3": "30.1",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Construction de bateaux de plaisance"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.13Y",
+    "NIV4": "30.13",
+    "NIV3": "30.1",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Construction de bateaux et navires militaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.20Y",
+    "NIV4": "30.20",
+    "NIV3": "30.2",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Construction de locomotives et d’autre matériel ferroviaire roulant"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.31Y",
+    "NIV4": "30.31",
+    "NIV3": "30.3",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Construction aéronautique et spatiale civile"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.32Y",
+    "NIV4": "30.32",
+    "NIV3": "30.3",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Construction aéronautique et spatiale militaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.40Y",
+    "NIV4": "30.40",
+    "NIV3": "30.4",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Construction de véhicules militaires de combat"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.91Y",
+    "NIV4": "30.91",
+    "NIV3": "30.9",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Fabrication de motocycles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.92Y",
+    "NIV4": "30.92",
+    "NIV3": "30.9",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Fabrication de bicyclettes et de véhicules pour invalides"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "30.99Y",
+    "NIV4": "30.99",
+    "NIV3": "30.9",
+    "NIV2": "30",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’autres équipements de transport n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "31.00G",
+    "NIV4": "31.00",
+    "NIV3": "31.0",
+    "NIV2": "31",
+    "NIV1": "C",
+    "label_vf": "Fabrication de meubles à destination de professionnels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "31.00H",
+    "NIV4": "31.00",
+    "NIV3": "31.0",
+    "NIV2": "31",
+    "NIV1": "C",
+    "label_vf": "Fabrication de meubles de cuisine et salle de bain"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "31.00J",
+    "NIV4": "31.00",
+    "NIV3": "31.0",
+    "NIV2": "31",
+    "NIV1": "C",
+    "label_vf": "Fabrication d'autres meubles domestiques, de sommiers et de matelas"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.11Y",
+    "NIV4": "32.11",
+    "NIV3": "32.1",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Frappe de monnaie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.12Y",
+    "NIV4": "32.12",
+    "NIV3": "32.1",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles de joaillerie et bijouterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.13Y",
+    "NIV4": "32.13",
+    "NIV3": "32.1",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles de bijouterie fantaisie et articles similaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.20Y",
+    "NIV4": "32.20",
+    "NIV3": "32.2",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’instruments de musique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.30Y",
+    "NIV4": "32.30",
+    "NIV3": "32.3",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles de sport"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.40Y",
+    "NIV4": "32.40",
+    "NIV3": "32.4",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Fabrication de jeux et jouets"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.50Y",
+    "NIV4": "32.50",
+    "NIV3": "32.5",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’instruments et de fournitures à usage médical et dentaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.91Y",
+    "NIV4": "32.91",
+    "NIV3": "32.9",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Fabrication d’articles de brosserie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "32.99Y",
+    "NIV4": "32.99",
+    "NIV3": "32.9",
+    "NIV2": "32",
+    "NIV1": "C",
+    "label_vf": "Autres activités manufacturières n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.11Y",
+    "NIV4": "33.11",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien d’ouvrages en métaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.12Y",
+    "NIV4": "33.12",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien de machines"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.13Y",
+    "NIV4": "33.13",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien de matériels électroniques et optiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.14Y",
+    "NIV4": "33.14",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien d’équipements électriques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.15Y",
+    "NIV4": "33.15",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien de bateaux et navires civils"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.16Y",
+    "NIV4": "33.16",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien d’aéronefs et d’engins spatiaux civils"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.17Y",
+    "NIV4": "33.17",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien d’autres équipements de transport civils"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.18G",
+    "NIV4": "33.18",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien d’aéronefs et d’engins spatiaux militaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.18H",
+    "NIV4": "33.18",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien de véhicules de combat, de navires et de bateaux militaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.19Y",
+    "NIV4": "33.19",
+    "NIV3": "33.1",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Réparation et entretien d’autres équipements"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "33.20Y",
+    "NIV4": "33.20",
+    "NIV3": "33.2",
+    "NIV2": "33",
+    "NIV1": "C",
+    "label_vf": "Installation de machines et d’équipements industriels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.11Y",
+    "NIV4": "35.11",
+    "NIV3": "35.1",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Production d’électricité à partir de sources non renouvelables"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.12Y",
+    "NIV4": "35.12",
+    "NIV3": "35.1",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Production d’électricité à partir de sources renouvelables"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.13Y",
+    "NIV4": "35.13",
+    "NIV3": "35.1",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Transport d’électricité"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.14Y",
+    "NIV4": "35.14",
+    "NIV3": "35.1",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Distribution d’électricité"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.15G",
+    "NIV4": "35.15",
+    "NIV3": "35.1",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Exploitation d'installations de recharge pour véhicules électriques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.15H",
+    "NIV4": "35.15",
+    "NIV3": "35.1",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Autre commerce d’électricité"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.16Y",
+    "NIV4": "35.16",
+    "NIV3": "35.1",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Stockage de l’électricité"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.21Y",
+    "NIV4": "35.21",
+    "NIV3": "35.2",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Production de gaz"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.22Y",
+    "NIV4": "35.22",
+    "NIV3": "35.2",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Distribution de combustibles gazeux par conduites"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.23Y",
+    "NIV4": "35.23",
+    "NIV3": "35.2",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Commerce de combustibles gazeux par conduites"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.24Y",
+    "NIV4": "35.24",
+    "NIV3": "35.2",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Stockage de gaz dans le cadre de services d’approvisionnement en réseau"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.30Y",
+    "NIV4": "35.30",
+    "NIV3": "35.3",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Production et distribution de vapeur et d’air conditionné"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "35.40Y",
+    "NIV4": "35.40",
+    "NIV3": "35.4",
+    "NIV2": "35",
+    "NIV1": "D",
+    "label_vf": "Activités des courtiers et agents pour l’électricité et le gaz naturel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "36.00Y",
+    "NIV4": "36.00",
+    "NIV3": "36.0",
+    "NIV2": "36",
+    "NIV1": "E",
+    "label_vf": "Captage, traitement et distribution d’eau"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "37.00Y",
+    "NIV4": "37.00",
+    "NIV3": "37.0",
+    "NIV2": "37",
+    "NIV1": "E",
+    "label_vf": "Collecte et traitement des eaux usées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.11Y",
+    "NIV4": "38.11",
+    "NIV3": "38.1",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Collecte des déchets non dangereux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.12Y",
+    "NIV4": "38.12",
+    "NIV3": "38.1",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Collecte des déchets dangereux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.21Y",
+    "NIV4": "38.21",
+    "NIV3": "38.2",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Récupération de matériaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.22Y",
+    "NIV4": "38.22",
+    "NIV3": "38.2",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Valorisation énergétique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.23Y",
+    "NIV4": "38.23",
+    "NIV3": "38.2",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Autre valorisation des déchets"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.31Y",
+    "NIV4": "38.31",
+    "NIV3": "38.3",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Incinération sans récupération d’énergie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.32Y",
+    "NIV4": "38.32",
+    "NIV3": "38.3",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Mise en décharge ou stockage permanent"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "38.33Y",
+    "NIV4": "38.33",
+    "NIV3": "38.3",
+    "NIV2": "38",
+    "NIV1": "E",
+    "label_vf": "Autre élimination des déchets"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "39.00Y",
+    "NIV4": "39.00",
+    "NIV3": "39.0",
+    "NIV2": "39",
+    "NIV1": "E",
+    "label_vf": "Activités de dépollution et autres activités de service de gestion des déchets"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "41.00G",
+    "NIV4": "41.00",
+    "NIV3": "41.0",
+    "NIV2": "41",
+    "NIV1": "F",
+    "label_vf": "Construction de maisons individuelles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "41.00H",
+    "NIV4": "41.00",
+    "NIV3": "41.0",
+    "NIV2": "41",
+    "NIV1": "F",
+    "label_vf": "Construction d'autres bâtiments"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.11Y",
+    "NIV4": "42.11",
+    "NIV3": "42.1",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction de routes et autoroutes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.12Y",
+    "NIV4": "42.12",
+    "NIV3": "42.1",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction de voies ferrées de surface et souterraines"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.13G",
+    "NIV4": "42.13",
+    "NIV3": "42.1",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction de ponts et de viaducs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.13H",
+    "NIV4": "42.13",
+    "NIV3": "42.1",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction de tunnels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.21Y",
+    "NIV4": "42.21",
+    "NIV3": "42.2",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction de réseaux pour fluides"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.22Y",
+    "NIV4": "42.22",
+    "NIV3": "42.2",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction de réseaux électriques et de télécommunications"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.91Y",
+    "NIV4": "42.91",
+    "NIV3": "42.9",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction d’ouvrages maritimes et fluviaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "42.99Y",
+    "NIV4": "42.99",
+    "NIV3": "42.9",
+    "NIV2": "42",
+    "NIV1": "F",
+    "label_vf": "Construction d’autres ouvrages de génie civil n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.11Y",
+    "NIV4": "43.11",
+    "NIV3": "43.1",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Démolition"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.12G",
+    "NIV4": "43.12",
+    "NIV3": "43.1",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de terrassement courants et travaux préparatoires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.12H",
+    "NIV4": "43.12",
+    "NIV3": "43.1",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de terrassement spécialisés ou de grande masse"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.13Y",
+    "NIV4": "43.13",
+    "NIV3": "43.1",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Forages et sondages"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.21G",
+    "NIV4": "43.21",
+    "NIV3": "43.2",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux d'installation électrique dans tous locaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.21H",
+    "NIV4": "43.21",
+    "NIV3": "43.2",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux d'installation électrique sur la voie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.22G",
+    "NIV4": "43.22",
+    "NIV3": "43.2",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux d'installation d'eau et de gaz en tous locaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.22H",
+    "NIV4": "43.22",
+    "NIV3": "43.2",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux d'installation d'équipements thermiques et de climatisation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.23Y",
+    "NIV4": "43.23",
+    "NIV3": "43.2",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Mise en place de l’isolation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.24Y",
+    "NIV4": "43.24",
+    "NIV3": "43.2",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Autres travaux d’installation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.31Y",
+    "NIV4": "43.31",
+    "NIV3": "43.3",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de plâtrerie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.32G",
+    "NIV4": "43.32",
+    "NIV3": "43.3",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de menuiserie bois et PVC"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.32H",
+    "NIV4": "43.32",
+    "NIV3": "43.3",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de menuiserie métallique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.33Y",
+    "NIV4": "43.33",
+    "NIV3": "43.3",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de revêtement des sols et des murs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.34G",
+    "NIV4": "43.34",
+    "NIV3": "43.3",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de peinture"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.34H",
+    "NIV4": "43.34",
+    "NIV3": "43.3",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de vitrerie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.35Y",
+    "NIV4": "43.35",
+    "NIV3": "43.3",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Autres travaux de finition"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.41G",
+    "NIV4": "43.41",
+    "NIV3": "43.4",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de charpente"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.41H",
+    "NIV4": "43.41",
+    "NIV3": "43.4",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de couverture par éléments"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.41J",
+    "NIV4": "43.41",
+    "NIV3": "43.4",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux d'étanchéification pour la toiture"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.42G",
+    "NIV4": "43.42",
+    "NIV3": "43.4",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de montage d’éléments de construction préfabriqués pour bâtiments, en acier"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.42H",
+    "NIV4": "43.42",
+    "NIV3": "43.4",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de montage d’éléments de construction préfabriqués pour bâtiments, en bois"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.42J",
+    "NIV4": "43.42",
+    "NIV3": "43.4",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Autres travaux de construction spécialisés dans la construction de bâtiments n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.50Y",
+    "NIV4": "43.50",
+    "NIV3": "43.5",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de construction spécialisés en génie civil"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.60Y",
+    "NIV4": "43.60",
+    "NIV3": "43.6",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Activités de service d’intermédiation pour des travaux de construction spécialisés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.91Y",
+    "NIV4": "43.91",
+    "NIV3": "43.9",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Travaux de maçonnerie et de pose de briques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.99G",
+    "NIV4": "43.99",
+    "NIV3": "43.9",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Location avec opérateur d’équipement de construction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "43.99H",
+    "NIV4": "43.99",
+    "NIV3": "43.9",
+    "NIV2": "43",
+    "NIV1": "F",
+    "label_vf": "Tous les autres travaux de construction spécialisés n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.11Y",
+    "NIV4": "46.11",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiaire du commerce de gros en matières premières agricoles, animaux vivants, matières premières textiles et produits semi-finis"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.12Y",
+    "NIV4": "46.12",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiaire du commerce de gros en combustibles, minerais, métaux et produits chimiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.13Y",
+    "NIV4": "46.13",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiaire du commerce de gros en bois et matériaux de construction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.14Y",
+    "NIV4": "46.14",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiaire du commerce de gros en machines, équipements industriels, navires et avions"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.15Y",
+    "NIV4": "46.15",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiaire du commerce de gros en meubles, biens domestiques et quincaillerie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.16Y",
+    "NIV4": "46.16",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiaire du commerce de gros en textiles, habillement, fourrures, chaussures et articles en cuir"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.17G",
+    "NIV4": "46.17",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiation des centrales d’achat alimentaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.17H",
+    "NIV4": "46.17",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Autres activités d'intermédiaire du commerce de gros en denrées, boissons et tabac"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.18Y",
+    "NIV4": "46.18",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiaire spécialisé dans le commerce de gros d’autres produits spécifiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.19G",
+    "NIV4": "46.19",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Activités d’intermédiation des centrales d’achat non spécialisées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.19H",
+    "NIV4": "46.19",
+    "NIV3": "46.1",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Autres activités d'intermédiaire non spécialisé du commerce de gros"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.21Y",
+    "NIV4": "46.21",
+    "NIV3": "46.2",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de céréales, de tabac non manufacturé, de semences et d’aliments pour animaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.22Y",
+    "NIV4": "46.22",
+    "NIV3": "46.2",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de fleurs et de plantes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.23Y",
+    "NIV4": "46.23",
+    "NIV3": "46.2",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’animaux vivants"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.24Y",
+    "NIV4": "46.24",
+    "NIV3": "46.2",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de cuirs et de peaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.31Y",
+    "NIV4": "46.31",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de fruits et légumes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.32G",
+    "NIV4": "46.32",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de viandes et de produits à base de viande"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.32H",
+    "NIV4": "46.32",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de poissons, crustacés et mollusques et de produits à base de poisson"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.33Y",
+    "NIV4": "46.33",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de produits laitiers, œufs, huiles et matières grasses comestibles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.34Y",
+    "NIV4": "46.34",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de boissons"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.35Y",
+    "NIV4": "46.35",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de produits à base de tabac"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.36Y",
+    "NIV4": "46.36",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de sucre, chocolat et confiserie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.37Y",
+    "NIV4": "46.37",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de café, thé, cacao et épices"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.38Y",
+    "NIV4": "46.38",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autres denrées alimentaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.39Y",
+    "NIV4": "46.39",
+    "NIV3": "46.3",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros non spécialisé de denrées, boissons et tabac"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.41Y",
+    "NIV4": "46.41",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de textiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.42Y",
+    "NIV4": "46.42",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’habillement et de chaussures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.43G",
+    "NIV4": "46.43",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’appareils de génie climatique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.43H",
+    "NIV4": "46.43",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autres appareils électroménagers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.44Y",
+    "NIV4": "46.44",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de vaisselle, verrerie et produits d’entretien"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.45Y",
+    "NIV4": "46.45",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de parfumerie et de produits de beauté"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.46Y",
+    "NIV4": "46.46",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de produits pharmaceutiques et médicaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.47Y",
+    "NIV4": "46.47",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de meubles à usage domestique, de bureau et de magasin, de tapis et d’appareils d’éclairage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.48Y",
+    "NIV4": "46.48",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’articles d’horlogerie et de bijouterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.49Y",
+    "NIV4": "46.49",
+    "NIV3": "46.4",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autres biens domestiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.50Y",
+    "NIV4": "46.50",
+    "NIV3": "46.5",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’équipements de l’information et de la communication"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.61Y",
+    "NIV4": "46.61",
+    "NIV3": "46.6",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de matériel agricole"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.62Y",
+    "NIV4": "46.62",
+    "NIV3": "46.6",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de machines-outils"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.63Y",
+    "NIV4": "46.63",
+    "NIV3": "46.6",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de machines pour l’extraction, la construction et le génie civil"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.64G",
+    "NIV4": "46.64",
+    "NIV3": "46.6",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autre matériel électrique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.64H",
+    "NIV4": "46.64",
+    "NIV3": "46.6",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de matériels de manutention et de levage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.64J",
+    "NIV4": "46.64",
+    "NIV3": "46.6",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autres machines et équipements pour l’industrie et le transport"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.64K",
+    "NIV4": "46.64",
+    "NIV3": "46.6",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autres machines et équipements pour le commerce et les services"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.71G",
+    "NIV4": "46.71",
+    "NIV3": "46.7",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de véhicules automobiles légers (moins de 3,5 tonnes)"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.71H",
+    "NIV4": "46.71",
+    "NIV3": "46.7",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autres véhicules automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.72Y",
+    "NIV4": "46.72",
+    "NIV3": "46.7",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de pièces et accessoires de véhicules automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.73Y",
+    "NIV4": "46.73",
+    "NIV3": "46.7",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de motocycles et de pièces et accessoires pour motocycles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.81Y",
+    "NIV4": "46.81",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de combustibles solides, liquides et gazeux et de produits annexes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.82Y",
+    "NIV4": "46.82",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de minerais et de métaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.83G",
+    "NIV4": "46.83",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de bois et matériaux de construction"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.83H",
+    "NIV4": "46.83",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’appareils sanitaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.83J",
+    "NIV4": "46.83",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de matériaux de décoration"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.84G",
+    "NIV4": "46.84",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de quincaillerie et de matériel de bricolage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.84H",
+    "NIV4": "46.84",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de fournitures pour plomberie et chauffage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.85Y",
+    "NIV4": "46.85",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de produits chimiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.86Y",
+    "NIV4": "46.86",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros d’autres produits intermédiaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.87Y",
+    "NIV4": "46.87",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros de déchets et débris"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.89Y",
+    "NIV4": "46.89",
+    "NIV3": "46.8",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Autre commerce de gros spécialisé n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "46.90Y",
+    "NIV4": "46.90",
+    "NIV3": "46.9",
+    "NIV2": "46",
+    "NIV1": "G",
+    "label_vf": "Commerce de gros non spécialisé"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.11G",
+    "NIV4": "47.11",
+    "NIV3": "47.1",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de moins de 120 m²"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.11H",
+    "NIV4": "47.11",
+    "NIV3": "47.1",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de 120 à 400 m² (supérette)"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.11J",
+    "NIV4": "47.11",
+    "NIV3": "47.1",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de 400 à 2500 m² (supermarché)"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.11K",
+    "NIV4": "47.11",
+    "NIV3": "47.1",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de plus de 2500 m² (hypermarché)"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.11L",
+    "NIV4": "47.11",
+    "NIV3": "47.1",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail non spécialisé à prédominance alimentaire hors magasin"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.12G",
+    "NIV4": "47.12",
+    "NIV3": "47.1",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Autre commerce de détail non spécialisé en magasin de plus de 2500 m² (grand magasin)"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.12H",
+    "NIV4": "47.12",
+    "NIV3": "47.1",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Autre commerce de détail non spécialisé en magasin de moins de 2500 m² ou hors magasin"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.21Y",
+    "NIV4": "47.21",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de fruits et légumes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.22Y",
+    "NIV4": "47.22",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de viande et de produits à base de viande"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.23Y",
+    "NIV4": "47.23",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de poisson, de crustacés et de mollusques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.24Y",
+    "NIV4": "47.24",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de pain, de pâtisserie et de confiserie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.25Y",
+    "NIV4": "47.25",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de boissons"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.26Y",
+    "NIV4": "47.26",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de produits à base de tabac"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.27G",
+    "NIV4": "47.27",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de produits laitiers et d'œufs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.27H",
+    "NIV4": "47.27",
+    "NIV3": "47.2",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.30Y",
+    "NIV4": "47.30",
+    "NIV3": "47.3",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de carburants"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.40Y",
+    "NIV4": "47.40",
+    "NIV3": "47.4",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’équipements de l’information et de la communication"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.51Y",
+    "NIV4": "47.51",
+    "NIV3": "47.5",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de textiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.52G",
+    "NIV4": "47.52",
+    "NIV3": "47.5",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de quincaillerie, de matériaux de construction et de bricolage, de peinture et de verre en magasin de moins de 400 m²"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.52H",
+    "NIV4": "47.52",
+    "NIV3": "47.5",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de quincaillerie, de matériaux de construction et de bricolage, de peinture et de verre en magasin de plus de 400 m² ou hors magasin"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.53Y",
+    "NIV4": "47.53",
+    "NIV3": "47.5",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de tapis, moquettes et revêtements de murs et de sols"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.54Y",
+    "NIV4": "47.54",
+    "NIV3": "47.5",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’appareils électroménagers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.55G",
+    "NIV4": "47.55",
+    "NIV3": "47.5",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de meubles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.55H",
+    "NIV4": "47.55",
+    "NIV3": "47.5",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d'appareils d’éclairage, de vaisselle et d’autres équipements du foyer"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.61Y",
+    "NIV4": "47.61",
+    "NIV3": "47.6",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de livres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.62Y",
+    "NIV4": "47.62",
+    "NIV3": "47.6",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de journaux et autres publications périodiques et de papeterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.63Y",
+    "NIV4": "47.63",
+    "NIV3": "47.6",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’articles de sport"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.64Y",
+    "NIV4": "47.64",
+    "NIV3": "47.6",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de jeux et jouets"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.69Y",
+    "NIV4": "47.69",
+    "NIV3": "47.6",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de biens culturels et de loisirs n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.71Y",
+    "NIV4": "47.71",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’habillement"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.72G",
+    "NIV4": "47.72",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de chaussures"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.72H",
+    "NIV4": "47.72",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de maroquinerie et d'articles de voyage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.73Y",
+    "NIV4": "47.73",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de produits pharmaceutiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.74G",
+    "NIV4": "47.74",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d'optique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.74H",
+    "NIV4": "47.74",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’autres articles médicaux et orthopédiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.75Y",
+    "NIV4": "47.75",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de parfumerie et de produits de beauté"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.76Y",
+    "NIV4": "47.76",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de fleurs, plantes, engrais, animaux de compagnie et aliments pour ces animaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.77Y",
+    "NIV4": "47.77",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’articles d’horlogerie et de bijouterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.78G",
+    "NIV4": "47.78",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de charbons et combustibles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.78H",
+    "NIV4": "47.78",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail spécialisé d’autres biens neufs n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.79G",
+    "NIV4": "47.79",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’antiquités et livres anciens"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.79H",
+    "NIV4": "47.79",
+    "NIV3": "47.7",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail d’autres biens d’occasion"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.81Y",
+    "NIV4": "47.81",
+    "NIV3": "47.8",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de véhicules automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.82Y",
+    "NIV4": "47.82",
+    "NIV3": "47.8",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de pièces et accessoires de véhicules automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.83Y",
+    "NIV4": "47.83",
+    "NIV3": "47.8",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Commerce de détail de motocycles et de pièces et accessoires de motocycles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.91Y",
+    "NIV4": "47.91",
+    "NIV3": "47.9",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Activités de service d’intermédiation pour le commerce de détail non spécialisé"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.92G",
+    "NIV4": "47.92",
+    "NIV3": "47.9",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Activités de service d’intermédiation pour le commerce de détail de véhicules automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.92H",
+    "NIV4": "47.92",
+    "NIV3": "47.9",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Activités de service d’intermédiation pour le commerce de détail de journaux et de produits à base de tabac"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "47.92J",
+    "NIV4": "47.92",
+    "NIV3": "47.9",
+    "NIV2": "47",
+    "NIV1": "G",
+    "label_vf": "Activités de service d'intermédiation pour le commerce de détail spécialisé d’autres biens"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.11Y",
+    "NIV4": "49.11",
+    "NIV3": "49.1",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport ferroviaire lourd de voyageurs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.12Y",
+    "NIV4": "49.12",
+    "NIV3": "49.1",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Autre transport ferroviaire de voyageurs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.20Y",
+    "NIV4": "49.20",
+    "NIV3": "49.2",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport ferroviaire de fret"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.31G",
+    "NIV4": "49.31",
+    "NIV3": "49.3",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport régulier urbain et suburbain de voyageurs par route"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.31H",
+    "NIV4": "49.31",
+    "NIV3": "49.3",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Autre transport régulier de voyageurs par route"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.32Y",
+    "NIV4": "49.32",
+    "NIV3": "49.3",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport non régulier de voyageurs par route"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.33G",
+    "NIV4": "49.33",
+    "NIV3": "49.3",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport de personnes par taxi"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.33H",
+    "NIV4": "49.33",
+    "NIV3": "49.3",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Autre transport de personnes sur demande par véhicule avec chauffeur"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.34Y",
+    "NIV4": "49.34",
+    "NIV3": "49.3",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport de voyageurs par téléphériques et remontées mécaniques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.39Y",
+    "NIV4": "49.39",
+    "NIV3": "49.3",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Autre transport terrestre de voyageurs n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.41G",
+    "NIV4": "49.41",
+    "NIV3": "49.4",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport routier de fret longue distance"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.41H",
+    "NIV4": "49.41",
+    "NIV3": "49.4",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport routier de fret régional et de proximité"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.41J",
+    "NIV4": "49.41",
+    "NIV3": "49.4",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Location de camions avec chauffeur"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.42Y",
+    "NIV4": "49.42",
+    "NIV3": "49.4",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Services de déménagement"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "49.50Y",
+    "NIV4": "49.50",
+    "NIV3": "49.5",
+    "NIV2": "49",
+    "NIV1": "H",
+    "label_vf": "Transport par conduites"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "50.10Y",
+    "NIV4": "50.10",
+    "NIV3": "50.1",
+    "NIV2": "50",
+    "NIV1": "H",
+    "label_vf": "Transports maritimes et côtiers de passagers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "50.20Y",
+    "NIV4": "50.20",
+    "NIV3": "50.2",
+    "NIV2": "50",
+    "NIV1": "H",
+    "label_vf": "Transports maritimes et côtiers de fret"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "50.30Y",
+    "NIV4": "50.30",
+    "NIV3": "50.3",
+    "NIV2": "50",
+    "NIV1": "H",
+    "label_vf": "Transports fluviaux de passagers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "50.40Y",
+    "NIV4": "50.40",
+    "NIV3": "50.4",
+    "NIV2": "50",
+    "NIV1": "H",
+    "label_vf": "Transports fluviaux de fret"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "51.10Y",
+    "NIV4": "51.10",
+    "NIV3": "51.1",
+    "NIV2": "51",
+    "NIV1": "H",
+    "label_vf": "Transports aériens de passagers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "51.21Y",
+    "NIV4": "51.21",
+    "NIV3": "51.2",
+    "NIV2": "51",
+    "NIV1": "H",
+    "label_vf": "Transports aériens de fret"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "51.22Y",
+    "NIV4": "51.22",
+    "NIV3": "51.2",
+    "NIV2": "51",
+    "NIV1": "H",
+    "label_vf": "Transports spatiaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.10G",
+    "NIV4": "52.10",
+    "NIV3": "52.1",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Entreposage et stockage frigorifique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.10H",
+    "NIV4": "52.10",
+    "NIV3": "52.1",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Entreposage et stockage non frigorifique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.21Y",
+    "NIV4": "52.21",
+    "NIV3": "52.2",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Services auxiliaires des transports terrestres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.22Y",
+    "NIV4": "52.22",
+    "NIV3": "52.2",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Services auxiliaires des transports par eau"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.23Y",
+    "NIV4": "52.23",
+    "NIV3": "52.2",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Services auxiliaires des transports aériens"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.24G",
+    "NIV4": "52.24",
+    "NIV3": "52.2",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Manutention portuaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.24H",
+    "NIV4": "52.24",
+    "NIV3": "52.2",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Manutention non portuaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.25Y",
+    "NIV4": "52.25",
+    "NIV3": "52.2",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Activités de service logistique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.26Y",
+    "NIV4": "52.26",
+    "NIV3": "52.2",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Autres activités de soutien pour les transports"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.31Y",
+    "NIV4": "52.31",
+    "NIV3": "52.3",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Activités de service d’intermédiation pour le transport de fret"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "52.32Y",
+    "NIV4": "52.32",
+    "NIV3": "52.3",
+    "NIV2": "52",
+    "NIV1": "H",
+    "label_vf": "Activités de service d’intermédiation pour le transport de passagers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "53.10Y",
+    "NIV4": "53.10",
+    "NIV3": "53.1",
+    "NIV2": "53",
+    "NIV1": "H",
+    "label_vf": "Activités de poste dans le cadre d’une obligation de service universel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "53.20G",
+    "NIV4": "53.20",
+    "NIV3": "53.2",
+    "NIV2": "53",
+    "NIV1": "H",
+    "label_vf": "Livraison de colis"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "53.20H",
+    "NIV4": "53.20",
+    "NIV3": "53.2",
+    "NIV2": "53",
+    "NIV1": "H",
+    "label_vf": "Livraison à domicile de repas et autres activités de poste et de courrier n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "53.30Y",
+    "NIV4": "53.30",
+    "NIV3": "53.3",
+    "NIV2": "53",
+    "NIV1": "H",
+    "label_vf": "Activités de service d’intermédiation pour des activités de poste et de courrier"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "55.10Y",
+    "NIV4": "55.10",
+    "NIV3": "55.1",
+    "NIV2": "55",
+    "NIV1": "I",
+    "label_vf": "Hôtels et hébergement similaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "55.20Y",
+    "NIV4": "55.20",
+    "NIV3": "55.2",
+    "NIV2": "55",
+    "NIV1": "I",
+    "label_vf": "Hébergement touristique et autre hébergement de courte durée"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "55.30Y",
+    "NIV4": "55.30",
+    "NIV3": "55.3",
+    "NIV2": "55",
+    "NIV1": "I",
+    "label_vf": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "55.40Y",
+    "NIV4": "55.40",
+    "NIV3": "55.4",
+    "NIV2": "55",
+    "NIV1": "I",
+    "label_vf": "Activités de service d’intermédiation pour l’hébergement"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "55.90Y",
+    "NIV4": "55.90",
+    "NIV3": "55.9",
+    "NIV2": "55",
+    "NIV1": "I",
+    "label_vf": "Autres hébergements"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.11G",
+    "NIV4": "56.11",
+    "NIV3": "56.1",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Restauration traditionnelle"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.11H",
+    "NIV4": "56.11",
+    "NIV3": "56.1",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Cafétérias et autres libres services"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.11J",
+    "NIV4": "56.11",
+    "NIV3": "56.1",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Restauration de type rapide"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.12Y",
+    "NIV4": "56.12",
+    "NIV3": "56.1",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Activités de service de restauration mobile"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.21Y",
+    "NIV4": "56.21",
+    "NIV3": "56.2",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Activités de traiteur événementiel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.22Y",
+    "NIV4": "56.22",
+    "NIV3": "56.2",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Activités de service contractuel de restauration et autres activités de service de restauration"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.30Y",
+    "NIV4": "56.30",
+    "NIV3": "56.3",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Activités de débit de boissons"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "56.40Y",
+    "NIV4": "56.40",
+    "NIV3": "56.4",
+    "NIV2": "56",
+    "NIV1": "I",
+    "label_vf": "Activités de service d’intermédiation pour des activités de service de restauration"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "58.11Y",
+    "NIV4": "58.11",
+    "NIV3": "58.1",
+    "NIV2": "58",
+    "NIV1": "J",
+    "label_vf": "Édition de livres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "58.12Y",
+    "NIV4": "58.12",
+    "NIV3": "58.1",
+    "NIV2": "58",
+    "NIV1": "J",
+    "label_vf": "Édition de journaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "58.13Y",
+    "NIV4": "58.13",
+    "NIV3": "58.1",
+    "NIV2": "58",
+    "NIV1": "J",
+    "label_vf": "Édition de revues et de périodiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "58.19Y",
+    "NIV4": "58.19",
+    "NIV3": "58.1",
+    "NIV2": "58",
+    "NIV1": "J",
+    "label_vf": "Autres activités d’édition, à l’exception de l’édition de logiciels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "58.21Y",
+    "NIV4": "58.21",
+    "NIV3": "58.2",
+    "NIV2": "58",
+    "NIV1": "J",
+    "label_vf": "Édition de jeux vidéo"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "58.29Y",
+    "NIV4": "58.29",
+    "NIV3": "58.2",
+    "NIV2": "58",
+    "NIV1": "J",
+    "label_vf": "Édition d’autres logiciels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.11G",
+    "NIV4": "59.11",
+    "NIV3": "59.1",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Production de films et programmes audiovisuels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.11H",
+    "NIV4": "59.11",
+    "NIV3": "59.1",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Production de films institutionnels et publicitaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.11J",
+    "NIV4": "59.11",
+    "NIV3": "59.1",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Production de films pour le cinéma"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.11K",
+    "NIV4": "59.11",
+    "NIV3": "59.1",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Production de films et programmes d'animation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.12Y",
+    "NIV4": "59.12",
+    "NIV3": "59.1",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Post-production de films cinématographiques, de vidéos et de programmes de télévision"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.13Y",
+    "NIV4": "59.13",
+    "NIV3": "59.1",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Distribution de films cinématographiques et de vidéos"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.14Y",
+    "NIV4": "59.14",
+    "NIV3": "59.1",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Projection de films cinématographiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "59.20Y",
+    "NIV4": "59.20",
+    "NIV3": "59.2",
+    "NIV2": "59",
+    "NIV1": "J",
+    "label_vf": "Enregistrement sonore et édition musicale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "60.10Y",
+    "NIV4": "60.10",
+    "NIV3": "60.1",
+    "NIV2": "60",
+    "NIV1": "J",
+    "label_vf": "Radiodiffusion et activités de distribution de contenu audio"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "60.20G",
+    "NIV4": "60.20",
+    "NIV3": "60.2",
+    "NIV2": "60",
+    "NIV1": "J",
+    "label_vf": "Programmation de télévision et télédiffusion"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "60.20H",
+    "NIV4": "60.20",
+    "NIV3": "60.2",
+    "NIV2": "60",
+    "NIV1": "J",
+    "label_vf": "Édition de services de médias à la demande"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "60.31Y",
+    "NIV4": "60.31",
+    "NIV3": "60.3",
+    "NIV2": "60",
+    "NIV1": "J",
+    "label_vf": "Activités d’agence de presse"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "60.39Y",
+    "NIV4": "60.39",
+    "NIV3": "60.3",
+    "NIV2": "60",
+    "NIV1": "J",
+    "label_vf": "Autres activités de distribution de contenu"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "61.10Y",
+    "NIV4": "61.10",
+    "NIV3": "61.1",
+    "NIV2": "61",
+    "NIV1": "K",
+    "label_vf": "Activités de télécommunications filaires, sans fil et satellitaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "61.20Y",
+    "NIV4": "61.20",
+    "NIV3": "61.2",
+    "NIV2": "61",
+    "NIV1": "K",
+    "label_vf": "Activités de revente de télécommunications et activités de service d’intermédiation pour les télécommunications"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "61.90Y",
+    "NIV4": "61.90",
+    "NIV3": "61.9",
+    "NIV2": "61",
+    "NIV1": "K",
+    "label_vf": "Autres activités de télécommunications"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "62.10Y",
+    "NIV4": "62.10",
+    "NIV3": "62.1",
+    "NIV2": "62",
+    "NIV1": "K",
+    "label_vf": "Activités de programmation informatique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "62.20G",
+    "NIV4": "62.20",
+    "NIV3": "62.2",
+    "NIV2": "62",
+    "NIV1": "K",
+    "label_vf": "Conseil en systèmes et logiciels informatiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "62.20H",
+    "NIV4": "62.20",
+    "NIV3": "62.2",
+    "NIV2": "62",
+    "NIV1": "K",
+    "label_vf": "Gestion d'installations informatiques et maintenance de systèmes et d’applications informatiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "62.90Y",
+    "NIV4": "62.90",
+    "NIV3": "62.9",
+    "NIV2": "62",
+    "NIV1": "K",
+    "label_vf": "Autres activités de service informatique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "63.10Y",
+    "NIV4": "63.10",
+    "NIV3": "63.1",
+    "NIV2": "63",
+    "NIV1": "K",
+    "label_vf": "Infrastructure informatique, traitement de données, hébergement et activités connexes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "63.91Y",
+    "NIV4": "63.91",
+    "NIV3": "63.9",
+    "NIV2": "63",
+    "NIV1": "K",
+    "label_vf": "Activités de portail de recherche sur le web"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "63.92Y",
+    "NIV4": "63.92",
+    "NIV3": "63.9",
+    "NIV2": "63",
+    "NIV1": "K",
+    "label_vf": "Autres activités de service d’information"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.11Y",
+    "NIV4": "64.11",
+    "NIV3": "64.1",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Activités de banque centrale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.19Y",
+    "NIV4": "64.19",
+    "NIV3": "64.1",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Autre intermédiation monétaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.21Y",
+    "NIV4": "64.21",
+    "NIV3": "64.2",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Activités de société holding"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.22Y",
+    "NIV4": "64.22",
+    "NIV3": "64.2",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Activités de conduit de financement"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.31Y",
+    "NIV4": "64.31",
+    "NIV3": "64.3",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Activités de fonds d’investissement sur le marché monétaire ou non monétaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.32Y",
+    "NIV4": "64.32",
+    "NIV3": "64.3",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Activités de fiducie, comptes de patrimoine et d’agence"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.91Y",
+    "NIV4": "64.91",
+    "NIV3": "64.9",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Crédit-bail"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.92Y",
+    "NIV4": "64.92",
+    "NIV3": "64.9",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Autre distribution de crédit"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "64.99Y",
+    "NIV4": "64.99",
+    "NIV3": "64.9",
+    "NIV2": "64",
+    "NIV1": "L",
+    "label_vf": "Autres activités des services financiers, hors assurance et fonds de pension, n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "65.11Y",
+    "NIV4": "65.11",
+    "NIV3": "65.1",
+    "NIV2": "65",
+    "NIV1": "L",
+    "label_vf": "Assurance vie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "65.12Y",
+    "NIV4": "65.12",
+    "NIV3": "65.1",
+    "NIV2": "65",
+    "NIV1": "L",
+    "label_vf": "Assurances non-vie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "65.20Y",
+    "NIV4": "65.20",
+    "NIV3": "65.2",
+    "NIV2": "65",
+    "NIV1": "L",
+    "label_vf": "Réassurance"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "65.30Y",
+    "NIV4": "65.30",
+    "NIV3": "65.3",
+    "NIV2": "65",
+    "NIV1": "L",
+    "label_vf": "Fonds de pension"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.11Y",
+    "NIV4": "66.11",
+    "NIV3": "66.1",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Administration de marchés financiers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.12Y",
+    "NIV4": "66.12",
+    "NIV3": "66.1",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Courtage de valeurs mobilières et de matières premières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.19G",
+    "NIV4": "66.19",
+    "NIV3": "66.1",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Activités des unités non productives support de patrimoine mobilier"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.19H",
+    "NIV4": "66.19",
+    "NIV3": "66.1",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Autres activités auxiliaires de services financiers, hors assurance et caisses de retraite, n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.21Y",
+    "NIV4": "66.21",
+    "NIV3": "66.2",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Évaluation des risques et dommages"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.22Y",
+    "NIV4": "66.22",
+    "NIV3": "66.2",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Activités des agents et courtiers d’assurances"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.29Y",
+    "NIV4": "66.29",
+    "NIV3": "66.2",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Activités auxiliaires d’assurance et de fonds de pension n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "66.30Y",
+    "NIV4": "66.30",
+    "NIV3": "66.3",
+    "NIV2": "66",
+    "NIV1": "L",
+    "label_vf": "Activités de gestion de fonds"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "68.11Y",
+    "NIV4": "68.11",
+    "NIV3": "68.1",
+    "NIV2": "68",
+    "NIV1": "M",
+    "label_vf": "Achat et vente de biens propres"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "68.12Y",
+    "NIV4": "68.12",
+    "NIV3": "68.1",
+    "NIV2": "68",
+    "NIV1": "M",
+    "label_vf": "Promotion immobilière"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "68.20G",
+    "NIV4": "68.20",
+    "NIV3": "68.2",
+    "NIV2": "68",
+    "NIV1": "M",
+    "label_vf": "Location de logements"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "68.20H",
+    "NIV4": "68.20",
+    "NIV3": "68.2",
+    "NIV2": "68",
+    "NIV1": "M",
+    "label_vf": "Location et exploitation d'autres biens immobiliers propres ou loués"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "68.31Y",
+    "NIV4": "68.31",
+    "NIV3": "68.3",
+    "NIV2": "68",
+    "NIV1": "M",
+    "label_vf": "Activités de service d’intermédiation pour les activités immobilières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "68.32G",
+    "NIV4": "68.32",
+    "NIV3": "68.3",
+    "NIV2": "68",
+    "NIV1": "M",
+    "label_vf": "Activités des unités non productives support de patrimoine immobilier"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "68.32H",
+    "NIV4": "68.32",
+    "NIV3": "68.3",
+    "NIV2": "68",
+    "NIV1": "M",
+    "label_vf": "Autres activités immobilières pour compte de tiers n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "69.10Y",
+    "NIV4": "69.10",
+    "NIV3": "69.1",
+    "NIV2": "69",
+    "NIV1": "N",
+    "label_vf": "Activités juridiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "69.20Y",
+    "NIV4": "69.20",
+    "NIV3": "69.2",
+    "NIV2": "69",
+    "NIV1": "N",
+    "label_vf": "Activités de comptabilité, de tenue de comptes et d’audit ; conseil fiscal"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "70.10Y",
+    "NIV4": "70.10",
+    "NIV3": "70.1",
+    "NIV2": "70",
+    "NIV1": "N",
+    "label_vf": "Activités des sièges sociaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "70.20Y",
+    "NIV4": "70.20",
+    "NIV3": "70.2",
+    "NIV2": "70",
+    "NIV1": "N",
+    "label_vf": "Activités de conseil pour les affaires et autre conseil de gestion"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "71.11Y",
+    "NIV4": "71.11",
+    "NIV3": "71.1",
+    "NIV2": "71",
+    "NIV1": "N",
+    "label_vf": "Activités d’architecture"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "71.12Y",
+    "NIV4": "71.12",
+    "NIV3": "71.1",
+    "NIV2": "71",
+    "NIV1": "N",
+    "label_vf": "Activités d’ingénierie et de conseil technique connexe"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "71.20G",
+    "NIV4": "71.20",
+    "NIV3": "71.2",
+    "NIV2": "71",
+    "NIV1": "N",
+    "label_vf": "Contrôle technique des véhicules"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "71.20H",
+    "NIV4": "71.20",
+    "NIV3": "71.2",
+    "NIV2": "71",
+    "NIV1": "N",
+    "label_vf": "Analyses, essais et inspections techniques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "72.10G",
+    "NIV4": "72.10",
+    "NIV3": "72.1",
+    "NIV2": "72",
+    "NIV1": "N",
+    "label_vf": "Recherche et développement en biotechnologies"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "72.10H",
+    "NIV4": "72.10",
+    "NIV3": "72.1",
+    "NIV2": "72",
+    "NIV1": "N",
+    "label_vf": "Recherche et développement en autres sciences physiques et naturelles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "72.20Y",
+    "NIV4": "72.20",
+    "NIV3": "72.2",
+    "NIV2": "72",
+    "NIV1": "N",
+    "label_vf": "Recherche et développement en sciences humaines et sociales"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "73.11Y",
+    "NIV4": "73.11",
+    "NIV3": "73.1",
+    "NIV2": "73",
+    "NIV1": "N",
+    "label_vf": "Activités d’agence de publicité"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "73.12Y",
+    "NIV4": "73.12",
+    "NIV3": "73.1",
+    "NIV2": "73",
+    "NIV1": "N",
+    "label_vf": "Régie publicitaire de médias"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "73.20Y",
+    "NIV4": "73.20",
+    "NIV3": "73.2",
+    "NIV2": "73",
+    "NIV1": "N",
+    "label_vf": "Études de marché et sondages"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "73.30Y",
+    "NIV4": "73.30",
+    "NIV3": "73.3",
+    "NIV2": "73",
+    "NIV1": "N",
+    "label_vf": "Activités de relations publiques et de communication"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.11Y",
+    "NIV4": "74.11",
+    "NIV3": "74.1",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Activités de design pour la création de mode ou les produits industriels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.12Y",
+    "NIV4": "74.12",
+    "NIV3": "74.1",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Activités de design graphique et de communication visuelle"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.13Y",
+    "NIV4": "74.13",
+    "NIV3": "74.1",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Activités de design d’intérieur"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.14Y",
+    "NIV4": "74.14",
+    "NIV3": "74.1",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Autres activités spécialisées de design"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.20Y",
+    "NIV4": "74.20",
+    "NIV3": "74.2",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Activités photographiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.30Y",
+    "NIV4": "74.30",
+    "NIV3": "74.3",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Activités de traduction et d’interprétation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.91Y",
+    "NIV4": "74.91",
+    "NIV3": "74.9",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Activités de courtage et de marketing de brevets"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "74.99Y",
+    "NIV4": "74.99",
+    "NIV3": "74.9",
+    "NIV2": "74",
+    "NIV1": "N",
+    "label_vf": "Toutes les autres activités spécialisées, scientifiques et techniques n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "75.00Y",
+    "NIV4": "75.00",
+    "NIV3": "75.0",
+    "NIV2": "75",
+    "NIV1": "N",
+    "label_vf": "Activités vétérinaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.11Y",
+    "NIV4": "77.11",
+    "NIV3": "77.1",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail de voitures et véhicules automobiles légers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.12Y",
+    "NIV4": "77.12",
+    "NIV3": "77.1",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail de camions"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.21Y",
+    "NIV4": "77.21",
+    "NIV3": "77.2",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail d’articles de loisirs et de sport"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.22Y",
+    "NIV4": "77.22",
+    "NIV3": "77.2",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail d’autres biens personnels et domestiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.31Y",
+    "NIV4": "77.31",
+    "NIV3": "77.3",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail de matériel agricole"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.32Y",
+    "NIV4": "77.32",
+    "NIV3": "77.3",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail de machines et équipements pour la construction et le génie civil"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.33Y",
+    "NIV4": "77.33",
+    "NIV3": "77.3",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail de machines et équipements de bureau et d’ordinateurs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.34Y",
+    "NIV4": "77.34",
+    "NIV3": "77.3",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail de matériels de transport par eau"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.35Y",
+    "NIV4": "77.35",
+    "NIV3": "77.3",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail de matériels de transport aérien"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.39Y",
+    "NIV4": "77.39",
+    "NIV3": "77.3",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Location et location-bail d’autres machines, équipements et biens n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.40G",
+    "NIV4": "77.40",
+    "NIV3": "77.4",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Services de franchise ou de licence de marques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.40H",
+    "NIV4": "77.40",
+    "NIV3": "77.4",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Autre location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.51Y",
+    "NIV4": "77.51",
+    "NIV3": "77.5",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Activités de service d’intermédiation pour la location et la location-bail de voitures, camping-cars et caravanes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "77.52Y",
+    "NIV4": "77.52",
+    "NIV3": "77.5",
+    "NIV2": "77",
+    "NIV1": "O",
+    "label_vf": "Activités de service d’intermédiation pour la location et la location-bail d’autres biens corporels et d’immobilisations incorporelles non financières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "78.10Y",
+    "NIV4": "78.10",
+    "NIV3": "78.1",
+    "NIV2": "78",
+    "NIV1": "O",
+    "label_vf": "Activités des agences de placement de main-d’œuvre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "78.20G",
+    "NIV4": "78.20",
+    "NIV3": "78.2",
+    "NIV2": "78",
+    "NIV1": "O",
+    "label_vf": "Activités d’agence de travail temporaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "78.20H",
+    "NIV4": "78.20",
+    "NIV3": "78.2",
+    "NIV2": "78",
+    "NIV1": "O",
+    "label_vf": "Autre mise à disposition de ressources humaines"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "79.11Y",
+    "NIV4": "79.11",
+    "NIV3": "79.1",
+    "NIV2": "79",
+    "NIV1": "O",
+    "label_vf": "Activités d’agence de voyage"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "79.12Y",
+    "NIV4": "79.12",
+    "NIV3": "79.1",
+    "NIV2": "79",
+    "NIV1": "O",
+    "label_vf": "Activités de voyagiste"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "79.90Y",
+    "NIV4": "79.90",
+    "NIV3": "79.9",
+    "NIV2": "79",
+    "NIV1": "O",
+    "label_vf": "Autres activités de service de réservation et activités connexes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "80.01Y",
+    "NIV4": "80.01",
+    "NIV3": "80.0",
+    "NIV2": "80",
+    "NIV1": "O",
+    "label_vf": "Activités d’investigation et de sécurité privée"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "80.09Y",
+    "NIV4": "80.09",
+    "NIV3": "80.0",
+    "NIV2": "80",
+    "NIV1": "O",
+    "label_vf": "Activités de sécurité n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "81.10Y",
+    "NIV4": "81.10",
+    "NIV3": "81.1",
+    "NIV2": "81",
+    "NIV1": "O",
+    "label_vf": "Activités de soutien combinées pour les installations"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "81.21Y",
+    "NIV4": "81.21",
+    "NIV3": "81.2",
+    "NIV2": "81",
+    "NIV1": "O",
+    "label_vf": "Nettoyage courant des bâtiments"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "81.22Y",
+    "NIV4": "81.22",
+    "NIV3": "81.2",
+    "NIV2": "81",
+    "NIV1": "O",
+    "label_vf": "Autres activités de nettoyage des bâtiments et nettoyage industriel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "81.23G",
+    "NIV4": "81.23",
+    "NIV3": "81.2",
+    "NIV2": "81",
+    "NIV1": "O",
+    "label_vf": "Désinfection, désinsectisation, dératisation"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "81.23H",
+    "NIV4": "81.23",
+    "NIV3": "81.2",
+    "NIV2": "81",
+    "NIV1": "O",
+    "label_vf": "Autres activités de nettoyage n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "81.30Y",
+    "NIV4": "81.30",
+    "NIV3": "81.3",
+    "NIV2": "81",
+    "NIV1": "O",
+    "label_vf": "Activités de service d’aménagement paysager"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "82.10Y",
+    "NIV4": "82.10",
+    "NIV3": "82.1",
+    "NIV2": "82",
+    "NIV1": "O",
+    "label_vf": "Activités de service de bureau et de soutien administratif"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "82.20Y",
+    "NIV4": "82.20",
+    "NIV3": "82.2",
+    "NIV2": "82",
+    "NIV1": "O",
+    "label_vf": "Activités de centre d’appels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "82.30Y",
+    "NIV4": "82.30",
+    "NIV3": "82.3",
+    "NIV2": "82",
+    "NIV1": "O",
+    "label_vf": "Organisation de salons professionnels et congrès"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "82.40Y",
+    "NIV4": "82.40",
+    "NIV3": "82.4",
+    "NIV2": "82",
+    "NIV1": "O",
+    "label_vf": "Activités de service d’intermédiation pour des services de soutien aux entreprises n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "82.91Y",
+    "NIV4": "82.91",
+    "NIV3": "82.9",
+    "NIV2": "82",
+    "NIV1": "O",
+    "label_vf": "Activités d’agence de recouvrement et de bureau de crédit"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "82.92Y",
+    "NIV4": "82.92",
+    "NIV3": "82.9",
+    "NIV2": "82",
+    "NIV1": "O",
+    "label_vf": "Activités de conditionnement"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "82.99Y",
+    "NIV4": "82.99",
+    "NIV3": "82.9",
+    "NIV2": "82",
+    "NIV1": "O",
+    "label_vf": "Autres activités de service de soutien aux entreprises n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.11Y",
+    "NIV4": "84.11",
+    "NIV3": "84.1",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Activités d’administration publique générale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.12Y",
+    "NIV4": "84.12",
+    "NIV3": "84.1",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Réglementation des soins de santé, de l’enseignement, des services culturels et des autres services sociaux"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.13Y",
+    "NIV4": "84.13",
+    "NIV3": "84.1",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Réglementation et contribution à l’amélioration de l’efficacité des activités économiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.21Y",
+    "NIV4": "84.21",
+    "NIV3": "84.2",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Affaires étrangères"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.22Y",
+    "NIV4": "84.22",
+    "NIV3": "84.2",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Défense"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.23Y",
+    "NIV4": "84.23",
+    "NIV3": "84.2",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Justice"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.24Y",
+    "NIV4": "84.24",
+    "NIV3": "84.2",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Activités d’ordre public et de sécurité civile"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.25Y",
+    "NIV4": "84.25",
+    "NIV3": "84.2",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Activités de service d’incendie et de secours"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.30G",
+    "NIV4": "84.30",
+    "NIV3": "84.3",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Activités générales de sécurité sociale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.30H",
+    "NIV4": "84.30",
+    "NIV3": "84.3",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Gestion des retraites complémentaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "84.30J",
+    "NIV4": "84.30",
+    "NIV3": "84.3",
+    "NIV2": "84",
+    "NIV1": "P",
+    "label_vf": "Distribution sociale de revenus"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.10Y",
+    "NIV4": "85.10",
+    "NIV3": "85.1",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement pré-primaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.20Y",
+    "NIV4": "85.20",
+    "NIV3": "85.2",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement primaire"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.31Y",
+    "NIV4": "85.31",
+    "NIV3": "85.3",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement secondaire général"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.32Y",
+    "NIV4": "85.32",
+    "NIV3": "85.3",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement secondaire professionnel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.33Y",
+    "NIV4": "85.33",
+    "NIV3": "85.3",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement post-secondaire non supérieur"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.40Y",
+    "NIV4": "85.40",
+    "NIV3": "85.4",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement supérieur"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.51Y",
+    "NIV4": "85.51",
+    "NIV3": "85.5",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement de disciplines sportives et d’activités de loisirs"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.52Y",
+    "NIV4": "85.52",
+    "NIV3": "85.5",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement culturel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.53Y",
+    "NIV4": "85.53",
+    "NIV3": "85.5",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Enseignement de la conduite"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.59G",
+    "NIV4": "85.59",
+    "NIV3": "85.5",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Formation continue d'adultes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.59H",
+    "NIV4": "85.59",
+    "NIV3": "85.5",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Tous les autres enseignements n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.61Y",
+    "NIV4": "85.61",
+    "NIV3": "85.6",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Activités de service d’intermédiation dans le domaine de l’appui scolaire et du tutorat"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "85.69Y",
+    "NIV4": "85.69",
+    "NIV3": "85.6",
+    "NIV2": "85",
+    "NIV1": "Q",
+    "label_vf": "Activités de soutien à l’enseignement n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.10Y",
+    "NIV4": "86.10",
+    "NIV3": "86.1",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités hospitalières"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.21Y",
+    "NIV4": "86.21",
+    "NIV3": "86.2",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de médecine générale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.22Y",
+    "NIV4": "86.22",
+    "NIV3": "86.2",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de médecine spécialisée"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.23Y",
+    "NIV4": "86.23",
+    "NIV3": "86.2",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de soins dentaires"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.91Y",
+    "NIV4": "86.91",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités d’imagerie médicale et de laboratoire d’analyse médicale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.92Y",
+    "NIV4": "86.92",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Transport de patients par ambulance"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.93Y",
+    "NIV4": "86.93",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités des psychologues et psychothérapeutes, à l’exception des médecins"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.94G",
+    "NIV4": "86.94",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de soins infirmiers"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.94H",
+    "NIV4": "86.94",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de maïeutique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.95Y",
+    "NIV4": "86.95",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de physiothérapie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.96Y",
+    "NIV4": "86.96",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de médecine traditionnelle, complémentaire et alternative"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.97Y",
+    "NIV4": "86.97",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Activités de service d’intermédiation pour les services médicaux, dentaires et autres services pour la santé humaine"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "86.99Y",
+    "NIV4": "86.99",
+    "NIV3": "86.9",
+    "NIV2": "86",
+    "NIV1": "R",
+    "label_vf": "Autres activités pour la santé humaine n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.10G",
+    "NIV4": "87.10",
+    "NIV3": "87.1",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement médicalisé pour personnes âgées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.10H",
+    "NIV4": "87.10",
+    "NIV3": "87.1",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement médicalisé pour enfants en situation de handicap"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.10J",
+    "NIV4": "87.10",
+    "NIV3": "87.1",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement médicalisé pour adultes en situation de handicap et autres activités d’hébergement médicalisé"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.20G",
+    "NIV4": "87.20",
+    "NIV3": "87.2",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement social pour personnes souffrant de maladie mentale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.20H",
+    "NIV4": "87.20",
+    "NIV3": "87.2",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement social pour personnes souffrant de toxicomanie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.30G",
+    "NIV4": "87.30",
+    "NIV3": "87.3",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement social pour personnes âgées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.30H",
+    "NIV4": "87.30",
+    "NIV3": "87.3",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement social pour personnes en situation de handicap physique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.91Y",
+    "NIV4": "87.91",
+    "NIV3": "87.9",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités de service d’intermédiation pour des activités de soins en établissement résidentiel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.99G",
+    "NIV4": "87.99",
+    "NIV3": "87.9",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement social pour enfants en difficulté"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "87.99H",
+    "NIV4": "87.99",
+    "NIV3": "87.9",
+    "NIV2": "87",
+    "NIV1": "R",
+    "label_vf": "Activités d’hébergement social pour adultes et familles en difficulté et autres activités d’hébergement social n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.10G",
+    "NIV4": "88.10",
+    "NIV3": "88.1",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Activités d’action sociale à domicile"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.10H",
+    "NIV4": "88.10",
+    "NIV3": "88.1",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Activités d’accueil ou d’accompagnement sans hébergement d’adultes en situation de handicap ou de personnes âgées"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.10J",
+    "NIV4": "88.10",
+    "NIV3": "88.1",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Activités de réadaptation professionnelle et réinsertion, aide par le travail"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.91G",
+    "NIV4": "88.91",
+    "NIV3": "88.9",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Accueil de jeunes enfants en structure collective"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.91H",
+    "NIV4": "88.91",
+    "NIV3": "88.9",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Accueil de jeunes enfants à domicile"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.91J",
+    "NIV4": "88.91",
+    "NIV3": "88.9",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Accueil ou accompagnement sans hébergement d’enfants en situation de handicap"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.99G",
+    "NIV4": "88.99",
+    "NIV3": "88.9",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Autre accueil ou accompagnement sans hébergement d’enfants et d’adolescents"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "88.99H",
+    "NIV4": "88.99",
+    "NIV3": "88.9",
+    "NIV2": "88",
+    "NIV1": "R",
+    "label_vf": "Toutes les autres activités d’action sociale sans hébergement n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.11Y",
+    "NIV4": "90.11",
+    "NIV3": "90.1",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Activités de création littéraire et de composition musicale"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.12Y",
+    "NIV4": "90.12",
+    "NIV3": "90.1",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Activités de création en arts visuels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.13Y",
+    "NIV4": "90.13",
+    "NIV3": "90.1",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Autres activités de création artistique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.20Y",
+    "NIV4": "90.20",
+    "NIV3": "90.2",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Activités de spectacle"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.31G",
+    "NIV4": "90.31",
+    "NIV3": "90.3",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Gestion d’installations et de lieux de production et de diffusion des arts visuels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.31H",
+    "NIV4": "90.31",
+    "NIV3": "90.3",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Gestion de salles de spectacle vivant"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.39G",
+    "NIV4": "90.39",
+    "NIV3": "90.3",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Activités de production et organisation d'évènements culturels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "90.39H",
+    "NIV4": "90.39",
+    "NIV3": "90.3",
+    "NIV2": "90",
+    "NIV1": "S",
+    "label_vf": "Activités de soutien technique aux spectacles et aux événements culturels"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "91.11Y",
+    "NIV4": "91.11",
+    "NIV3": "91.1",
+    "NIV2": "91",
+    "NIV1": "S",
+    "label_vf": "Activités des bibliothèques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "91.12Y",
+    "NIV4": "91.12",
+    "NIV3": "91.1",
+    "NIV2": "91",
+    "NIV1": "S",
+    "label_vf": "Activités des centres d’archives"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "91.21Y",
+    "NIV4": "91.21",
+    "NIV3": "91.2",
+    "NIV2": "91",
+    "NIV1": "S",
+    "label_vf": "Activités des musées et collections"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "91.22Y",
+    "NIV4": "91.22",
+    "NIV3": "91.2",
+    "NIV2": "91",
+    "NIV1": "S",
+    "label_vf": "Activité des monuments et sites historiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "91.30Y",
+    "NIV4": "91.30",
+    "NIV3": "91.3",
+    "NIV2": "91",
+    "NIV1": "S",
+    "label_vf": "Conservation, restauration et autres activités de soutien pour la préservation du patrimoine culturel"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "91.41Y",
+    "NIV4": "91.41",
+    "NIV3": "91.4",
+    "NIV2": "91",
+    "NIV1": "S",
+    "label_vf": "Activités de gestion de jardins botaniques et zoologiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "91.42Y",
+    "NIV4": "91.42",
+    "NIV3": "91.4",
+    "NIV2": "91",
+    "NIV1": "S",
+    "label_vf": "Activités de gestion de réserves naturelles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "92.00Y",
+    "NIV4": "92.00",
+    "NIV3": "92.0",
+    "NIV2": "92",
+    "NIV1": "S",
+    "label_vf": "Activités de jeux d’argent et de paris"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "93.11Y",
+    "NIV4": "93.11",
+    "NIV3": "93.1",
+    "NIV2": "93",
+    "NIV1": "S",
+    "label_vf": "Gestion d’installations sportives"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "93.12Y",
+    "NIV4": "93.12",
+    "NIV3": "93.1",
+    "NIV2": "93",
+    "NIV1": "S",
+    "label_vf": "Activités des clubs de sports"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "93.13Y",
+    "NIV4": "93.13",
+    "NIV3": "93.1",
+    "NIV2": "93",
+    "NIV1": "S",
+    "label_vf": "Activités des centres de fitness"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "93.19Y",
+    "NIV4": "93.19",
+    "NIV3": "93.1",
+    "NIV2": "93",
+    "NIV1": "S",
+    "label_vf": "Autres activités sportives n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "93.21Y",
+    "NIV4": "93.21",
+    "NIV3": "93.2",
+    "NIV2": "93",
+    "NIV1": "S",
+    "label_vf": "Activités des parcs d’attractions et parcs à thème"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "93.29Y",
+    "NIV4": "93.29",
+    "NIV3": "93.2",
+    "NIV2": "93",
+    "NIV1": "S",
+    "label_vf": "Activités récréatives et de loisirs n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "94.11Y",
+    "NIV4": "94.11",
+    "NIV3": "94.1",
+    "NIV2": "94",
+    "NIV1": "T",
+    "label_vf": "Activités des organisations patronales et des chambres représentatives"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "94.12Y",
+    "NIV4": "94.12",
+    "NIV3": "94.1",
+    "NIV2": "94",
+    "NIV1": "T",
+    "label_vf": "Activités des organisations professionnelles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "94.20Y",
+    "NIV4": "94.20",
+    "NIV3": "94.2",
+    "NIV2": "94",
+    "NIV1": "T",
+    "label_vf": "Activités des syndicats de salariés"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "94.91Y",
+    "NIV4": "94.91",
+    "NIV3": "94.9",
+    "NIV2": "94",
+    "NIV1": "T",
+    "label_vf": "Activités des organisations religieuses"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "94.92Y",
+    "NIV4": "94.92",
+    "NIV3": "94.9",
+    "NIV2": "94",
+    "NIV1": "T",
+    "label_vf": "Activités des organisations politiques"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "94.99Y",
+    "NIV4": "94.99",
+    "NIV3": "94.9",
+    "NIV2": "94",
+    "NIV1": "T",
+    "label_vf": "Activités des organisations associatives n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.10Y",
+    "NIV4": "95.10",
+    "NIV3": "95.1",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien d’ordinateurs et d’équipements de communication"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.21Y",
+    "NIV4": "95.21",
+    "NIV3": "95.2",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien de produits électroniques grand public"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.22Y",
+    "NIV4": "95.22",
+    "NIV3": "95.2",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien d’appareils électroménagers et d’équipements pour la maison et le jardin"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.23Y",
+    "NIV4": "95.23",
+    "NIV3": "95.2",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien de chaussures et d’articles en cuir"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.24Y",
+    "NIV4": "95.24",
+    "NIV3": "95.2",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien de meubles et d’équipements du foyer"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.25Y",
+    "NIV4": "95.25",
+    "NIV3": "95.2",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien d’articles d’horlogerie et de bijouterie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.29G",
+    "NIV4": "95.29",
+    "NIV3": "95.2",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien de cycles et autres engins de la mobilité douce"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.29H",
+    "NIV4": "95.29",
+    "NIV3": "95.2",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien de tous les autres biens personnels ou domestiques n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.31G",
+    "NIV4": "95.31",
+    "NIV3": "95.3",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien de véhicules automobiles légers (moins de 3,5 tonnes)"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.31H",
+    "NIV4": "95.31",
+    "NIV3": "95.3",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien d'autres véhicules automobiles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.32Y",
+    "NIV4": "95.32",
+    "NIV3": "95.3",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Réparation et entretien de motocycles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "95.40Y",
+    "NIV4": "95.40",
+    "NIV3": "95.4",
+    "NIV2": "95",
+    "NIV1": "T",
+    "label_vf": "Activités de service d’intermédiation pour la réparation et l’entretien d’ordinateurs, de biens personnels et domestiques et d’automobiles et motocycles"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.10G",
+    "NIV4": "96.10",
+    "NIV3": "96.1",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Blanchisserie-teinturerie de gros"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.10H",
+    "NIV4": "96.10",
+    "NIV3": "96.1",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Blanchisserie-teinturerie de détail"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.21G",
+    "NIV4": "96.21",
+    "NIV3": "96.2",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Coiffure et activités de barbier en salon"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.21H",
+    "NIV4": "96.21",
+    "NIV3": "96.2",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Coiffure et activités de barbier hors salon"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.22Y",
+    "NIV4": "96.22",
+    "NIV3": "96.2",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Soins de beauté et autres activités de traitement esthétique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.23Y",
+    "NIV4": "96.23",
+    "NIV3": "96.2",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Activités de spa, de sauna et de bain de vapeur"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.30Y",
+    "NIV4": "96.30",
+    "NIV3": "96.3",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Services funéraires et activités connexes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.40Y",
+    "NIV4": "96.40",
+    "NIV3": "96.4",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Activités de service d’intermédiation pour des services aux personnes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.91Y",
+    "NIV4": "96.91",
+    "NIV3": "96.9",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Activités d’offre de services domestiques aux personnes"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.99G",
+    "NIV4": "96.99",
+    "NIV3": "96.9",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Services pour animaux de compagnie"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "96.99H",
+    "NIV4": "96.99",
+    "NIV3": "96.9",
+    "NIV2": "96",
+    "NIV1": "T",
+    "label_vf": "Toutes les autres activités de service aux personnes n.c.a."
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "97.00Y",
+    "NIV4": "97.00",
+    "NIV3": "97.0",
+    "NIV2": "97",
+    "NIV1": "U",
+    "label_vf": "Activités des ménages en tant qu’employeurs de personnel domestique"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "98.10Y",
+    "NIV4": "98.10",
+    "NIV3": "98.1",
+    "NIV2": "98",
+    "NIV1": "U",
+    "label_vf": "Activités indifférenciées des ménages en tant que producteurs de biens pour usage propre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "98.20Y",
+    "NIV4": "98.20",
+    "NIV3": "98.2",
+    "NIV2": "98",
+    "NIV1": "U",
+    "label_vf": "Activités indifférenciées des ménages en tant que producteurs de services pour usage propre"
+  },
+  {
+    "tags": [],
+    "tagsFr": [],
+    "NIV5": "99.00Y",
+    "NIV4": "99.00",
+    "NIV3": "99.0",
+    "NIV2": "99",
+    "NIV1": "V",
+    "label_vf": "Activités des organisations et organismes extraterritoriaux"
+  }
+]
