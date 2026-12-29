@@ -72,6 +72,13 @@
       "I": 2,
       "C": 2
     },
+    "priorityNaf2025": {
+      "55": 2,
+      "56": 2,
+      "default": 40,
+      "I": 2,
+      "C": 2
+    },
     "highlightPriority": "5",
     "sectors": [
       "A",
@@ -95,6 +102,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur le plan d'action économies d'énergie",
     "faqs": [
@@ -165,6 +196,9 @@
     "priority": {
       "default": 220
     },
+    "priorityNaf2025": {
+      "default": 220
+    },
     "highlightPriority": "2",
     "sectors": [
       "A",
@@ -188,6 +222,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "metaTitle": "Eclairage LED pour entreprises - Subventions pour la rénovation énergétique",
     "metaDescription": "Faites des économies d’énergie en remplaçant vos ampoules classiques par des ampoules LED. Découvrez les aides et subventions disponibles.",
@@ -245,6 +303,9 @@
     "priority": {
       "default": 340
     },
+    "priorityNaf2025": {
+      "default": 340
+    },
     "highlightPriority": "3",
     "sectors": [
       "A",
@@ -268,6 +329,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "metaTitle": "Panneaux solaires pour les entreprises - Solution durable et rentable",
     "metaDescription": "Produisez votre propre électricité grâce aux panneaux solaires. Autoconsommez ou revendez l’énergie générée et réduisez l’empreinte écologique de votre entreprise.",
@@ -317,6 +402,9 @@
     "priority": {
       "default": 100
     },
+    "priorityNaf2025": {
+      "default": 100
+    },
     "highlightPriority": "6",
     "sectors": [
       "A",
@@ -327,6 +415,16 @@
       "H",
       "I",
       "M"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "N"
     ],
     "metaTitle": "Réduction des emballages - Gestion des déchets en entreprise",
     "metaDescription": "Adoptez une stratégie de réduction, de réemploi et de recyclage des emballages et du plastique à usage unique dans votre entreprise. Anticipez les exigences de la loi AGEC.",
@@ -390,6 +488,9 @@
     "priority": {
       "default": 400
     },
+    "priorityNaf2025": {
+      "default": 400
+    },
     "highlightPriority": "7",
     "sectors": [
       "A",
@@ -413,6 +514,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -466,6 +591,9 @@
     "priority": {
       "default": 900
     },
+    "priorityNaf2025": {
+      "default": 900
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -489,6 +617,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -539,6 +691,12 @@
       "C": 3,
       "F": 6
     },
+    "priorityNaf2025": {
+      "default": 90,
+      "R": 3,
+      "C": 3,
+      "F": 6
+    },
     "highlightPriority": "8",
     "sectors": [
       "A",
@@ -562,6 +720,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur le bilan de gaz à effet de serre",
     "metaTitle": "Bilan GES entreprise  - Bilan carbone ADEME",
@@ -649,6 +831,9 @@
     "priority": {
       "default": 610
     },
+    "priorityNaf2025": {
+      "default": 610
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -672,6 +857,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -722,6 +931,9 @@
     "priority": {
       "default": 910
     },
+    "priorityNaf2025": {
+      "default": 910
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -745,6 +957,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -801,6 +1037,9 @@
     "priority": {
       "default": 320
     },
+    "priorityNaf2025": {
+      "default": 320
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -824,6 +1063,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -859,6 +1122,9 @@
     "priority": {
       "default": 980
     },
+    "priorityNaf2025": {
+      "default": 980
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -882,6 +1148,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -930,6 +1220,10 @@
       "default": 950,
       "86.1": 45
     },
+    "priorityNaf2025": {
+      "default": 950,
+      "86.1": 45
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -953,6 +1247,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -988,8 +1306,15 @@
       "default": 500,
       "A": 6
     },
+    "priorityNaf2025": {
+      "default": 500,
+      "A": 6
+    },
     "highlightPriority": null,
     "sectors": [
+      "A"
+    ],
+    "sectorsNaf2025": [
       "A"
     ],
     "metaTitle": "Subventions serre agricole - Valorisation de l’énergie solaire",
@@ -1055,6 +1380,11 @@
       "Q": 2,
       "G": 5
     },
+    "priorityNaf2025": {
+      "default": 125,
+      "R": 2,
+      "G": 5
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1078,6 +1408,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -1145,6 +1499,9 @@
     "priority": {
       "default": 150
     },
+    "priorityNaf2025": {
+      "default": 150
+    },
     "highlightPriority": "1",
     "sectors": [
       "A",
@@ -1168,6 +1525,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur l'isolation thermique",
     "metaTitle": "Isolation thermique des entreprises - Rénovation énergétique",
@@ -1239,6 +1620,10 @@
       "default": 50,
       "F": 3
     },
+    "priorityNaf2025": {
+      "default": 50,
+      "F": 3
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1262,6 +1647,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur le plan de mobilité employeur",
     "faqs": [
@@ -1326,6 +1735,9 @@
     "priority": {
       "default": 550
     },
+    "priorityNaf2025": {
+      "default": 550
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1349,6 +1761,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -1397,6 +1833,9 @@
     "priority": {
       "default": 190
     },
+    "priorityNaf2025": {
+      "default": 190
+    },
     "highlightPriority": "4",
     "sectors": [
       "A",
@@ -1420,6 +1859,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -1461,6 +1924,9 @@
     "priority": {
       "default": 140
     },
+    "priorityNaf2025": {
+      "default": 140
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1484,6 +1950,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -1539,6 +2029,9 @@
     "priority": {
       "default": 70
     },
+    "priorityNaf2025": {
+      "default": 70
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1562,6 +2055,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur le plan d'action eau",
     "faqs": [
@@ -1636,6 +2153,9 @@
     "priority": {
       "default": 60
     },
+    "priorityNaf2025": {
+      "default": 60
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1659,6 +2179,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur le plan d'action déchets",
     "faqs": [
@@ -1717,6 +2261,9 @@
     "priority": {
       "default": 800
     },
+    "priorityNaf2025": {
+      "default": 800
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1740,6 +2287,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -1784,6 +2355,9 @@
     "priority": {
       "default": 180
     },
+    "priorityNaf2025": {
+      "default": 180
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1807,6 +2381,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -1861,6 +2459,9 @@
     "priority": {
       "default": 330
     },
+    "priorityNaf2025": {
+      "default": 330
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1884,6 +2485,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -1917,6 +2542,9 @@
     "priority": {
       "default": 440
     },
+    "priorityNaf2025": {
+      "default": 440
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -1940,6 +2568,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -2016,6 +2668,11 @@
       "Q": 1,
       "F": 2
     },
+    "priorityNaf2025": {
+      "default": 20,
+      "R": 1,
+      "F": 2
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2039,6 +2696,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur la sensibilisation des équipes",
     "metaTitle": "Sensibilisation à l'environnement et à l'écologie en entreprise",
@@ -2107,6 +2788,9 @@
     "priority": {
       "default": 170
     },
+    "priorityNaf2025": {
+      "default": 170
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2130,6 +2814,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -2204,6 +2912,9 @@
     "priority": {
       "default": 160
     },
+    "priorityNaf2025": {
+      "default": 160
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2227,6 +2938,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur les formations environnement",
     "metaTitle": "Formations à l'environnement et à l'écologie en entreprise",
@@ -2284,6 +3019,9 @@
     "priority": {
       "default": 890
     },
+    "priorityNaf2025": {
+      "default": 890
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2307,6 +3045,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -2371,6 +3133,9 @@
     "priority": {
       "default": 770
     },
+    "priorityNaf2025": {
+      "default": 770
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2394,6 +3159,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur la stratégie RSE",
     "metaTitle": "Stratégie RSE - Aide à la mise en place d'une démarche responsable",
@@ -2479,6 +3268,13 @@
       "F": 1,
       "55.3": 3
     },
+    "priorityNaf2025": {
+      "default": 10,
+      "C": 1,
+      "G": 1,
+      "F": 1,
+      "55.3": 3
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2502,6 +3298,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "metaTitle": "Diagnostic à 360° - Transition écologique des entreprises",
     "metaDescription": "Évaluez l’impact environnemental de votre activité avec le diag 360. Un état des lieux complet pour guider la transition écologique de votre entreprise.",
@@ -2555,6 +3375,9 @@
     "priority": {
       "default": 660
     },
+    "priorityNaf2025": {
+      "default": 660
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2578,6 +3401,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "metaTitle": "Plan de transition bas carbone aligné CRSD",
     "metaDescription": "Construisez un plan de transition bas carbone aligné avec la SNBC et conforme à la CSRD pour réduire les émissions de gaz à effet de serre de votre entreprise.",
@@ -2638,6 +3485,10 @@
       "default": 310,
       "F": 4
     },
+    "priorityNaf2025": {
+      "default": 310,
+      "F": 4
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2661,6 +3512,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur le plan d'action climat",
     "faqs": [
@@ -2730,6 +3605,9 @@
     "priority": {
       "default": 380
     },
+    "priorityNaf2025": {
+      "default": 380
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2753,6 +3631,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -2820,6 +3722,9 @@
     "priority": {
       "default": 99
     },
+    "priorityNaf2025": {
+      "default": 99
+    },
     "highlightPriority": null,
     "sectors": [
       "B",
@@ -2842,6 +3747,29 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "titleFaq": "☝️ Questions fréquentes sur l'écoconception",
     "faqs": [
@@ -2917,6 +3845,9 @@
     "priority": {
       "default": 290
     },
+    "priorityNaf2025": {
+      "default": 290
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -2940,6 +3871,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "metaTitle": "Récupérateur d’eau de pluie - Gestion de l'eau en entreprise",
     "metaDescription": "Améliorez la gestion de l’eau dans votre entreprise grâce à la récupération d’eau de pluie. Réduisez votre consommation d’eau potable et faites des économies durables.",
@@ -2990,6 +3945,9 @@
     "priority": {
       "default": 120
     },
+    "priorityNaf2025": {
+      "default": 120
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3013,6 +3971,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3041,6 +4023,9 @@
     "priority": {
       "default": 85
     },
+    "priorityNaf2025": {
+      "default": 85
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3064,6 +4049,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3110,11 +4119,23 @@
       "Q": 5,
       "T": 1
     },
+    "priorityNaf2025": {
+      "55": 5,
+      "default": 191,
+      "I": 8,
+      "R": 5,
+      "U": 1
+    },
     "highlightPriority": null,
     "sectors": [
       "I",
       "Q",
       "T"
+    ],
+    "sectorsNaf2025": [
+      "I",
+      "R",
+      "U"
     ],
     "faqs": []
   },
@@ -3153,8 +4174,17 @@
       "I": 5,
       "55.3": 8
     },
+    "priorityNaf2025": {
+      "56": 3,
+      "default": 240,
+      "I": 5,
+      "55.3": 8
+    },
     "highlightPriority": null,
     "sectors": [
+      "I"
+    ],
+    "sectorsNaf2025": [
       "I"
     ],
     "faqs": []
@@ -3198,8 +4228,17 @@
       "default": 210,
       "I": 7
     },
+    "priorityNaf2025": {
+      "55": 6,
+      "56": 6,
+      "default": 210,
+      "I": 7
+    },
     "highlightPriority": null,
     "sectors": [
+      "I"
+    ],
+    "sectorsNaf2025": [
       "I"
     ],
     "faqs": []
@@ -3242,6 +4281,9 @@
     "priority": {
       "default": 120
     },
+    "priorityNaf2025": {
+      "default": 120
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3265,6 +4307,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3303,6 +4369,9 @@
     "priority": {
       "default": 230
     },
+    "priorityNaf2025": {
+      "default": 230
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3326,6 +4395,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3364,6 +4457,9 @@
     "priority": {
       "default": 130
     },
+    "priorityNaf2025": {
+      "default": 130
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3387,6 +4483,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3422,6 +4542,9 @@
     "priority": {
       "default": 250
     },
+    "priorityNaf2025": {
+      "default": 250
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3445,6 +4568,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "metaTitle": "Abris vélos pour entreprises - Stratégie de mobilité durable",
     "metaDescription": "Encouragez la mobilité durable dans votre entreprise avec l’installation d’un abri vélo. Offrez un espace sécurisé et équipé à vos collaborateurs.",
@@ -3498,6 +4645,10 @@
       "default": 65,
       "A": 3
     },
+    "priorityNaf2025": {
+      "default": 65,
+      "A": 3
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3521,6 +4672,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3575,6 +4750,9 @@
     "priority": {
       "default": 135
     },
+    "priorityNaf2025": {
+      "default": 135
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3598,6 +4776,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3635,6 +4837,9 @@
     "priority": {
       "default": 345
     },
+    "priorityNaf2025": {
+      "default": 345
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3658,6 +4863,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3688,6 +4917,10 @@
       "default": 325,
       "A": 4
     },
+    "priorityNaf2025": {
+      "default": 325,
+      "A": 4
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3695,6 +4928,13 @@
       "I",
       "N",
       "O"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "F",
+      "I",
+      "O",
+      "P"
     ],
     "faqs": []
   },
@@ -3732,6 +4972,9 @@
     "priority": {
       "default": 380
     },
+    "priorityNaf2025": {
+      "default": 380
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3755,6 +4998,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3792,8 +5059,15 @@
       "default": 80,
       "I": 1
     },
+    "priorityNaf2025": {
+      "default": 80,
+      "I": 1
+    },
     "highlightPriority": null,
     "sectors": [
+      "I"
+    ],
+    "sectorsNaf2025": [
       "I"
     ],
     "faqs": []
@@ -3827,6 +5101,9 @@
     "priority": {
       "default": 512
     },
+    "priorityNaf2025": {
+      "default": 512
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3838,6 +5115,17 @@
       "G",
       "H",
       "Q"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "R"
     ],
     "faqs": []
   },
@@ -3872,6 +5160,10 @@
       "default": 217,
       "G": 4
     },
+    "priorityNaf2025": {
+      "default": 217,
+      "G": 4
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3895,6 +5187,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3930,6 +5246,9 @@
     "priority": {
       "default": 260
     },
+    "priorityNaf2025": {
+      "default": 260
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -3953,6 +5272,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -3990,8 +5333,18 @@
       "A": 7,
       "D": 1
     },
+    "priorityNaf2025": {
+      "default": 905,
+      "A": 7,
+      "D": 1
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "D"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "D"
@@ -4035,6 +5388,9 @@
     "priority": {
       "default": 427
     },
+    "priorityNaf2025": {
+      "default": 427
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4058,6 +5414,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4086,6 +5466,9 @@
     "priority": {
       "default": 95
     },
+    "priorityNaf2025": {
+      "default": 95
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4109,6 +5492,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4139,8 +5546,15 @@
       "default": 412,
       "A": 2
     },
+    "priorityNaf2025": {
+      "default": 412,
+      "A": 2
+    },
     "highlightPriority": null,
     "sectors": [
+      "A"
+    ],
+    "sectorsNaf2025": [
       "A"
     ],
     "faqs": []
@@ -4174,8 +5588,15 @@
       "default": 511,
       "A": 1
     },
+    "priorityNaf2025": {
+      "default": 511,
+      "A": 1
+    },
     "highlightPriority": null,
     "sectors": [
+      "A"
+    ],
+    "sectorsNaf2025": [
       "A"
     ],
     "faqs": []
@@ -4222,8 +5643,18 @@
       "I": 3,
       "55.3": 2
     },
+    "priorityNaf2025": {
+      "55": 3,
+      "56": 4,
+      "default": 240,
+      "I": 3,
+      "55.3": 2
+    },
     "highlightPriority": null,
     "sectors": [
+      "I"
+    ],
+    "sectorsNaf2025": [
       "I"
     ],
     "faqs": []
@@ -4253,6 +5684,9 @@
     "priority": {
       "default": 330
     },
+    "priorityNaf2025": {
+      "default": 330
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4276,6 +5710,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4305,8 +5763,19 @@
     "priority": {
       "default": 245
     },
+    "priorityNaf2025": {
+      "default": 245
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -4358,6 +5827,9 @@
     "priority": {
       "default": 200
     },
+    "priorityNaf2025": {
+      "default": 200
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4381,6 +5853,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4416,8 +5912,16 @@
       "default": 880,
       "H": 6
     },
+    "priorityNaf2025": {
+      "default": 880,
+      "H": 6
+    },
     "highlightPriority": null,
     "sectors": [
+      "B",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "B",
       "H"
     ],
@@ -4443,8 +5947,22 @@
     "priority": {
       "default": 470
     },
+    "priorityNaf2025": {
+      "default": 470
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -4483,8 +6001,16 @@
       "default": 230,
       "H": 4
     },
+    "priorityNaf2025": {
+      "default": 230,
+      "H": 4
+    },
     "highlightPriority": null,
     "sectors": [
+      "G",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "G",
       "H"
     ],
@@ -4519,6 +6045,9 @@
     "priority": {
       "default": 219
     },
+    "priorityNaf2025": {
+      "default": 219
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4542,6 +6071,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4570,6 +6123,10 @@
       "default": 105,
       "G": 2
     },
+    "priorityNaf2025": {
+      "default": 105,
+      "G": 2
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4592,6 +6149,29 @@
       "R",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4619,6 +6199,9 @@
     "priority": {
       "default": 195
     },
+    "priorityNaf2025": {
+      "default": 195
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4642,6 +6225,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4671,8 +6278,15 @@
       "default": 253,
       "H": 3
     },
+    "priorityNaf2025": {
+      "default": 253,
+      "H": 3
+    },
     "highlightPriority": null,
     "sectors": [
+      "H"
+    ],
+    "sectorsNaf2025": [
       "H"
     ],
     "faqs": []
@@ -4704,8 +6318,19 @@
     "priority": {
       "default": 865
     },
+    "priorityNaf2025": {
+      "default": 865
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -4743,8 +6368,16 @@
       "default": 750,
       "H": 1
     },
+    "priorityNaf2025": {
+      "default": 750,
+      "H": 1
+    },
     "highlightPriority": null,
     "sectors": [
+      "B",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "B",
       "H"
     ],
@@ -4775,8 +6408,22 @@
       "default": 260,
       "H": 2
     },
+    "priorityNaf2025": {
+      "default": 260,
+      "H": 2
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -4814,6 +6461,10 @@
       "default": 106,
       "G": 3
     },
+    "priorityNaf2025": {
+      "default": 106,
+      "G": 3
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -4837,6 +6488,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -4865,11 +6540,22 @@
       "I": 6,
       "Q": 4
     },
+    "priorityNaf2025": {
+      "55": 4,
+      "default": 122,
+      "I": 6,
+      "R": 4
+    },
     "highlightPriority": null,
     "sectors": [
       "I",
       "N",
       "Q"
+    ],
+    "sectorsNaf2025": [
+      "I",
+      "O",
+      "R"
     ],
     "faqs": []
   },
@@ -4900,8 +6586,17 @@
       "default": 360,
       "C": 4
     },
+    "priorityNaf2025": {
+      "default": 360,
+      "C": 4
+    },
     "highlightPriority": null,
     "sectors": [
+      "B",
+      "C",
+      "F"
+    ],
+    "sectorsNaf2025": [
       "B",
       "C",
       "F"
@@ -4939,8 +6634,21 @@
       "D": 2,
       "E": 2
     },
+    "priorityNaf2025": {
+      "default": 630,
+      "C": 7,
+      "D": 2,
+      "E": 2
+    },
     "highlightPriority": null,
     "sectors": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "sectorsNaf2025": [
       "B",
       "C",
       "D",
@@ -4992,8 +6700,22 @@
     "priority": {
       "default": 427
     },
+    "priorityNaf2025": {
+      "default": 427
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -5029,8 +6751,18 @@
       "A": 5,
       "E": 1
     },
+    "priorityNaf2025": {
+      "default": 720,
+      "A": 5,
+      "E": 1
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "E",
+      "I"
+    ],
+    "sectorsNaf2025": [
       "A",
       "E",
       "I"
@@ -5073,8 +6805,20 @@
       "I": 4,
       "55.3": 7
     },
+    "priorityNaf2025": {
+      "56": 6,
+      "default": 672,
+      "C": 5,
+      "I": 4,
+      "55.3": 7
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "C",
+      "I"
+    ],
+    "sectorsNaf2025": [
       "A",
       "C",
       "I"
@@ -5117,8 +6861,18 @@
       "default": 212,
       "C": 6
     },
+    "priorityNaf2025": {
+      "default": 212,
+      "C": 6
+    },
     "highlightPriority": null,
     "sectors": [
+      "C",
+      "F",
+      "G",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "C",
       "F",
       "G",
@@ -5151,6 +6905,10 @@
       "default": 272,
       "F": 5
     },
+    "priorityNaf2025": {
+      "default": 272,
+      "F": 5
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -5163,6 +6921,18 @@
       "H",
       "I",
       "R"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "S"
     ],
     "faqs": []
   },
@@ -5199,8 +6969,22 @@
       "default": 227,
       "H": 5
     },
+    "priorityNaf2025": {
+      "default": 227,
+      "H": 5
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -5242,6 +7026,9 @@
     "priority": {
       "default": 723
     },
+    "priorityNaf2025": {
+      "default": 723
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -5265,6 +7052,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -5290,8 +7101,21 @@
     "priority": {
       "default": 327
     },
+    "priorityNaf2025": {
+      "default": 327
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -5331,8 +7155,19 @@
       "default": 482,
       "C": 8
     },
+    "priorityNaf2025": {
+      "default": 482,
+      "C": 8
+    },
     "highlightPriority": null,
     "sectors": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "sectorsNaf2025": [
       "B",
       "C",
       "D",
@@ -5364,8 +7199,14 @@
     "priority": {
       "default": 314
     },
+    "priorityNaf2025": {
+      "default": 314
+    },
     "highlightPriority": null,
     "sectors": [
+      "A"
+    ],
+    "sectorsNaf2025": [
       "A"
     ],
     "faqs": []
@@ -5395,8 +7236,20 @@
     "priority": {
       "default": 118
     },
+    "priorityNaf2025": {
+      "default": 118
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -5433,6 +7286,9 @@
     "priority": {
       "default": 143
     },
+    "priorityNaf2025": {
+      "default": 143
+    },
     "highlightPriority": null,
     "sectors": [
       "A",
@@ -5456,6 +7312,30 @@
       "S",
       "T",
       "U"
+    ],
+    "sectorsNaf2025": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
     ],
     "faqs": []
   },
@@ -5488,8 +7368,22 @@
     "priority": {
       "default": 412
     },
+    "priorityNaf2025": {
+      "default": 412
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",
@@ -5536,8 +7430,22 @@
     "priority": {
       "default": 327
     },
+    "priorityNaf2025": {
+      "default": 327
+    },
     "highlightPriority": null,
     "sectors": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "sectorsNaf2025": [
       "A",
       "B",
       "C",

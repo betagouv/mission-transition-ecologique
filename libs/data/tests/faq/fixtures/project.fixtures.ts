@@ -15,8 +15,10 @@ export const dataProjectFixtures: DataProject[] = [
     programs: ['program1', 'program2'],
     linkedProjects: [2],
     priority: { default: 1, high: 2 },
+    priorityNaf2025: { default: 1, high: 2 },
     highlightPriority: 1,
     sectors: ['sector1', 'sector2'],
+    sectorsNaf2025: ['sector1', 'sector2'],
     faqs: [],
     status: ProjectStatus.InProd
   },
@@ -34,8 +36,10 @@ export const dataProjectFixtures: DataProject[] = [
     programs: ['program2', 'program3'],
     linkedProjects: [1],
     priority: { default: 2, high: 1 },
+    priorityNaf2025: { default: 2, high: 1 },
     highlightPriority: 2,
     sectors: ['sector2', 'sector3'],
+    sectorsNaf2025: ['sector2', 'sector3'],
     faqs: [],
     status: ProjectStatus.InProd
   },
@@ -53,8 +57,10 @@ export const dataProjectFixtures: DataProject[] = [
     programs: ['program1'],
     linkedProjects: [],
     priority: { default: 3 },
+    priorityNaf2025: { default: 3 },
     highlightPriority: null,
     sectors: ['sector1'],
+    sectorsNaf2025: ['sector1'],
     faqs: [],
     status: ProjectStatus.Archived
   }
