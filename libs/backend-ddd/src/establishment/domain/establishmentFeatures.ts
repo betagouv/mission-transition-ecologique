@@ -93,14 +93,11 @@ export default class EstablishmentFeatures {
     const maybeLabel = this._nafRepository.getLabel(code)
     const maybeSectionCode = this._nafRepository.getSectionCode(code)
 
-    if (maybeLabel.isNothing || maybeSectionCode.isNothing) {
-      return establishment
-    }
-
+    // A NAF 2025 code has a label but no section, see NafRepository
     return {
       ...establishment,
-      nafLabel: maybeLabel.value,
-      nafSectionCode: maybeSectionCode.value
+      ...(maybeLabel.isJust && { nafLabel: maybeLabel.value }),
+      ...(maybeSectionCode.isJust && { nafSectionCode: maybeSectionCode.value })
     }
   }
 

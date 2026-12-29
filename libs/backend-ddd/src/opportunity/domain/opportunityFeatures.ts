@@ -251,7 +251,7 @@ export default class OpportunityFeatures {
       return Result.ok(opportunity) // if we don't suceed in enhancing the data, we still want to create an opportunity
     }
     opportunity.companyName = establishmentInfos.value.denomination
-    opportunity.companySector = establishmentInfos.value.nafLabel || ''
+    opportunity.companySector = establishmentInfos.value.nafLabel || opportunity.companySector || ''
 
     const dictionaries = JSON.parse(opportunity.otherData || '[]') as Dictionary[]
     const newDictionary = {} as Dictionary

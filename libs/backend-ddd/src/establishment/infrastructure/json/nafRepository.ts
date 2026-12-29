@@ -1,4 +1,4 @@
-import { nafMapping } from '@tee/data/static'
+import { nafMapping, nafMapping2025 } from '@tee/data/static'
 import { Maybe } from 'true-myth'
 import { NafRepository as NafRepositoryType } from '../../domain/spi'
 import { CompanyActivityType, NAF1, normalizeString } from '@tee/common'
@@ -8,8 +8,14 @@ export class NafRepository implements NafRepositoryType {
   private _lastNafCode = ''
   private _lastNafData: NafData | undefined
 
+  /**
+   * Label of a NAF rév. 2 or NAF 2025 code: no code exists in both nomenclatures (their last letters differ).
+   *
+   * The other getters only know NAF rév. 2, on purpose: their result is compared to NAF rév. 2 data (eligibility and
+   * priority of the projects, eligibility of the programs), where a NAF 2025 section has another meaning (K, R...).
+   */
   public getLabel(nafCode: string): Maybe<string> {
-    const nafData = this._findNafData(nafCode)
+    const nafData = this._findNafData(nafCode) ?? nafMapping2025.find((data) => data.NIV5 === nafCode)
     return Maybe.of(nafData?.label_vf)
   }
 
